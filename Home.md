@@ -2,7 +2,9 @@
 ## Data Science Workshop Series at the University of Arizona
 
 ![circuit](https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/circuit_landscape.jpeg)
-         
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/circuit_landscape.jpeg" width=500>
+
 |      |         |
 |  --- | ----  |
 | Dates | Jan. 16 - April 23, 2024 |
