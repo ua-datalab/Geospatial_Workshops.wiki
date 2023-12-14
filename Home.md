@@ -1,7 +1,8 @@
 # NextGen Geospatial 
 ## Data Science Workshop Series at the University of Arizona
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/images/circuit_landscape.jpeg" width=500>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/tree/main/images/circuit_landscape.jpeg" width=500>
+
 
 |      |         |
 |  --- | ----  |
