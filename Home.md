@@ -3,7 +3,8 @@
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/tree/main/images/circuit_landscape.jpeg" width=500>
 
-
+![circuit](https://github.com/ua-datalab/Geospatial_Workshops/tree/main/images/cicuit_landscape.jpeg)
+         
 |      |         |
 |  --- | ----  |
 | Dates | Jan. 16 - April 23, 2024 |
