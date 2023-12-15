@@ -1,6 +1,6 @@
-## Introduction to Geospacial Data Science
+## Introduction to Geospatial Data Science
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Carbon_cycle-cute_diagram.jpeg" width=840/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Carbon_cycle-cute_diagram.jpeg" width=640/>
 Image credit: Wikimedia Commons
 
 ***
@@ -71,6 +71,53 @@ There is a collection of available Python Libraries to work with spatially distr
 * [**ipyleaflet**](https://ipyleaflet.readthedocs.io/en/latest/). _ipyleaflet_ creates interactive maps in a Jupyter Notebook. 
 * [**Folium**](https://python-visualization.github.io/folium/). An alternative to _Ipyleaflet_, _Folium_ is also a bridge to `leaflet.js`. The difference between the two is that _Folium_ is built toward static visualizations, whereas _Ipyleaflet_ builds interactive widgets. A useful feature of _Folium_ is that it provides easy functionality to export an interactive map to HTML, making it a useful tool in web development.
 * [**TorchGeo**](https://github.com/microsoft/torchgeo). [TorchGeo](https://torchgeo.readthedocs.io/en/stable/) is a PyTorch domain library, similar to [torchvision](https://pytorch.org/vision/stable/index.html), providing datasets, samplers, transforms, and pre-trained models specific to geospatial data.
+
+## R packages
+
+RGDAL
+
+lidR
+
+raster
+
+sf
+
+rgeos
+
+sp
+
+randomForests
+
+C50
+
+ForestTools
+
+ggplot2
+
+rTLS
+
+TreeLS
+
+spatstat
+
+gstat
+
+doParallel
+
+Tmap
+
+## QGIS
+
+## Command Line Tools
+
+GDAL 
+
+PDAL
+
+LASTools
+
+## Whitebox Tools
+
 
 ## Spatial Analytics Platforms
 
