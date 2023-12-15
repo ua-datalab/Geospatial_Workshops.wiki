@@ -62,7 +62,7 @@ In addition to the live workshops, all of the lesson content will be openly avai
 |  01/30   |  Visualization Libraries  |
 |    02/06 |   Intro Xarray & Zarr | 
 |   02/13  | Intro to Cloud Native   |
-|    02/20 |  Cloud Optimized Geotiffs  | 
+|    02/20 |  [Cloud Optimized Geotiffs](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Geotiffs)  | 
 |   02/27  |  Cloud Optimized Point Clouds | 
 |   03/05 |   **Spring break** | 
 |    03/12 |   SpatioTemporal Asset Catalogs (STAC) | 
