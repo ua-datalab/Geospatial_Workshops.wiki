@@ -116,8 +116,12 @@ PDAL
 
 LASTools
 
-## Whitebox Tools
+Whitebox Tools
 
+## Satellite Imagery
+Capella Space - Synthetic Aperture Radar
+Planet - multi-spectral, 
+Sentinel and sentinel hub
 
 ## Spatial Analytics Platforms
 
