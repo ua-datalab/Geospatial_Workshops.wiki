@@ -22,7 +22,39 @@
 * [**laspy**](https://laspy.readthedocs.io/en/latest/index.html). [LAS](https://www.asprs.org/divisions-committees/lidar-division/laser-las-file-format-exchange-activities) (and its compressed counterpart LAZ), is a popular format for lidar point cloud and full waveform, _laspy_ reads and writes these formats and provides a Python API via Numpy Arrays.
 * [**numpy**](https://numpy.org). _NumPy_ is the fundamental library for scientific computing in Python. When combined with a reader/writer library like _LasPy_, we can store point cloud data in a NumPy array, as well as filter/process the data. NumPy is also good for general use across the geospatial domain.
 
+## R packages
 
+RGDAL
+
+lidR
+
+raster
+
+sf
+
+rgeos
+
+sp
+
+randomForests
+
+C50
+
+ForestTools
+
+ggplot2
+
+rTLS
+
+TreeLS
+
+spatstat
+
+gstat
+
+doParallel
+
+Tmap
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [  CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
