@@ -4,6 +4,25 @@
 Image credit: Wikimedia Commons
 
 ***
+## An overview of the landscape of Geospatial Data Science
+A world of GIS/Remotely Sensed data
+
+Data APIs
+
+Scripting languages Python & R - raster, vector, point cloud
+
+ML/AI
+
+Cloud Native Formats
+
+Databases - PostGIS DuckDB
+
+Command line tools
+
+Data Sharing and Discover (STAC)
+
+
+
 
 
 ## Introduction
