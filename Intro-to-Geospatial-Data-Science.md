@@ -45,41 +45,8 @@ There is a collection of available Python Libraries to work with spatially distr
 
 
 
-## R packages
 
-RGDAL
 
-lidR
-
-raster
-
-sf
-
-rgeos
-
-sp
-
-randomForests
-
-C50
-
-ForestTools
-
-ggplot2
-
-rTLS
-
-TreeLS
-
-spatstat
-
-gstat
-
-doParallel
-
-Tmap
-
-## QGIS
 
 ## Command Line Tools
 
