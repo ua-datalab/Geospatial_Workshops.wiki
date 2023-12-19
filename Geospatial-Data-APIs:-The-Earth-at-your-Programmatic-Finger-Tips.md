@@ -4,16 +4,49 @@
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/nasa_fleet.jpg" width=500>
 
+## Data Sources
+NEON
+
+Nasa Earth Data
+
+Earth Explorer
+
+National Map
+
+US Census Data
+
+Data.gov
+
+3DEP
+
+National Hydrography
+
+Open Topo
+
+Geonadir
+
+Open Aerial
+
+
+
+
+### Public Satellite Imagery
+
 
 ### Commercial Satellite Imagery 
 Planet Labs
+
 Maxar
+
 Capella Space (radar data)
+
 Umbra Space (radar). The use STAC
 
-Commercial Imagery Analytics Companies
+## Commercial Imagery Analytics Companies
 Vibrant Planet
+
 Space for Good 
+
 Regrow
 
 
