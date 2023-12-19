@@ -48,11 +48,30 @@ Satellite Imagery Corporation
 ## Commercial Imagery Analytics Companies
 Vibrant Planet
 
-Space for Good 
+Space 4 Good 
 
 Regrow
 
 Descartes Labs
+
+Chloris Geospatial
+
+Earthshot Labs
+
+Carbon Mapper
+
+Sylvera
+
+Renoster
+
+Skoog
+
+Boomitra
+
+TreeSwift
+
+Gaia AI
+
 
 
 
