@@ -42,6 +42,9 @@ Capella Space (radar data)
 
 Umbra Space (radar). The use STAC
 
+Satellite Imagery Corporation
+
+
 ## Commercial Imagery Analytics Companies
 Vibrant Planet
 
@@ -49,6 +52,7 @@ Space for Good
 
 Regrow
 
+Descartes Labs
 
 
 
