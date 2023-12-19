@@ -2,6 +2,7 @@
 
 ***
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/nasa_fleet.jpg" width=500>
 
 
 ## Introduction
