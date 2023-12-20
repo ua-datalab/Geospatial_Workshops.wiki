@@ -2,7 +2,7 @@
 
 ***
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/nasa_fleet.jpg" width=500>
+
 
 ## Data Sources
 NOAA
@@ -15,7 +15,7 @@ Earth Explorer
 
 National Map
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/national_map.png" width=500>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/national_map.jpg" width=150>
 
 US Census Data
 
@@ -33,7 +33,7 @@ Open Aerial
 
 AZGEO Data Hub
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/azgeo_data_hub.png" width=500>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/azgeo_data_hub.png" width=150>
 
 Pima County Geospatial Data Portal
 
@@ -42,6 +42,9 @@ Pima County Geospatial Data Portal
 
 
 ### Public Satellite Imagery
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/nasa_fleet.jpg" width=800>
+
 Sentinel 
 Landsat
 MODIS
