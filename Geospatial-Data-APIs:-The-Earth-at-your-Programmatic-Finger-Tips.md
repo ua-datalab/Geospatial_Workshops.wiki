@@ -5,6 +5,8 @@
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/nasa_fleet.jpg" width=500>
 
 ## Data Sources
+NOAA
+
 NEON
 
 Nasa Earth Data
@@ -27,10 +29,20 @@ Geonadir
 
 Open Aerial
 
+AZGEO Data Hub
+
+Pima County Geospatial Data Portal
+
+
 
 
 
 ### Public Satellite Imagery
+Sentinel 
+Landsat
+MODIS
+GEDI
+SWOT
 
 
 ### Commercial Satellite Imagery 
@@ -44,6 +56,7 @@ Umbra Space (radar). The use STAC
 
 Satellite Imagery Corporation
 
+[Satellogic](https://satellogic.com/)
 
 ## Commercial Imagery Analytics Companies
 Vibrant Planet
