@@ -15,6 +15,8 @@ Earth Explorer
 
 National Map
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/national_map.png" width=500>
+
 US Census Data
 
 Data.gov
@@ -30,6 +32,8 @@ Geonadir
 Open Aerial
 
 AZGEO Data Hub
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/azgeo_data_hub.png" width=500>
 
 Pima County Geospatial Data Portal
 
