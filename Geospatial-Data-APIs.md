@@ -7,6 +7,8 @@
 
 https://carpentries-incubator.github.io/geospatial-python/05-access-data.html
 
+USGS Earth Explorer json API - https://m2m.cr.usgs.gov/
+
 ## Data Sources
 NOAA
 
