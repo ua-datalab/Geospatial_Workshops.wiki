@@ -8,6 +8,8 @@ Planet Satellite Imagery Access https://datainsight.arizona.edu/resources/planet
 Basic Planet API tutorial https://github.com/planetlabs/notebooks/blob/master/jupyter-notebooks/data-api-tutorials/search_and_download_quickstart.ipynb
 
 
+Planet API Documentation https://developers.planet.com/docs/apis/
+
 ### tutorials
 
 https://carpentries-incubator.github.io/geospatial-python/05-access-data.html
