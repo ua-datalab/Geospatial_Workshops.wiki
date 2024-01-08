@@ -3,6 +3,11 @@
 
 ***
 
+Planet Satellite Imagery Access https://datainsight.arizona.edu/resources/planet-labs-data
+
+Basic Planet API tutorial https://github.com/planetlabs/notebooks/blob/master/jupyter-notebooks/data-api-tutorials/search_and_download_quickstart.ipynb
+
+
 ### tutorials
 
 https://carpentries-incubator.github.io/geospatial-python/05-access-data.html
