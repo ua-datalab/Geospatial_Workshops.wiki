@@ -35,7 +35,7 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 
 ## Vocab
 
-**API**  - An Application Programming Interface. 
+**API**  - An Application Programming Interface. For the session's purposes, this is a way to get data over the web using programming languages like python instead of using websites. 
 
 **API Key** A password-like string of letters and numbers that are issued by the host of the API. For today's session, Planet has issued unique API keys for each user than allow them to access data of the API. 
 
