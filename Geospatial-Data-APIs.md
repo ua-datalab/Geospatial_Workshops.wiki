@@ -79,7 +79,8 @@ https://opensourcegisdata.com/state/arizona.html
 
 
  
-### Resources
+### Planet Resources
+[Planet tutorials on APIs](https://university.planet.com/page/all-courses#products_apis)
 
 [Planet API and python analysis tutorials using Jupyter Notebooks](https://github.com/planetlabs/notebooks/tree/master/jupyter-notebooks)
 
@@ -88,9 +89,11 @@ https://opensourcegisdata.com/state/arizona.html
 ### Other API tutorials
 
 [Carpentries STAC API tutorial](https://carpentries-incubator.github.io/geospatial-python/05-access-data.html)
+
 [CU-Bounlder EarthLab tutorial using R](https://www.earthdatascience.org/courses/earth-analytics/get-data-using-apis/intro-to-programmatic-data-access-r/)
 
 ### Other Geospatial APIs
+
 [USGS Earth Explorer json API](https://m2m.cr.usgs.gov/)
 
 [Google Earth Engine](https://developers.google.com/earth-engine/tutorials/community/intro-to-python-api) 
