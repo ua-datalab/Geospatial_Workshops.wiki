@@ -6,8 +6,8 @@
 
 GIS and remotely sensed data are available in many place on the web.
 
-## Data Sources
-NOAA
+Here are just a few examples 
+* NOAA
 
 NEON
 
