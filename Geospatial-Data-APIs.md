@@ -21,6 +21,8 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet1.png" width=800>
 
+2. Click on 'My Settings'. On this page, you should see your API Key. Copy this as you will use it in Colab.  
+
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet2.png" width=900>
 
 *** 
