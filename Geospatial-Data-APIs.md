@@ -17,6 +17,8 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 
 #### Finding You API Key 
 
+1. Logon to your Planet account at https://www.planet.com/login. You should land in your user dashboard
+
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet1.png" width=800>
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet2.png" width=900>
