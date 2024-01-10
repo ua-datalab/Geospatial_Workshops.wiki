@@ -1,6 +1,8 @@
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/circuit_landscape.jpeg" width=400>
 
+"<a href=\"https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/Planet_API.ipynb\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+
 ## Session Summary
 For our inaugural session in the _NextGen Geospatial Data Science_ workshop series we will start with **Data APIs**. We will discuss:
 
@@ -101,6 +103,13 @@ https://opensourcegisdata.com/state/arizona.html
 [USGS Earth Explorer json API](https://m2m.cr.usgs.gov/)
 
 [Google Earth Engine](https://developers.google.com/earth-engine/tutorials/community/intro-to-python-api) 
+
+### STAC APIs
+
+[USGS Landsat Collection](https://radiantearth.github.io/stac-browser/#/external/landsatlook.usgs.gov/stac-server/)
+
+[Earth Search public datasets on AWS](https://radiantearth.github.io/stac-browser/#/external/earth-search.aws.element84.com/v1/)
+
 
 
 
