@@ -33,18 +33,7 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 
 *** 
 
-## Vocab
 
-**API**  - An Application Programming Interface. For the session's purposes, this is a way to get data over the web using programming languages like python instead of using websites. APIs often have a web address just like any other website. For example "https://api.planet.com/data/v1" is the address of the Planet API. 
-
-**API Endpoint** - An endpoint is referring to a specific API web address that has a specific function. In the case of Planet, it has an endpoint "https://api.planet.com/data/v1/stats" that is used to return statistics on imagery assets in their catalog. Planet has a different endpoint https://api.planet.com/data/v1/quick-search" that is used to getting the imagery names and downloading them. 
-
-**API Key** A password-like string of letters and numbers that are issued by the host of the API. For today's session, Planet has issued unique API keys for each user that allows them to access data from the API. 
-
-
-**Jupyter Notebook** - A browser-based environment for writing computer code in python, R, or julia. A Notebook can be served on your local machine or on remote machine that you access over the web. Notebooks are nice tools for sharing and collaborating on code. They are perfect for a classroom of students to code together.
-
-**Google Colab** - A Jupyter Notebook environment that is hosted on a Google virtual machine (VM). The free tier gives each user a relatively small allocation of RAM (memory), disk storage, and CPU. This VM allocation is temporary and lasts less than a day, after which it disappears forever. Colab is not place to store your data. But Colab is great place to do some coding analysis without having to install software on your local machine. 
 
 
     
@@ -89,20 +78,22 @@ Pima County Geospatial Data Portal
 https://opensourcegisdata.com/state/arizona.html
 
 
-Planet Satellite Imagery Access 
+ 
+### Resources
 
-Basic Planet API tutorial https://github.com/planetlabs/notebooks/blob/master/jupyter-notebooks/data-api-tutorials/search_and_download_quickstart.ipynb
+[Planet API and python analysis tutorials using Jupyter Notebooks](https://github.com/planetlabs/notebooks/tree/master/jupyter-notebooks)
 
+[Planet API Documentation](https://developers.planet.com/docs/apis/)
 
-Planet API Documentation https://developers.planet.com/docs/apis/
+### Other API tutorials
 
-### tutorials
-
-https://carpentries-incubator.github.io/geospatial-python/05-access-data.html
-
-USGS Earth Explorer json API - https://m2m.cr.usgs.gov/
+[Carpentries STAC API tutorial](https://carpentries-incubator.github.io/geospatial-python/05-access-data.html)
 
 
+### Other Geospatial APIs
+[USGS Earth Explorer json API](https://m2m.cr.usgs.gov/)
+
+[Google Earth Engine](https://developers.google.com/earth-engine/tutorials/community/intro-to-python-api) 
 
 
 
@@ -116,7 +107,18 @@ MODIS
 GEDI
 SWOT
 
+## Vocab
 
+**API**  - An Application Programming Interface. For the session's purposes, this is a way to get data over the web using programming languages like python instead of using websites. APIs often have a web address just like any other website. For example "https://api.planet.com/data/v1" is the address of the Planet API. 
+
+**API Endpoint** - An endpoint is referring to a specific API web address that has a specific function. In the case of Planet, it has an endpoint "https://api.planet.com/data/v1/stats" that is used to return statistics on imagery assets in their catalog. Planet has a different endpoint https://api.planet.com/data/v1/quick-search" that is used to getting the imagery names and downloading them. 
+
+**API Key** A password-like string of letters and numbers that are issued by the host of the API. For today's session, Planet has issued unique API keys for each user that allows them to access data from the API. 
+
+
+**Jupyter Notebook** - A browser-based environment for writing computer code in python, R, or julia. A Notebook can be served on your local machine or on remote machine that you access over the web. Notebooks are nice tools for sharing and collaborating on code. They are perfect for a classroom of students to code together.
+
+**Google Colab** - A Jupyter Notebook environment that is hosted on a Google virtual machine (VM). The free tier gives each user a relatively small allocation of RAM (memory), disk storage, and CPU. This VM allocation is temporary and lasts less than a day, after which it disappears forever. Colab is not place to store your data. But Colab is great place to do some coding analysis without having to install software on your local machine. 
 
 ***
 
