@@ -2,6 +2,11 @@
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/circuit_landscape.jpeg" width=400>
 
 ***
+## Session Summary
+For our inaugural session in the _NextGen Geospatial Data Science_ workshop series we will start with Data APIs. We will discuss what they are, why you would use one, and show and example using satellite imagery from [Planet](https://planet.com)
+
+
+
 ## Geospatial Data is Plentiful 
 
 GIS and remotely sensed data are available in many place on the web.
