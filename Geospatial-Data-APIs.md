@@ -17,9 +17,9 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 
 #### Finding You API Key 
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet1.png" width=300>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet1.png" width=600>
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet2.png" width=300>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet2.png" width=800>
 
 *** 
 
