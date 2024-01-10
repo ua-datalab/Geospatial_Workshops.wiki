@@ -3,12 +3,18 @@
 
 ***
 ## Session Summary
-For our inaugural session in the _NextGen Geospatial Data Science_ workshop series we will start with Data APIs. We will discuss:
+For our inaugural session in the _NextGen Geospatial Data Science_ workshop series we will start with **Data APIs**. We will discuss:
 
 1. What they are 
 2. Why you would use one, and 
 3. Show a hands-on example using satellite imagery from [Planet](https://planet.com). We will be using the [python](https://www.python.org/) scripting language in a [Google Colab](https://colab.google/) [Jupyter Notebook](https://jupyter.org/) to access and visualize Planet imagery. 
 
+Prerequisites
+* You need a Google account in order to access and use Colab. Anyone with a 'arizon.edu' email address should have direct access
+
+* Please have a Planet account prior to the session. You will need this to find your API key.
+
+The UA [Institute for Computing and Data-Enabled Insight(ICDI)](https://datainsight.arizona.edu/) has purchased a campus-wide license so all  UofA students, staff, and faculty can access tons of satellite data products for free! Please click [here](https://datainsight.arizona.edu/resources/planet-labs-data) to learn how to get your account and starting getting imagery 
 
 
 ## Geospatial Data is Plentiful 
@@ -51,7 +57,7 @@ Pima County Geospatial Data Portal
 https://opensourcegisdata.com/state/arizona.html
 
 
-Planet Satellite Imagery Access https://datainsight.arizona.edu/resources/planet-labs-data
+Planet Satellite Imagery Access 
 
 Basic Planet API tutorial https://github.com/planetlabs/notebooks/blob/master/jupyter-notebooks/data-api-tutorials/search_and_download_quickstart.ipynb
 
