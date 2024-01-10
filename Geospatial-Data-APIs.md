@@ -9,8 +9,8 @@ For our inaugural session in the _NextGen Geospatial Data Science_ workshop seri
 2. Why you would use one, and 
 3. Show a hands-on example using satellite imagery from [Planet](https://planet.com). We will be using the [python](https://www.python.org/) scripting language in a [Google Colab](https://colab.google/) [Jupyter Notebook](https://jupyter.org/) to access and visualize Planet imagery. 
 
-Prerequisites
-* You need a Google account in order to access and use Colab. Anyone with a 'arizon.edu' email address should have direct access
+### Prerequisites
+* You need a Google account in order to access and use Colab. Anyone with a 'arizona.edu' email address should have direct access
 
 * Please have a Planet account prior to the session. You will need this to find your API key.
 
