@@ -94,6 +94,8 @@ https://opensourcegisdata.com/state/arizona.html
 
 [Tutorial to get Sentinel data](https://medium.com/@gabrielagodinho/querying-and-downloading-sentinel-satellite-data-with-python-80573e4b16f5)
 
+[Another Sentinel Tutorial](https://towardsdatascience.com/deep-dive-into-esas-sentinel-api-e6ff4f9d0730)
+
 ### Other Geospatial APIs
 
 [USGS Earth Explorer json API](https://m2m.cr.usgs.gov/)
