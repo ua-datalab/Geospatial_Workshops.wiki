@@ -8,9 +8,11 @@ For our inaugural session in the _NextGen Geospatial Data Science_ workshop seri
 2. Why you would use one, and 
 3. Show a hands-on example using satellite imagery from [Planet](https://planet.com). We will be using the [python](https://www.python.org/) scripting language in a [Google Colab](https://colab.google/) [Jupyter Notebook](https://jupyter.org/) to access and visualize Planet imagery. 
 
-This session, as with the whole workshop series, is targeted to researchers with some prior geospatial experience (GIS/Remote sensing) but may have limited experience with scripting, coding, or 'data science'. Our goal is to demystify vocabulary and show you how to use these tools with straight forward examples. If you are an experienced data scientist or developer looking to learn to about geospatial, we are happy to have you, but this may feel a little slow to you. 
+This session, as with the whole workshop series, is targeted to researchers with some prior geospatial experience (GIS/Remote sensing) but may have limited experience with scripting, coding, or 'data science'. Our goal is to demystify vocabulary and show you how to use these tools with straight forward examples. If you are an experienced data scientist or developer looking to learn to about geospatial, we are happy to have you, but this may feel a little slow to you. These workshop sessions are only 1 hour in length, so we can only scratch the surface and get you introduced to these tools. We won't be able to dive deep into any one topic. 
 
 ### Prerequisites
+* If you come to the session in person, please bring your laptop if you want to code along together. 
+
 * You need a Google account in order to access and use Colab. Anyone with an 'arizona.edu' email address should have direct access
 
 * Please have a Planet account prior to the session. You will need this to find your API key.
@@ -30,6 +32,19 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet2.png" width=900>
 
 *** 
+
+## Vocab
+
+**API**  - An Application Programming Interface. 
+
+**API Key** A password-like string of letters and numbers that are issued by the host of the API. For today's session, Planet has issued unique API keys for each user than allow them to access data of the API. 
+
+**Jupyter Notebook** - A browser-based environment for writing computer code in python, R, or julia. A Notebook can be served on your local machine or on remote machine that you access over the web. Notebooks are nice tools for sharing and collaborating on code. They are perfect for a classroom of students to code together.
+
+**Google Colab** - A Jupyter Notebook environment that is hosted on a Google virtual machine (VM). The free tier gives each user a relatively small allocation of RAM (memory), disk storage, and CPU. This VM allocation is temporary and lasts less than a day, after which it disappears forever. Colab is not place to store your data. But Colab is great place to do some coding analysis without having to install software on your local machine. 
+
+
+    
 
 ## Geospatial Data is Plentiful 
 
