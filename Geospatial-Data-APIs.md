@@ -5,11 +5,9 @@
 ## Session Summary
 For our inaugural session in the _NextGen Geospatial Data Science_ workshop series we will start with Data APIs. We will discuss:
 
-What they are 
-
-Why you would use one, and 
-
-Show a hands-on example using satellite imagery from [Planet](https://planet.com)
+1. What they are 
+2. Why you would use one, and 
+3. Show a hands-on example using satellite imagery from [Planet](https://planet.com)
 
 
 
