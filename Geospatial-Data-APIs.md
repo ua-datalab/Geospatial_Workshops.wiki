@@ -39,8 +39,7 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 
 **API Endpoint** - An endpoint is referring to a specific API web address that has a specific function. In the case of Planet, it has an endpoint "https://api.planet.com/data/v1/stats" that is used to return statistics on imagery assets in their catalog. Planet has a different endpoint https://api.planet.com/data/v1/quick-search" that is used to getting the imagery names and downloading them. 
 
-**API Key** A password-like string of letters and numbers that are issued by the host of the API. For today's session, Planet has issued unique API keys for each user than allow them to access data of the API. 
-
+**API Key** A password-like string of letters and numbers that are issued by the host of the API. For today's session, Planet has issued unique API keys for each user that allows them to access data from the API. 
 
 
 **Jupyter Notebook** - A browser-based environment for writing computer code in python, R, or julia. A Notebook can be served on your local machine or on remote machine that you access over the web. Notebooks are nice tools for sharing and collaborating on code. They are perfect for a classroom of students to code together.
@@ -50,7 +49,7 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 
     
 
-## Geospatial Data is Plentiful 
+# Geospatial Data is Everywhere Online
 
 GIS and remotely sensed data are available in many place on the web.
 
