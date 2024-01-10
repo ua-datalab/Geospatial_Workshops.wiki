@@ -2,7 +2,7 @@
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/circuit_landscape.jpeg" width=400>
 
 ***
-##Geospatial Data is Plentiful 
+## Geospatial Data is Plentiful 
 
 GIS and remotely sensed data are available in many place on the web.
 
