@@ -1,7 +1,7 @@
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/circuit_landscape.jpeg" width=400>
 
-"<a href=\"https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/Planet_API.ipynb\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+<a href=\"https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/Planet_API.ipynb\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>
 
 ## Session Summary
 For our inaugural session in the _NextGen Geospatial Data Science_ workshop series we will start with **Data APIs**. We will discuss:
