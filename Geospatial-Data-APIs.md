@@ -92,6 +92,8 @@ https://opensourcegisdata.com/state/arizona.html
 
 [CU-Bounlder EarthLab tutorial using R](https://www.earthdatascience.org/courses/earth-analytics/get-data-using-apis/intro-to-programmatic-data-access-r/)
 
+[Tutorial to get Sentinel data](https://medium.com/@gabrielagodinho/querying-and-downloading-sentinel-satellite-data-with-python-80573e4b16f5)
+
 ### Other Geospatial APIs
 
 [USGS Earth Explorer json API](https://m2m.cr.usgs.gov/)
