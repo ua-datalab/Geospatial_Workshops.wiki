@@ -1,7 +1,6 @@
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/circuit_landscape.jpeg" width=400>
 
-***
 ## Session Summary
 For our inaugural session in the _NextGen Geospatial Data Science_ workshop series we will start with **Data APIs**. We will discuss:
 
@@ -18,6 +17,11 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 
 #### Finding You API Key 
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet1.png" width=300>
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet2.png" width=300>
+
+*** 
 
 ## Geospatial Data is Plentiful 
 
