@@ -7,7 +7,7 @@ For our inaugural session in the _NextGen Geospatial Data Science_ workshop seri
 
 1. What they are 
 2. Why you would use one, and 
-3. Show a hands-on example using satellite imagery from [Planet](https://planet.com)
+3. Show a hands-on example using satellite imagery from [Planet](https://planet.com). We will be using the [python](https://www.python.org/) scripting language in a [Google Colab](https://colab.google/) [Jupyter Notebook](https://jupyter.org/) to access and visualize Planet imagery. 
 
 
 
