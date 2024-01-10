@@ -6,7 +6,7 @@
 
 [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/Planet_API.ipynb)
 
-github.com/ua-datalab/Geospatial_Workshops/blob/main/Planet_API.ipynb
+
 
 ## Session Summary
 For our inaugural session in the _NextGen Geospatial Data Science_ workshop series we will start with **Data APIs**. We will discuss:
