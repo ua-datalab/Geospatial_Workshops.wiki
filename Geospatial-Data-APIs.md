@@ -50,6 +50,9 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 <br/>
 
 # Geospatial Data is Everywhere Online
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/drone_ortho.png" width=400>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/streams.png" width=400>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/forest_point_cloud.png" width=400>
 
 GIS and remotely sensed data are available in many place on the web.
 
