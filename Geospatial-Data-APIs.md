@@ -42,8 +42,12 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 
 
 
-
-    
+...and now to the lesson.
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 
 # Geospatial Data is Everywhere Online
 
