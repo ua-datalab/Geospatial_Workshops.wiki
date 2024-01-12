@@ -65,7 +65,12 @@ GIS and remotely sensed data have proliferated online. From drone imagery, to st
 <br/>
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/nasa_fleet.jpeg" width=700>
- 
+<br/>
+<br/>
+
+## Data Delivery
+
+
 ### Planet Resources
 [Planet tutorials on APIs](https://university.planet.com/page/all-courses#products_apis)
 
