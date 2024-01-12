@@ -130,13 +130,7 @@ https://opensourcegisdata.com/state/arizona.html
 
 ### Public Satellite Imagery
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/nasa_fleet.jpg" width=800>
-
-Sentinel 
-Landsat
-MODIS
-GEDI
-SWOT
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/nasa_fleet.jpeg" width=700>
 
 ## Vocab
 
