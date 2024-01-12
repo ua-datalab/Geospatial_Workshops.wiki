@@ -49,7 +49,7 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 <br/>
 <br/>
 
-# Geospatial Data is Everywhere Online
+## Geospatial Data is Everywhere Online
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/drone_ortho.png" width=400>
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/streams.png" width=400>
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/forest_point_cloud.png" width=400>
@@ -60,9 +60,11 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 <br/>
 <br/>
 
-GIS and remotely sensed data have proliferated online. From drone imagery, to stream networks, to land cover classifications, to wildfire, to wildlife, to human population, there is spatial data to represent every conceivable phenomenon that can be put on a map. In the earth observation space, there is around 1600 satellites orbiting Earth and snapping images around the clock in a variety of band frequencies. 
+GIS and remotely sensed data have proliferated online. From drone imagery, to stream networks, to land cover classifications, to wildfire, to wildlife, to human population, there is spatial data to represent every conceivable phenomenon that can be put on a map. In the earth observation space, there is around 1600 satellites orbiting Earth and snapping images around the clock in a variety of band frequencies. The imagery company Planet operates more than 200 satellites and covers the most of the Earth landmass every single day. 
  
-
+<br/>
+<br/>
+<br/>
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/nasa_fleet.jpeg" width=700>
  
 ### Planet Resources
