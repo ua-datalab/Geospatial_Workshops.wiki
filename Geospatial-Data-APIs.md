@@ -95,6 +95,7 @@ For our hands-on example today, we will be using a RESTful API. [REST](https://w
 
 We will see examples of both of these commands in our python example. 
 
+## Why use APIs to get Data when Web Browsing is so much Easier?
 
 ### Planet Resources
 [Planet tutorials on APIs](https://university.planet.com/page/all-courses#products_apis)
