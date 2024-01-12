@@ -107,14 +107,15 @@ Here are the top reasons to use APIs:
 
 4. **Real-time Data Processing**: Some research might require real-time or near-real-time data processing, which can be facilitated by Python APIs. For instance, monitoring natural disasters like wildfires or floods in real-time for quick response.
 
-
 <br/>
-<br/><br/>
 <br/>
 
 ## Hands-on Exercise
 
 For our hands-on exercise, we will be tapping into an API from the satellite imagery company [Planet](https://planet.com). We will be using the [python](https://www.python.org/) scripting language in a [Google Colab](https://colab.google/) [Jupyter Notebook](https://jupyter.org/) to access and visualize Planet imagery. [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/Planet_API.ipynb)
+
+<br/>
+<br/>
 
 ### Planet Resources
 [Planet tutorials on APIs](https://university.planet.com/page/all-courses#products_apis)
