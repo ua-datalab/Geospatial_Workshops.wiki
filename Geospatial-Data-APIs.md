@@ -72,7 +72,7 @@ The vast majority of online geospatial data is downloaded through a graphical we
 <br/>
 <br/>
 
-If you are reading this material or attending this workshop, you may be in a select group that wants to do things the hard way. But with challenge comes great power! Many geospatial datasets can be searched for and downloaded through scripting languages. This allows you automate repetitive tasks and scale your imagery analysis well beyond what is possible with point-and-click computing. 
+If you are reading this material or attending this workshop, you may be in a select group that wants to do things the hard way. But with great challenge comes great reward! Many geospatial datasets can be searched for and downloaded through scripting languages. This allows you automate repetitive tasks and scale your imagery analysis well beyond what is possible with point-and-click computing. 
 
 <br/>
 <br/>
@@ -83,7 +83,7 @@ Increasingly, geospatial data are available through web application programming 
 
 _a set of protocols for communicating between computers over the web_. 
 
-It's just like a website but specifically for data transfer. An API is served on a computer and has a specific web address (URL) just like a website. But instead of interacting with the web address through a graphically browser, you interact with the API through scripting languages. Both websites and APIs use HyperText Transfer Protocol (HTTP). 
+It's just like a website but specifically for data transfer. An API is served on a computer and has a specific web address (URL) just like a website. But instead of interacting with the web address through a graphical browser, you interact with the API through scripting languages. Both websites and APIs use HyperText Transfer Protocol (HTTP). 
 
 For our hands-on example today, we will be using a RESTful API. [REST](https://www.ibm.com/topics/rest-apis#:~:text=An%20API%2C%20or%20application%20programming,representational%20state%20transfer%20architectural%20style.), which stands Representational State Transfer, is a common API architecture that is favored for their scalability and ease of integration. They typically use [JSON](https://json.org/example.html) format for data exchange. REST APIs use standard commands for requests (from user to the API) and response (from API back to user). For example:
 
@@ -96,7 +96,9 @@ We will see examples of both of these commands in our python example.
 <br/>
 ## Why use APIs to get Data when Web Browsing is so much Easier?
 
-I mentioned earlier that using scripting languages to download geospatial data through APIs makes you more powerful.
+Using scripting languages to download geospatial data through APIs makes you a more powerful data science wizard.
+
+
 Here are the top reasons to use APIs:
 
 1. **Automation and Scalability**: Python APIs allow for the automation of data retrieval and processing. For instance, a researcher monitoring deforestation could set up a script to automatically download satellite images of a specific region at regular intervals. This is much more efficient than manually downloading each image through a web interface. In that same script, the data can be analyzed in Python's rich ecosystem of libraries. 
