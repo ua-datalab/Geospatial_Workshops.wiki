@@ -55,44 +55,16 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/forest_point_cloud.png" width=400>
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/fire_polygons.png" width=400>
 
+<br/>
+<br/>
+<br/>
+<br/>
+
+GIS and remotely sensed data have proliferated online. From imagery (satellite, airplane, drone), to stream networks, to land cover classifications, to wildfire, to wildlife, to human population, there is spatial data to represent every conceivable phenomenon that can be put on a map. 
+ 
 
 
-GIS and remotely sensed data are available in many place on the web.
 
-Here are just a few examples 
-* NOAA
-
-NEON
-
-Nasa Earth Data
-
-Earth Explorer
-
-National Map
-
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/national_map.jpg" width=150>
-
-US Census Data
-
-Data.gov
-
-3DEP
-
-National Hydrography
-
-Open Topo
-
-Geonadir
-
-Open Aerial
-
-AZGEO Data Hub
-
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/azgeo_data_hub.png" width=150>
-
-Pima County Geospatial Data Portal
-
-https://opensourcegisdata.com/state/arizona.html
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/nasa_fleet.jpeg" width=700>
  
@@ -126,8 +98,43 @@ https://opensourcegisdata.com/state/arizona.html
 [Earth Search public datasets on AWS](https://radiantearth.github.io/stac-browser/#/external/earth-search.aws.element84.com/v1/)
 
 
+## Geospatial Data Sources
 
+[Awesome list of Free GIS Data](https://freegisdata.rtwilson.com/#home)
 
+NOAA
+
+NEON
+
+Nasa Earth Data
+
+Earth Explorer
+
+National Map
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/national_map.jpg" width=150>
+
+US Census Data
+
+Data.gov
+
+3DEP
+
+National Hydrography
+
+Open Topo
+
+Geonadir
+
+Open Aerial
+
+AZGEO Data Hub
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/azgeo_data_hub.png" width=150>
+
+Pima County Geospatial Data Portal
+
+https://opensourcegisdata.com/state/arizona.html
 
 ## Vocab
 
