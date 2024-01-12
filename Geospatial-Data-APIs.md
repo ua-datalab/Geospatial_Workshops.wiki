@@ -85,11 +85,15 @@ GIS and remotely sensed data have proliferated online. From imagery (satellite, 
 
 [Another Sentinel Tutorial](https://towardsdatascience.com/deep-dive-into-esas-sentinel-api-e6ff4f9d0730)
 
+[Using NEON API in R](https://www.neonscience.org/resources/learning-hub/tutorials/neon-api-usage)
+
 ### Other Geospatial APIs
 
 [USGS Earth Explorer json API](https://m2m.cr.usgs.gov/)
 
 [Google Earth Engine](https://developers.google.com/earth-engine/tutorials/community/intro-to-python-api) 
+
+[National Ecological Observation Network (NEON)](https://data.neonscience.org/data-api/)
 
 ### STAC APIs
 
