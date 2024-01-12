@@ -60,11 +60,8 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 <br/>
 <br/>
 
-GIS and remotely sensed data have proliferated online. From imagery (satellite, airplane, drone), to stream networks, to land cover classifications, to wildfire, to wildlife, to human population, there is spatial data to represent every conceivable phenomenon that can be put on a map. 
+GIS and remotely sensed data have proliferated online. From drone imagery, to stream networks, to land cover classifications, to wildfire, to wildlife, to human population, there is spatial data to represent every conceivable phenomenon that can be put on a map. In the earth observation space, there is around 1600 satellites orbiting Earth and snapping images around the clock in a variety of band frequencies. 
  
-
-
-
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/nasa_fleet.jpeg" width=700>
  
