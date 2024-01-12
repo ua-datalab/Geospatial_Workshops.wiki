@@ -94,7 +94,7 @@ Pima County Geospatial Data Portal
 
 https://opensourcegisdata.com/state/arizona.html
 
-
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/nasa_fleet.jpeg" width=700>
  
 ### Planet Resources
 [Planet tutorials on APIs](https://university.planet.com/page/all-courses#products_apis)
@@ -128,9 +128,6 @@ https://opensourcegisdata.com/state/arizona.html
 
 
 
-### Public Satellite Imagery
-
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/nasa_fleet.jpeg" width=700>
 
 ## Vocab
 
