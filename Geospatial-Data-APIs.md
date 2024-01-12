@@ -88,7 +88,7 @@ _a set of protocols for communicating between computers over the web_.
 
 It's just like a website but specifically for data transfer. An API is served on a computer and has a specific web address (URL) just like a website. But instead of interacting with the web address through a graphically browser, you interact with the API through scripting languages. Both websites and APIs use HyperText Transfer Protocol (HTTP). 
 
-For our hands-on example today, we will be using a RESTful API. [REST](https://www.ibm.com/topics/rest-apis#:~:text=An%20API%2C%20or%20application%20programming,representational%20state%20transfer%20architectural%20style.), which stands Representational State Transfer, is a common API architecture that is favored for their scalability and ease of integration. They typically use JSON format for data exchange. REST APIs use standard commands for requests (from user to the API) and response (from API back to user). For example:
+For our hands-on example today, we will be using a RESTful API. [REST](https://www.ibm.com/topics/rest-apis#:~:text=An%20API%2C%20or%20application%20programming,representational%20state%20transfer%20architectural%20style.), which stands Representational State Transfer, is a common API architecture that is favored for their scalability and ease of integration. They typically use [JSON](https://json.org/example.html) format for data exchange. REST APIs use standard commands for requests (from user to the API) and response (from API back to user). For example:
 
 * GET: Retrieves data from a server. It’s used for reading information.
 * POST: Sends data to a server to create or update a resource. It’s often used for creating new resources.
