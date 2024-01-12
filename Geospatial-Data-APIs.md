@@ -82,7 +82,7 @@ If you are reading this material or attending this workshop, you may be in a sel
 
 ## Application Programming Interfaces (APIs)
 
-Increasingly, geospatial data our available through web application programming interfaces (API). The term API can be used in several different contexts, but for our purposes here let's define it as _a set of protocols for communicating between computers over the web_. It's just like a website but specifically for data transfer. An API is served on a computer and has a specific web address (URL) just like a website. But instead of interacting with the web address through a graphically browser, you interact with the API through scripting languages. Both websites and APIs use HyperText Transfer Protocol (HTTP). 
+Increasingly, geospatial data are available through web application programming interfaces (API). The term API can be used in several different contexts, but for our purposes here let's define it as _a set of protocols for communicating between computers over the web_. It's just like a website but specifically for data transfer. An API is served on a computer and has a specific web address (URL) just like a website. But instead of interacting with the web address through a graphically browser, you interact with the API through scripting languages. Both websites and APIs use HyperText Transfer Protocol (HTTP). 
 
 For our hands-on example today, we will be using a RESTful API. REST, which stands Representational State Transfer, is a common API architecture that is favored for their scalability and ease of integration. They typically use JSON format for data exchange. REST APIs use standard commands for requests (from user to the API) and response (from API back to user). For example:
 
