@@ -82,7 +82,7 @@ If you are reading this material or attending this workshop, you may be in a sel
 
 ## Application Programming Interfaces (APIs)
 
-Increasingly, geospatial data are available through web application programming interfaces (API). The term API can be used in several different contexts, but for our purposes here let's define it as 
+Increasingly, geospatial data are available through web application programming interfaces (API). The term API can be used in several different contexts, but for our purposes here let's define it as:
 
 _a set of protocols for communicating between computers over the web_. 
 
