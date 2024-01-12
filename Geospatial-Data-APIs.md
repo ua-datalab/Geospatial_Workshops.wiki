@@ -79,6 +79,19 @@ The vast majority of online geospatial data is downloaded through a graphical we
 
 If you are reading this material or attending this workshop, you may be in a select group that wants to do things the hard way. But with challenge comes great power! Many geospatial datasets can be searched for and downloaded through scripting languages. This allows you automate repetitive tasks and scale your imagery analysis well beyond what is possible with point-and-click computing. 
 
+
+## Application Programming Interfaces (APIs)
+
+Increasingly, geospatial data our available through web application programming interfaces (API). The term API can be used in several different contexts, but for our purposes here let's define it as _a set of protocols for communicating between computers over the web_. It's just like a website but specifically for data transfer. An API is served on a computer and has a specific web address (URL) just like a website. But instead of interacting with the web address through a graphically browser, you interact with the API through scripting languages. Both websites and APIs use HyperText Transfer Protocol (HTTP). 
+
+For our hands-on example today, we will be using a RESTful API. REST, which stands Representational State Transfer, is a common API architecture that is favored for their scalability and ease of integration. They typically use JSON format for data exchange. REST APIs use standard commands for requests (from user to the API) and response (from API back to user). For example:
+
+* GET: Retrieves data from a server. It’s used for reading information.
+* POST: Sends data to a server to create or update a resource. It’s often used for creating new resources.
+
+We will see examples of both of these commands in our python example. 
+
+
 ### Planet Resources
 [Planet tutorials on APIs](https://university.planet.com/page/all-courses#products_apis)
 
