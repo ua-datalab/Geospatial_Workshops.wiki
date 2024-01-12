@@ -101,6 +101,24 @@ We will see examples of both of these commands in our python example.
 <br/>
 ## Why use APIs to get Data when Web Browsing is so much Easier?
 
+I mentioned earlier that using scripting languages to download geospatial data through APIs makes you more powerful.
+Here are the top reasons to use APIs:
+
+1. **Automation and Scalability**: Python APIs allow for the automation of data retrieval and processing. For instance, a researcher monitoring deforestation could set up a script to automatically download satellite images of a specific region at regular intervals. This is much more efficient than manually downloading each image through a web interface. In that same script, the data can be analyzed in Python's rich ecosystem of libraries. 
+
+2. **Reproducibility and Sharing of Research**: Python scripts can be shared and reproduced by other researchers, ensuring transparency and reproducibility of the research. For example, a script used to analyze urban expansion using satellite images can be shared with the research community, allowing others to replicate the study or build upon it. 
+
+3. **Handling Large Datasets**: For large-scale projects that involve huge amounts of data, using a Python API can be much more practical. A researcher studying global water resources could write a script to handle and analyze terabytes of satellite data, a task that would be impractical through a website explorer.
+
+4. **Real-time Data Processing**: Some research might require real-time or near-real-time data processing, which can be facilitated by Python APIs. For instance, monitoring natural disasters like wildfires or floods in real-time for quick response.
+
+
+<br/>
+<br/><br/>
+<br/>
+
+
+
 ### Planet Resources
 [Planet tutorials on APIs](https://university.planet.com/page/all-courses#products_apis)
 
