@@ -79,6 +79,8 @@ The vast majority of online geospatial data is downloaded through a graphical we
 
 If you are reading this material or attending this workshop, you may be in a select group that wants to do things the hard way. But with challenge comes great power! Many geospatial datasets can be searched for and downloaded through scripting languages. This allows you automate repetitive tasks and scale your imagery analysis well beyond what is possible with point-and-click computing. 
 
+<br/>
+<br/>
 
 ## Application Programming Interfaces (APIs)
 
@@ -94,7 +96,9 @@ For our hands-on example today, we will be using a RESTful API. [REST](https://w
 * POST: Sends data to a server to create or update a resource. It’s often used for creating new resources.
 
 We will see examples of both of these commands in our python example. 
-
+<br/>
+<br/><br/>
+<br/>
 ## Why use APIs to get Data when Web Browsing is so much Easier?
 
 ### Planet Resources
