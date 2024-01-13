@@ -98,7 +98,7 @@ We will see examples of both of these commands in our python example.
 <br/>
 ## Why use APIs to get Data when Web Browsing is so much Easier?
 
-Using scripting languages to download geospatial data through APIs makes you a more powerful data science wizard.
+#### Using scripting languages to download geospatial data through APIs makes you a more powerful data science wizard.
 
 
 Here are the top reasons to use APIs:
