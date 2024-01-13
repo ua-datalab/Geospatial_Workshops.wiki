@@ -65,6 +65,7 @@ GIS and remotely sensed data have proliferated online. From drone imagery, to st
 
 ## Data Delivery
 
+### The Typical Way
 The vast majority of online geospatial data is downloaded through a graphical website. And for good reason, it's just easy! Data repositories such as [Earth Explorer](https://earthexplorer.usgs.gov/) and many others, have powerful and intuitive tools for searching and downloading data. Many of them combine a map interface with filters and search terms. For the vast majority of geospatial data seekers, these tools work perfectly. 
 <br/>
 <br/>
@@ -72,6 +73,7 @@ The vast majority of online geospatial data is downloaded through a graphical we
 <br/>
 <br/>
 
+### The Data Science Way
 If you are reading this material or attending this workshop, you may be in a select group that wants to do things the hard way. But with great challenge comes great reward! Many geospatial datasets can be searched for and downloaded through scripting languages. This allows you automate repetitive tasks and scale your imagery analysis well beyond what is possible with point-and-click computing. 
 
 <br/>
