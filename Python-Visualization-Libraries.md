@@ -4,6 +4,8 @@
 * [**geoplotlib**](https://github.com/andrea-cuttone/geoplotlib). _geoplotlib_ is a Python toolbox for visualizing geographical data and making maps.
 * [**ipyleaflet**](https://ipyleaflet.readthedocs.io/en/latest/). _ipyleaflet_ creates interactive maps in a Jupyter Notebook. 
 * [**Folium**](https://python-visualization.github.io/folium/). An alternative to _Ipyleaflet_, _Folium_ is also a bridge to `leaflet.js`. The difference between the two is that _Folium_ is built toward static visualizations, whereas _Ipyleaflet_ builds interactive widgets. A useful feature of _Folium_ is that it provides easy functionality to export an interactive map to HTML, making it a useful tool in web development.
+* [**lonboard**](https://github.com/developmentseed/lonboard). _lonboard_ is a Python library for fast, interactive geospatial vector data visualization in Jupyter.
+* [**STAC ipyleaflet**](https://github.com/MAAP-Project/stac_ipyleaflet). _STAC ipyleaflet_  is a customized version of ipyleaflet built to be an in-jupyter-notebook interactive mapping library that prioritizes access to STAC catalog data.
 * [**TorchGeo**](https://github.com/microsoft/torchgeo). [TorchGeo](https://torchgeo.readthedocs.io/en/stable/) is a PyTorch domain library, similar to [torchvision](https://pytorch.org/vision/stable/index.html), providing datasets, samplers, transforms, and pre-trained models specific to geospatial data.
 
 
