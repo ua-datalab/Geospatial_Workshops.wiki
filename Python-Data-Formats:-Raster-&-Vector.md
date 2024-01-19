@@ -95,18 +95,30 @@ Tmap
 
 ## Other References
 
-*  [A course on Geographic Data Science](https://darribas.org/gds_course/content/home.html). University of Liverpool. Dani Arribas-Bel.
-*  [An Introduction to Earth and Environmental Data Science](https://earth-env-data-science.github.io/intro.html). Ryan Abernathey.
+
+### Geospatial data analysis using Python
+
+* [A course on Geographic Data Science](https://darribas.org/gds_course/content/home.html). University of Liverpool. Dani Arribas-Bel.
+* [An Introduction to Earth and Environmental Data Science](https://earth-env-data-science.github.io/intro.html). Ryan Abernathey.
 * [Earth Lab](https://www.earthdatascience.org). Resources developed by [Earth Lab at University of Colorado](https://earthlab.colorado.edu), Boulder. The website contains, course lessons and blog posts related to earth data science.
-*   [Geographic Data Science with Python](https://geographicdata.science/book/intro.html). Sergio J. Rey, Dani Arribas-Bel, Levi J. Wolf.
+*  [Geographic Data Science with Python](https://geographicdata.science/book/intro.html). Sergio J. Rey, Dani Arribas-Bel, Levi J. Wolf.
 *  [Geospatial Data Science](https://github.com/mszell/geospatialdatascience). Michael Szell. University of Copenhagen.
 *  [Introduction to Python for Geographic Data Analysis](https://pythongis.org/index.html). Henrikki Tenkan
 en, Vuokko Heikinheimo & David Whipp.
 *  [Introduction to Spatial Data Programming with Python](https://geobgu.xyz/py/index.html).  Michael Dorman. Department of Geography and Environmental Development, Ben-Gurion University of the Negev.
 * [Jupyter Meets the Earth](https://jupytearth.org/index.html). 
 * [Project Pythia](https://projectpythia.org). An education and training hub for the geoscientific Python community.
-* [Spatial Data Management](https://geog-414.gishub.org/index.html). Qiusheng Wu. University of Tennessee, Knoxville.
-*  [The Ultimate List of GIS Formats and Geospatial File Extensions](https://gisgeography.com/gis-formats/). GISGeography.
+* [Spatial Data Management](https://geog-414.gishub.org/index.html). Qiusheng Wu. University of Tennessee, Knoxville. 
+* [The Ultimate List of GIS Formats and Geospatial File Extensions](https://gisgeography.com/gis-formats/). GISGeography.
+
+### Geospatial data analysis using R.
+
+* [CRAN Task View: Analysis of Spatial Data](https://cran.r-project.org/web/views/Spatial.html)
+* [Geocomputation with R](https://r.geocompx.org/). Robin Lovelace, Jakub Nowosad, Jannes Muenchow.
+* [Get Spatial! Using R as GIS](https://mhallwor.github.io/_pages/welcome). Michael T. Hallworth & Clark S. Rushing.
+* [Introduction to visualising spatial data in R](https://github.com/Robinlovelace/Creating-maps-in-R/blob/master/intro-spatial-rl.pdf). Robin Lovelace, James Cheshire, Rachel Oldroyd, and others.
+* [Spatial Data Science. With Applications in R](https://r-spatial.org/book/). Edzer Pebesma (Universität Münster), Roger Bivand (Norwegian School of Economics).
+* [Spatial Data Science with R and "terra"](https://rspatial.org/). 
 
 ## List of general Geo-Data Science Applications
 
