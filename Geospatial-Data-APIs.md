@@ -16,8 +16,11 @@ This session, as with the whole workshop series, is targeted to researchers with
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/16Jan24_data_apis.png" width=400>
 
+
+<br/>
+
 <figure markdown>
-  <a href="https://www.youtube.com/watch?v=LSCUuOh3-wU" target="blank" rel="open science">![Data APIs](https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/16Jan24_data_apis.png){ width="400" } </a>
+  <a href="https://www.youtube.com/watch?v=LSCUuOh3-wU" target="blank" rel="data apis">![Data APIs](https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/16Jan24_data_apis.png){ width="400" } </a>
     <figcaption>Workshop on Geospatial Data APIs</figcaption>
 </figure>
 
