@@ -14,14 +14,10 @@ This session, as with the whole workshop series, is targeted to researchers with
 
 ### Watch a Recording of the Workshop
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/16Jan24_data_apis.png" width=400>
 
-<br/>
-
-[![Alt text](https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/16Jan24_data_apis.png)](https://www.youtube.com/watch?v=LSCUuOh3-wU)
 
 <a href="https://www.youtube.com/watch?v=LSCUuOh3-wU">
-    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/16Jan24_data_apis.png" alt="Example Image" width="400" height="300"/>
+    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/16Jan24_data_apis.png" alt="Example Image" width="400" height="250"/>
 </a>
 
 
