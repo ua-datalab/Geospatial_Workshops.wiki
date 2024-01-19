@@ -16,6 +16,7 @@ This session, as with the whole workshop series, is targeted to researchers with
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/16Jan24_data_apis.png" width=400>
 
+[![Alt text](https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/16Jan24_data_apis.png)](https://www.youtube.com/watch?v=LSCUuOh3-wU)
 
 <br/>
 
