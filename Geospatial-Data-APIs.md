@@ -1,6 +1,8 @@
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/circuit_landscape.jpeg" width=400>
 
+<br/>
+
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/16Jan24_data_apis.png" width=400>
 
 
