@@ -1,7 +1,7 @@
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/circuit_landscape.jpeg" width=400>
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/16jan24_data_apis.png" width=400>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/16Jan24_data_apis.png" width=400>
 
 
 ## Session Summary
