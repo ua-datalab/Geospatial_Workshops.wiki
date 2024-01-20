@@ -10,6 +10,44 @@
 
 Depending on the type of scientific application sensor or measuring device, geoscience associated data is stored in many [formats and data types](https://gisgeography.com/gis-formats/). We need to be aware of this, so we can plan how to read data into our analysis environment.
 
+<img src="https://miro.medium.com/v2/resize:fit:2000/format:webp/1*fsbAbFwpsG2ZbSkHdqBkoQ.png" width=840>
+
+(Image credit: Florent Poux. Towards Data Science, Medium.)
+
+***
+
+## Geospatial Data File Formats
+
+### Vector File Formats
+
+These files are composed of vertices and paths. The basic elements for vector data are points, lines and polygons (areas). 
+
+| Extension | File type | Description |
+| :--: | :--: | :-- |
+|  .shp, .shx, .dbf | [Shapefile](https://en.wikipedia.org/wiki/Shapefile)  | The ESRI Shapefile has become an industry standard geospatial data format. | 
+| .GEOJSON, .JSON | [Geographic JavaScript Object Notation (GeoJSON)](https://en.wikipedia.org/wiki/GeoJSON) | GeoJSON is an [open standard](https://en.wikipedia.org/wiki/Open_standard) format designed for representing [simple geographical features](https://en.wikipedia.org/wiki/Simple_Features), along with their non-spatial attributes. It is based on the [JSON](https://en.wikipedia.org/wiki/JSON) format. |
+| .KML, .KMZ | [Keyhole Markup Language](https://en.wikipedia.org/wiki/Keyhole_Markup_Language) | KML is an [XML](https://en.wikipedia.org/wiki/XML) notation for expressing geographic annotation and visualization within two-dimensional maps and three-dimensional [Earth](https://en.wikipedia.org/wiki/Earth) browsers. | 
+
+### Raster File Formats
+
+| Extension | File type | Description |
+| :--: | :--: | :-- |
+| .dem | [Digital Elevation Model (DEM)](https://en.wikipedia.org/wiki/Digital_elevation_model) | DEM is a raster format used by the USGS to record elevation information. |
+| .tif | [GeoTIFF](https://en.wikipedia.org/wiki/GeoTIFF) | As part of the header of the TIFF file, this provides the Lat/Long boundary extent of the data. |
+| .cog | [Cloud Optimized TIFF (COG)](https://www.cogeo.org/) | An imagery format for cloud-native geospatial processing. | 
+| .LAS, .LAZ,.XYZ | [LiDAR point cloud](https://en.wikipedia.org/wiki/LAS_file_format) | File format designed for the interchange and archiving of [lidar](https://en.wikipedia.org/wiki/Lidar) [point cloud](https://en.wikipedia.org/wiki/Point_cloud) data. | 
+| .COPC | [Cloud Optimized Point Cloud](https://copc.io/) | A COPC file is a LAZ 1.4 file that stores point data organized in a clustered octree. |
+
+### Multitemporal File Formats
+
+| Extension | File type | Description |
+| :--: | :--: | :-- |
+| .nc | [Network Common Data Form (NetCDF)](https://en.wikipedia.org/wiki/NetCDF) | NetCDF is a data format that allows access, and sharing of [array-oriented](https://en.wikipedia.org/wiki/Array_programming) scientific data. |
+| .hdf | [Hierarchical Data Format (HDF)](https://en.wikipedia.org/wiki/Hierarchical_Data_Format) | HDF is a set of file formats (HDF4, HDF5) designed to store and organize large amounts of data. | 
+| .GRIB | [General Regularly-distributed Information in Binary form (GRIB)](https://en.wikipedia.org/wiki/GRIB) | GRIB is a concise data format commonly used in [meteorology](https://en.wikipedia.org/wiki/Meteorology) to store historical and [forecast](https://en.wikipedia.org/wiki/Weather_forecast) weather data. | 
+
+***
+
 ## Basic Python Libraries
 
 There is a set of basic general Python libraries that allows us to perform data analysis and data visualization. They involve a set of data structures, available mathematical operations, defined statistical analysis functions and a collection of different functions to visualize data properties.
