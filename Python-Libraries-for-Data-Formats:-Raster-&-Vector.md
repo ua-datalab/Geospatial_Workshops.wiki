@@ -74,8 +74,6 @@ There is a collection of available Python Libraries to work with spatially distr
 * [**xarray-spatial**](https://xarray-spatial.org). _Xarray-Spatial_ implements common raster analysis functions using Numba and provides an easy-to-install, easy-to-extend codebase for raster analysis.
 * [**zarr**](https://zarr.readthedocs.io/en/stable/). _Zarr_ is a format for the storage of chunked, compressed, N-dimensional arrays.
 
-
-
 ### Essential Geospatial Python libraries For Raster Data
 
 * [**GDAL**](https://gdal.org/). _GDAL_ is a translator library for [_raster_](https://en.wikipedia.org/wiki/Raster_graphics) and [_vector_](https://en.wikipedia.org/wiki/Vector_graphics) geospatial data formats that is released under an MIT style Open Source License by the [_Open Source Geospatial Foundation_](https://www.osgeo.org/).
@@ -99,6 +97,24 @@ There is a collection of available Python Libraries to work with spatially distr
 * [**PDAL**](https://pdal.io/en/latest/index.html). _PDAL_ is a C++ library for translating and manipulating [point cloud data](https://en.wikipedia.org/wiki/Point_cloud). It is very much like the [GDAL](https://gdal.org/) library which handles raster and vector data. 
 * [**laspy**](https://laspy.readthedocs.io/en/latest/index.html). [LAS](https://www.asprs.org/divisions-committees/lidar-division/laser-las-file-format-exchange-activities) (and its compressed counterpart LAZ), is a popular format for lidar point cloud and full waveform, _laspy_ reads and writes these formats and provides a Python API via Numpy Arrays.
 * [**numpy**](https://numpy.org). _NumPy_ is the fundamental library for scientific computing in Python. When combined with a reader/writer library like _LasPy_, we can store point cloud data in a NumPy array, as well as filter/process the data. NumPy is also good for general use across the geospatial domain.
+
+### Essential Python Libraries for Geospatial Data Visualization
+
+<img src="https://hvplot.holoviz.org/assets/diagram.svg" width=640>
+
+* [**Matplotlib**](https://matplotlib.org/). _Matplotlib_ is the main library for creating static, animated, and interactive visualizations in Python.
+* [**Bokeh**](https://bokeh.org/). _Bokeh_ is an interactive visualization library for modern web browsers.
+* [**Datashader**](https://datashader.org/). _Datashader_ is a graphics pipeline system for creating meaningful representations of large datasets.
+* [**Folium**](https://python-visualization.github.io/folium/latest/). _Folium_ builds on the data wrangling strengths of the Python ecosystem and the mapping strengths of the [Leaflet.js](https://leafletjs.com/) library. 
+* [**GeoPandas**](https://geopandas.org/en/stable/). _GeoPandas is an open source project to make working with geospatial data in python easier.
+* [**geoplotlib**](https://github.com/andrea-cuttone/geoplotlib). _Geoplotlib_ is a python toolbox for visualizing geographical data and making maps.
+* [**GeoViews**](https://geoviews.org/). _GeoViews_ is a Python library that makes it easy to explore and visualize geographical, meteorological, and oceanographic datasets.
+* [**Holoviews**](https://www.holoviews.org/). _HoloViews_ is an [open-source](https://github.com/holoviz/holoviews/blob/main/LICENSE.txt) Python library designed to make data analysis and visualization seamless and simple. 
+* [**hvPlot**](https://hvplot.holoviz.org/). API for data exploration and visualization.
+* [**ipyleaflet**](https://ipyleaflet.readthedocs.io/en/latest/)._Ipyleaflet_ is a [Jupyter widget](https://ipywidgets.readthedocs.io/) for [Leaflet.js](https://leafletjs.com/) , enabling interactive maps in the Jupyter notebook.  
+* [**kepler.gl**](https://kepler.gl/). _Kepler.gl_ is a geospatial analysis tool for large-scale data sets.
+
+***
 
 ## R packages
 
@@ -134,6 +150,7 @@ doParallel
 
 Tmap
 
+***
 
 ## General Geospatial Data Science References
 
@@ -205,7 +222,7 @@ Below you will find a collection of available online resources:
 
 ***
 Created: 08/18/2022;
-Updated: 01/20/2024
+Updated: 01/22/2024
 
 Carlos Lizárraga.
 
