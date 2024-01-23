@@ -116,6 +116,10 @@ There is a collection of available Python Libraries to work with spatially distr
 
 ***
 
+📝 [**See Jupyter Notebook Examples**](https://github.com/ua-datalab/Geospatial_Workshops/tree/main/notebooks) 👈 
+
+***
+
 ## R packages
 
 RGDAL
