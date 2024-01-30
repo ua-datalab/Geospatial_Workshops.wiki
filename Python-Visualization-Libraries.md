@@ -14,7 +14,7 @@ Among all visualization libraries for Python, we enlist some of the most popular
 
 * [**Altair**](https://altair-viz.github.io). Altair is a declarative statistical visualization library for Python, based on [Vega](https://vega.github.io/vega/) and [Vega-Lite](https://vega.github.io/vega-lite/). 
 * [**Bokeh**](https://bokeh.org). Bokeh is a Python library for creating interactive visualizations for modern web browsers.
-* [**Ggplot**](https://github.com/yhat/ggpy). Ggplot is a Python implementation of the grammar of graphics [ggplot2](https://ggplot2.tidyverse.org). Ggplot is not necessary a feature by feature equivalent of ggplot2, but does have some overlap. 
+* [**Ggplot**](https://github.com/yhat/ggpy). Ggplot is a Python implementation of the grammar of graphics [ggplot2](https://ggplot2.tidyverse.org). Ggplot is not necessary a feature-by-feature equivalent of ggplot2, but does have some overlap. 
 * [**HoloViews**](https://holoviews.org). HoloViews is an [open-source](https://github.com/holoviz/holoviews/blob/main/LICENSE.txt) Python library designed to make data analysis and visualization seamless and simple.
 * [**Matplotlib**](https://matplotlib.org/stable/index.html). Matplotlib is a comprehensive library for creating static, animated, and interactive visualizations in Python.
 * [**Plotly**](https://plotly.com/python/). Plotly's Python graphing library makes interactive, publication-quality graphs.
@@ -41,6 +41,13 @@ For more information, you can visit the notes on [**Data Visualization with Pyth
 
 ***
 
+### More references
+
+* [Scientists Guide to Plotting Data in Python](https://www.earthdatascience.org/courses/scientists-guide-to-plotting-data-in-python/). Earth Lab, CU Boulder.
+* [Maps in Scientific Python: Cartopy](https://earth-env-data-science.github.io/lectures/mapping_cartopy.html). An Introduction to Earth and Environmental Data Science. Ryan Abernathey, Kerry Key, Tim Crone, and Julius Busecke.
+* [Geographic Data Visualization](https://pythongis.org/part2/chapter-08/index.html). Introduction to Python for Geographic Data Analysis. Henrikki Tenkanen, Vuokko Heikinheimo & David Whipp.
+
+***
 Created: 01/29/2024;  Updated: 01/30/2024.
 
 Carlos Lizárraga.
