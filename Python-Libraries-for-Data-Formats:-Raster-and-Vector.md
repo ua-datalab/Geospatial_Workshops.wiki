@@ -4,7 +4,13 @@
 
 (Image credit: [NASA, Unsplash](https://unsplash.com/@nasa))
 
+### Watch a Recording of the Workshop
 
+
+
+<a href="https://www.youtube.com/watch?v=xSfQpG8SLg4">
+    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/16Jan24_data_apis.png" alt="Example Image" width="400" height="250"/>
+</a>
 
 ## Introduction
 
