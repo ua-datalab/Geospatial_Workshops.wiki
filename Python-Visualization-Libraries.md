@@ -1,6 +1,6 @@
 ## Data Visualization with Python
 
-<img src="https://github.com/clizarraga-UAD7/Workshops/raw/main/PythonVisualization.png" width=800>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/SanJoseExperimentalRange.png" width=800>
 
 ***
 
