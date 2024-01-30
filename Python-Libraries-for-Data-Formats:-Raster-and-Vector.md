@@ -9,7 +9,7 @@
 
 
 <a href="https://www.youtube.com/watch?v=xSfQpG8SLg4">
-    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/16Jan24_data_apis.png" alt="Example Image" width="400" height="250"/>
+    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/23Jan24_raster_vector_python.png" alt="Example Image" width="400" height="250"/>
 </a>
 
 ## Introduction
