@@ -74,7 +74,7 @@ The most prominent examples of geospatial cloud computing are [Google Earth Engi
 
 ## Cyverse
 
-src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_logo.png" width=500>
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_logo.png" width=500>
 
 [Cyverse](https://cyverse.org)
 
