@@ -1,10 +1,6 @@
 <img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/cloudy.gif" width=400>
 
 
-The future of geographic information systems (GIS) and geoinformatics is in the cloud. Geospatial data are some of the largest and most important data produced today. Working with the massive volume of GIS data that are now hosted on commercial cloud requires GIS specialists and researchers to take a cloud-native approach to working with their data.  
-
-Geospatial data formats are evolving toward being completely cloud-native, meaning that they can be instantly searched, queried, and analyzed on the cloud using cyberGIS without the expectation that they be downloaded to a local workstation or laptop for analysis. There is already a growing ecosystem of software applications for working with these data which are open-source and open-access.  
-
 ## Let's Use the Cloud!
 
 <img align="right" width="300" height="300" src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/cloud_graphic.png">
