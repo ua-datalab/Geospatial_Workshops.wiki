@@ -27,13 +27,11 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 
 <img align="right" width="100" height="30" src="https://brands.home-assistant.io/_/geo_json_events/logo.png">
 
-<img align="right" width="100" height="30" src="https://www.cogeo.org/images/logo/Cog-02.png">
+<img align="right" width="100" height="60" src="https://www.cogeo.org/images/logo/Cog-02.png">
 
-<img align="right" width="100" height="30" src="https://www.cogeo.org/images/logo/Cog-02.png">
+<img align="right" width="100" height="30" src="https://d33wubrfki0l68.cloudfront.net/22691a3c3002324451ed99f4009de8aab761e1b7/d24da/public/images-original/stac-01.png">
 
 
-
-<a href="https://cogeo.org" style="float:right" target="blank" rel="cog">![cog](https://www.cogeo.org/images/logo/Cog-02.png){ width="200" height="50" } </a> 
 
 <a href="https://stacspec.org" style="float:center" target="blank" rel="stac">![stac](https://d33wubrfki0l68.cloudfront.net/22691a3c3002324451ed99f4009de8aab761e1b7/d24da/public/images-original/stac-01.png){ width="200" height="25" } </a>
 </center> 
