@@ -51,6 +51,8 @@ Another effort to improve data sharing is the [SpatioTemporal Asset Catalog (STA
 ### Cloud Compute 
 [Cloud Computing](ide.md) is all about moving geospatial analysis and computation from your local machine to a remote machine in the cloud. This approach has several advantages over traditional desktop computing.
 
+<br/>
+<br/>
 
 Advantages of Cloud Computing
 
@@ -61,6 +63,8 @@ Advantages of Cloud Computing
 * Cloud computing allows users to access their data and applications from anywhere, on any device, at any time
 
 * Geospatial in the cloud empowers colleagues to work directly together on the same data, models, and applications. The same way that [Google Docs](https://www.google.com/docs/about/){target=_blank} allows multiple people to work on the same document at the same time
+
+<br/>
 
 <img align="right" width="200" height="200" src="images/GEE.png">
 
