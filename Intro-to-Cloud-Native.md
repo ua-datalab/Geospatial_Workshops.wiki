@@ -62,11 +62,11 @@ Another effort to improve data sharing is the [SpatioTemporal Asset Catalog (STA
 
 <br/>
 
-<img align="right" width="200" height="200" src="images/GEE.png">
+<img align="right" width="200" height="200" src="[images/](https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/GEE.png">
 
 <br/>
 
-The most prominent examples of geospatial cloud computing are [Google Earth Engine](https://earthengine.google.com/) and [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/). Both of these platforms provide access to large amounts of geospatial data and have built-in tools for analysis and visualization. <img align="right" width="300" height="300" src="images/MPC2.jpeg">You have the ability to bring your own data to these platforms by storing in cloud storage and using cloud native formats. 
+The most prominent examples of geospatial cloud computing are [Google Earth Engine](https://earthengine.google.com/) and [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/). Both of these platforms provide access to large amounts of geospatial data and have built-in tools for analysis and visualization. <img align="right" width="300" height="300" src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/MPC2.jpeg">You have the ability to bring your own data to these platforms by storing in cloud storage and using cloud native formats. 
 
 ## Cyverse
 
