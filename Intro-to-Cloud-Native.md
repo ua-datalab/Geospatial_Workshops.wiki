@@ -27,10 +27,11 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 
 <img align="right" width="100" height="30" src="https://brands.home-assistant.io/_/geo_json_events/logo.png">
 
+<img align="right" width="100" height="30" src="https://www.cogeo.org/images/logo/Cog-02.png">
+
+<img align="right" width="100" height="30" src="https://www.cogeo.org/images/logo/Cog-02.png">
 
 
-<center>
-<a href="https://geojson.io" style="float:left" target="blank" rel="geojson">![geojson](https://brands.home-assistant.io/_/geo_json_events/logo.png){ width="200" height="25" } </a>
 
 <a href="https://cogeo.org" style="float:right" target="blank" rel="cog">![cog](https://www.cogeo.org/images/logo/Cog-02.png){ width="200" height="50" } </a> 
 
