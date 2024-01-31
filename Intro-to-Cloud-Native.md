@@ -25,6 +25,10 @@ Sharing of geospatial data from cloud storage can be greatly improved with the u
 
 There is a cloud native format to fit almost any geospatial data type. For example, [GeoJSON](geojson.md) is a cloud native format for vector data, [Cloud Optimized GeoTIFF (COG)](cog.md) is a cloud native format for raster data, and [Cloud Optimized Point Cloud (COPC)](copc.md) is a cloud native format for point cloud data. [Zarr](zarr.md) is cloud native formats that can be used for multi-dimensional raster data.
 
+<img align="right" width="100" height="100" src="https://brands.home-assistant.io/_/geo_json_events/logo.png">
+
+
+
 <center>
 <a href="https://geojson.io" style="float:left" target="blank" rel="geojson">![geojson](https://brands.home-assistant.io/_/geo_json_events/logo.png){ width="200" height="25" } </a>
 
