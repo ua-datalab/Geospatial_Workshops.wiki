@@ -25,15 +25,15 @@ Sharing of geospatial data from cloud storage can be greatly improved with the u
 
 There is a cloud native format to fit almost any geospatial data type. For example, [GeoJSON](geojson.md) is a cloud native format for vector data, [Cloud Optimized GeoTIFF (COG)](cog.md) is a cloud native format for raster data, and [Cloud Optimized Point Cloud (COPC)](copc.md) is a cloud native format for point cloud data. [Zarr](zarr.md) is cloud native formats that can be used for multi-dimensional raster data.
 
-<img align="right" width="100" height="30" src="https://brands.home-assistant.io/_/geo_json_events/logo.png">
+<img align="" width="100" height="30" src="https://brands.home-assistant.io/_/geo_json_events/logo.png">
 
-<img align="right" width="100" height="60" src="https://www.cogeo.org/images/logo/Cog-02.png">
+<img align="" width="100" height="60" src="https://www.cogeo.org/images/logo/Cog-02.png">
 
-<img align="right" width="200" height="60" src="https://d33wubrfki0l68.cloudfront.net/22691a3c3002324451ed99f4009de8aab761e1b7/d24da/public/images-original/stac-01.png">
+<img align="" width="200" height="100" src="https://d33wubrfki0l68.cloudfront.net/22691a3c3002324451ed99f4009de8aab761e1b7/d24da/public/images-original/stac-01.png">
 
-<img align="right" width="200" height="60" src="https://zarr.readthedocs.io/en/stable/_static/logo1.png">
+<img align="" width="200" height="100" src="https://zarr.readthedocs.io/en/stable/_static/logo1.png">
 
-<img align="right" width="200" height="60" src="https://copc.io/COPC_IO-Logo-2color.png">
+<img align="" width="200" height="60" src="https://copc.io/COPC_IO-Logo-2color.png">
 
 
 
