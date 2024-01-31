@@ -46,7 +46,7 @@ Another effort to improve data sharing is the [SpatioTemporal Asset Catalog (STA
 <br/>
 
 ## Cloud Compute 
-[Cloud Computing](ide.md) is all about moving geospatial analysis and computation from your local machine to a remote machine in the cloud. This approach has several advantages over traditional desktop computing.
+Cloud Computing is all about moving geospatial analysis and computation from your local machine to a remote machine in the cloud. This approach has several advantages over traditional desktop computing.
 
 <br/>
 
