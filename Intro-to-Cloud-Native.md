@@ -52,7 +52,6 @@ Another effort to improve data sharing is the [SpatioTemporal Asset Catalog (STA
 [Cloud Computing](ide.md) is all about moving geospatial analysis and computation from your local machine to a remote machine in the cloud. This approach has several advantages over traditional desktop computing.
 
 <br/>
-<br/>
 
 #### Advantages of Cloud Computing
 
@@ -68,11 +67,14 @@ Another effort to improve data sharing is the [SpatioTemporal Asset Catalog (STA
 
 <img align="right" width="200" height="200" src="images/GEE.png">
 
-
-
 <br/>
 
-The most prominent examples of geospatial cloud computing are [Google Earth Engine](https://earthengine.google.com/){target=_blank} and [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/){target=_blank}. Both of these platforms provide access to large amounts of geospatial data and have built-in tools for analysis and visualization. <img align="right" width="300" height="300" src="images/MPC2.jpeg">You have the ability to bring your own data to these platforms by storing in cloud storage and using cloud native formats. 
+The most prominent examples of geospatial cloud computing are [Google Earth Engine](https://earthengine.google.com/) and [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/). Both of these platforms provide access to large amounts of geospatial data and have built-in tools for analysis and visualization. <img align="right" width="300" height="300" src="images/MPC2.jpeg">You have the ability to bring your own data to these platforms by storing in cloud storage and using cloud native formats. 
+
+## Cyverse
+
+<br/>
+<br/>
 
 ## Resources  
 
