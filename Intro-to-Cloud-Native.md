@@ -29,18 +29,12 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 
 <img align="right" width="100" height="60" src="https://www.cogeo.org/images/logo/Cog-02.png">
 
-<img align="right" width="100" height="30" src="https://d33wubrfki0l68.cloudfront.net/22691a3c3002324451ed99f4009de8aab761e1b7/d24da/public/images-original/stac-01.png">
+<img align="right" width="200" height="60" src="https://d33wubrfki0l68.cloudfront.net/22691a3c3002324451ed99f4009de8aab761e1b7/d24da/public/images-original/stac-01.png">
 
+<img align="right" width="200" height="60" src="https://zarr.readthedocs.io/en/stable/_static/logo1.png">
 
+<img align="right" width="200" height="60" src="https://copc.io/COPC_IO-Logo-2color.png">
 
-<a href="https://stacspec.org" style="float:center" target="blank" rel="stac">![stac](https://d33wubrfki0l68.cloudfront.net/22691a3c3002324451ed99f4009de8aab761e1b7/d24da/public/images-original/stac-01.png){ width="200" height="25" } </a>
-</center> 
-
-<center>
-<a href="https://zarr.readthedocs.io" style="float:left" target="blank" rel="zarr">![zarr](https://zarr.readthedocs.io/en/stable/_static/logo1.png){ width="100" } </a>
-<a href="https://docs.xarray.dev" style="float:center" target="blank" rel="xarray">![xarray](https://docs.xarray.dev/en/stable/_static/dataset-diagram-logo.png){ width="200" } </a> 
-<a href="https://copc.io" style="float:right" target="blank" rel="copc">![copc](https://copc.io/COPC_IO-Logo-2color.png){ width="200" } </a> 
-</center>
 
 
 
