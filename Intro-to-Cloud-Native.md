@@ -23,7 +23,7 @@ Utilizing existing cloud storage infrastructure eliminates the need for data pro
 ### Data Sharing 
 Sharing of geospatial data from cloud storage can be greatly improved with the use of **Cloud Native Formats**. These formats are designed to be used in the cloud and are built for http streaming. This means that users can view and analyze data without downloading the entire dataset. Analagously, this is like going from the original [Napster](https://en.wikipedia.org/wiki/Napster) model of downloading music to the Spotify model of streaming music.
 
-There is a cloud native format to fit almost any geospatial data type. For example, [GeoJSON](geojson.md) is a cloud native format for vector data, [Cloud Optimized GeoTIFF (COG)](cog.md) is a cloud native format for raster data, and [Cloud Optimized Point Cloud (COPC)](copc.md) is a cloud native format for point cloud data. [Zarr](zarr.md) is cloud native formats that can be used for multi-dimensional raster data.
+There is a cloud native format to fit almost any geospatial data type. For example, [FlatGeoBuf](https://www.gillanscience.com/cloud-native-geospatial/flatgeobuf/) is a cloud native format for vector data, [Cloud Optimized GeoTIFF (COG)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Geotiffs) is a cloud native format for raster data, and [Cloud Optimized Point Cloud (COPC)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Point-Clouds) is a cloud native format for point cloud data. [Zarr](zarr.md) is cloud native formats that can be used for multi-dimensional raster data.
 
 <img align="" width="100" height="30" src="https://brands.home-assistant.io/_/geo_json_events/logo.png">
 
