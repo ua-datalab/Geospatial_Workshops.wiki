@@ -74,6 +74,32 @@ The most prominent examples of geospatial cloud computing are [Google Earth Engi
 
 ## Cyverse
 
+To design, deploy and expand a national cyberinfrastructure for scientific research and to train scientists how to use it.
+
+16 years, $120M spent; 135,000 registered users; 1,700 peer-reviewed publications
+
+Free for UA students, staff, and faculty
+
+
+### Data Store
+
+Object cloud storage similar to Azure Blob, or Amazon S3
+I/O Accessible through website and command line
+Makes your data shareable through a URL. Stream cloud native data
+Can be public/private, shared with anyone, set permission levels
+
+
+### Discovery Environment
+
+Launch and run cloud instances of software applications like Jupyter Notebooks, QGIS, Rstudio, VSCode
+
+Large CPU, GPU, and memory resources
+
+Ability to run your own containerized software application
+
+Cacao, Jetstream2
+
+
 <image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_logo.png" width=500>
 
 [Cyverse](https://cyverse.org)
