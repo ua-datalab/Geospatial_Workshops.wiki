@@ -74,6 +74,8 @@ The most prominent examples of geospatial cloud computing are [Google Earth Engi
 
 ## Cyverse
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_float.gif" width=400>
+
 To design, deploy and expand a national cyberinfrastructure for scientific research and to train scientists how to use it.
 
 16 years, $120M spent; 135,000 registered users; 1,700 peer-reviewed publications
@@ -100,13 +102,13 @@ Ability to run your own containerized software application
 Cacao, Jetstream2
 
 
-<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_logo.png" width=500>
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_overview.png" width=500>
 
 [Cyverse](https://cyverse.org)
 
 [Cyverse Self-Guide Course](https://cyverse-learning-materials.github.io/cyverse_mooc/)
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_float.gif" width=400>
+
 
 <br/>
 <br/>
