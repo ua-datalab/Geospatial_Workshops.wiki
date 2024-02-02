@@ -80,7 +80,7 @@ The most prominent examples of geospatial cloud computing are [Google Earth Engi
 
 [Cyverse Self-Guide Course](https://cyverse-learning-materials.github.io/cyverse_mooc/)
 
-
+<img align="right" width="300" height="300" src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/cyverse_float.gif">
 
 <br/>
 <br/>
