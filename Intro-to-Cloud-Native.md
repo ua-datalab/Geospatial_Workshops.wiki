@@ -13,6 +13,8 @@ Cloud Native Geospatial aims to shift the 'Download' model by moving many aspect
 
 <br/>
 <br/>
+<br/>
+<br/>
 
 ## Data Storage
 In a Cloud Native model, geospatial data should be stored in cloud object storage and be available to anyone through a public url. Commercial object storage providers include [Amazon S3](https://aws.amazon.com/s3/), [Google Cloud Storage](https://cloud.google.com/storage), and [Microsoft Azure Blob Storage](https://azure.microsoft.com/en-us/services/storage/blobs/). For the academic and research communities, storage options include [Cyverse Data Store](https://cyverse.org/data-store) and [Open Storage Network](https://www.openstoragenetwork.org/). These are often significantly cheaper than commercial providers. 
@@ -21,6 +23,8 @@ Utilizing existing cloud storage infrastructure eliminates the need for data pro
 
 <img align="center" width="300" height="300" src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/cloud_storage.png">
 
+<br/>
+<br/>
 <br/>
 <br/>
 
@@ -41,6 +45,9 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 
 <br/>
 
+<br/>
+<br/>
+
 ### Cloud Optimized Geotiffs (COGs)
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/tiles_overviews.png" width=400>
@@ -48,6 +55,9 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 <br/>
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cog_equation.png" width=400>
+
+<br/>
+<br/>
 
 ### SpatioTemporal Asset Catalogs (STAC)
 
@@ -57,7 +67,8 @@ Another effort to improve data sharing is the [SpatioTemporal Asset Catalog (STA
 
 
 
-
+<br/>
+<br/>
 <br/>
 <br/>
 
@@ -85,6 +96,8 @@ The most prominent examples of geospatial cloud computing are [Google Earth Engi
 <img align="" width="300" height="200" src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/GEE.png">
 <img align="" width="300" height="100" src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/MPC2.jpeg">
 
+<br/>
+<br/>
 
 ## Cyverse
 
