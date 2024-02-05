@@ -43,7 +43,9 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 
 ### Cloud Optimized Geotiffs (COGs)
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/tiles_overviews.png" width=400>
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cog_equation.png" width=400>
 
 Another effort to improve data sharing is the [SpatioTemporal Asset Catalog (STAC)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/SpatioTemporal-Asset-Catalogs-(STAC)). It is a [json](https://en.wikipedia.org/wiki/JSON) based metadata and API standard for geospatial data. It's goal is to make geospatial data more easily worked with, indexed, and discovered.
 
@@ -69,8 +71,6 @@ Cloud Computing is all about moving geospatial analysis and computation from you
 * Geospatial in the cloud empowers colleagues to work directly together on the same data, models, and applications. The same way that [Google Docs](https://www.google.com/docs/about/) allows multiple people to work on the same document at the same time
 
 <br/>
-
-
 
 <br/>
 
