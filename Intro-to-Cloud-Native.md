@@ -154,6 +154,12 @@ Housed at the University of Arizona, Cyverse is a one-of-a-kind cloud computing 
 
 Cyverse is a partner in [Jetstream2](https://jetstream-cloud.org/index.html), which is a national cyberinfrastructure funded by the National Science Foundation. Housed primarily at Indiana University, Jetstream2 is cloud computing a grand scale! Any funded research in the USA could get computing allocation on Jetstream2. 
 
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/jetstream2.png" width=400>
+
+<br/>
+
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/internet2.png" width=450>
+
 ### Cacao
 
 Cyverse has developed the platform Cloud Automation & Continuous Analysis Orchestration [(CACAO)](https://cyverse.org/cacao) to make it easier to deploy and provision virtual machines in a cloud environment. Known as Infrastructure-as-code, with a few clicks, a user can generate any size of virtual computing to do their scientific analysis. Cacao is cloud agnostic which means it can run in Jetstream2 but also AWS, AZURE, and Google Cloud. 
