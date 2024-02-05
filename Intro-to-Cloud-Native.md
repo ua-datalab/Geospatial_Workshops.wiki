@@ -132,6 +132,8 @@ Housed at the University of Arizona, Cyverse is a one-of-a-kind cloud computing 
 
 ### Data Store
 
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_store.png" width=400>
+
 * Object cloud storage similar to Azure Blob, or Amazon S3
 * I/O Accessible through website and command line
 * Makes your data shareable through a URL. Stream cloud native data
