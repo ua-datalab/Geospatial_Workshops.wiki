@@ -117,14 +117,13 @@ Housed at the University of Arizona, Cyverse is a one-of-a-kind cloud computing 
 
 <br/>
 <br/>
-<br/>
 
 ### Data Store
 
-Object cloud storage similar to Azure Blob, or Amazon S3
-I/O Accessible through website and command line
-Makes your data shareable through a URL. Stream cloud native data
-Can be public/private, shared with anyone, set permission levels
+* Object cloud storage similar to Azure Blob, or Amazon S3
+* I/O Accessible through website and command line
+* Makes your data shareable through a URL. Stream cloud native data
+* Can be public/private, shared with anyone, set permission levels
 
 
 ### Discovery Environment
