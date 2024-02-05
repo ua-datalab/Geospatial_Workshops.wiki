@@ -154,11 +154,11 @@ Housed at the University of Arizona, Cyverse is a one-of-a-kind cloud computing 
 
 Cyverse is a partner in [Jetstream2](https://jetstream-cloud.org/index.html), which is a national cyberinfrastructure funded by the National Science Foundation. Housed primarily at Indiana University, Jetstream2 is cloud computing a grand scale! Any funded research in the USA could get computing allocation on Jetstream2. 
 
-<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/jetstream2.png" width=400>
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/jetstream2_logo.png" width=400>
 
 <br/>
 
-<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/internet2.png" width=450>
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/internet2.png" width=550>
 
 ### Cacao
 
