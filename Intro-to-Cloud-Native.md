@@ -10,7 +10,7 @@ GIS and Remote Sensing have become essential tools in many industries and fields
 
 Cloud Native Geospatial aims to shift the 'Download' model by moving many aspects of data storage, sharing, and compute onto the web using cloud infrastructure. These advances hold the potential to foster collaborations, promote data-driven discovery, drive scientific innovation, increase transparency and improve reproducibility.
 
-<img align="center" width="300" height="300" src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/cloud_native_model.png">
+<img align="center" width="300" src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/cloud_native_model.png">
 
 
 ## Data Storage
