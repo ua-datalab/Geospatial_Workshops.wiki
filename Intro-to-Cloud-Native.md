@@ -65,7 +65,7 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 
 Another effort to improve data sharing is the [SpatioTemporal Asset Catalog (STAC)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/SpatioTemporal-Asset-Catalogs-(STAC)). It is a [json](https://en.wikipedia.org/wiki/JSON) based metadata and API standard for geospatial data. It's goal is to make geospatial data more easily worked with, indexed, and discovered. Many groups in the geospatial world (e.g, Microsoft, Planet, NASA) have adopted STAC as a metadata standard for sharing their data. When geospatial data is described using STAC standards, the data can be anywhere in cloud storage. Discovery of STAC catalogs happens at central hubs such as [STACIndex.org](https://stacindex.org) and the [Radiant Earth Browser](https://radiantearth.github.io/stac-browser/#/). Using this model, we can build a single giant catalog for geospatial data!
 
-
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/stac_model.png" width=500>
 
 <br/>
 <br/>
