@@ -139,16 +139,24 @@ Housed at the University of Arizona, Cyverse is a one-of-a-kind cloud computing 
 * Makes your data shareable through a URL. Stream cloud native data
 * Can be public/private, shared with anyone, set permission levels
 
+<br/>
+<br/>
 
 ### Discovery Environment
 
-Launch and run cloud instances of software applications like Jupyter Notebooks, QGIS, Rstudio, VSCode
+* Launch and run cloud instances of software applications like Jupyter Notebooks, QGIS, Rstudio, VSCode
 
-Large CPU, GPU, and memory resources
+* Large CPU, GPU, and memory resources
 
-Ability to run your own containerized software application
+* Ability to run your own containerized software application
 
-Cacao, Jetstream2
+### Jetstream2
+
+Cyverse is a partner in [Jetstream2](https://jetstream-cloud.org/index.html), which is a national cyberinfrastructure funded by the National Science Foundation. Housed primarily at Indiana University, Jetstream2 is cloud computing a grand scale! Any funded research in the USA could get computing allocation on Jetstream2. 
+
+### Cacao
+
+Cyverse has developed the platform Cloud Automation & Continuous Analysis Orchestration [(CACAO)](https://cyverse.org/cacao) to make it easier to deploy and provision virtual machines in a cloud environment. 
 
 
 
