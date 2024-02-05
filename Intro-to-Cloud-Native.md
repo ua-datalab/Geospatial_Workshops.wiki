@@ -125,7 +125,7 @@ Housed at the University of Arizona, Cyverse is a one-of-a-kind cloud computing 
 <br/>
 <br/>
 
-<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_overview.png" width=700>
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_overview.png" width=800>
 
 <br/>
 <br/>
@@ -139,7 +139,6 @@ Housed at the University of Arizona, Cyverse is a one-of-a-kind cloud computing 
 * Makes your data shareable through a URL. Stream cloud native data
 * Can be public/private, shared with anyone, set permission levels
 
-<br/>
 <br/>
 
 ### Discovery Environment
@@ -160,11 +159,13 @@ Cyverse is a partner in [Jetstream2](https://jetstream-cloud.org/index.html), wh
 
 <image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/internet2.png" width=550>
 
+<br/>
+
 ### Cacao
 
 Cyverse has developed the platform Cloud Automation & Continuous Analysis Orchestration [(CACAO)](https://cyverse.org/cacao) to make it easier to deploy and provision virtual machines in a cloud environment. Known as Infrastructure-as-code, with a few clicks, a user can generate any size of virtual computing to do their scientific analysis. Cacao is cloud agnostic which means it can run in Jetstream2 but also AWS, AZURE, and Google Cloud. 
 
-
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cacao.png" width=400>
 
 
 [Cyverse](https://cyverse.org)
