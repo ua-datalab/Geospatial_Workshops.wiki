@@ -103,6 +103,8 @@ The most prominent examples of geospatial cloud computing are [Google Earth Engi
 * [Posit Workbench](https://posit.co/products/enterprise/workbench/)
 * [MyBinder.org](https://mybinder.org/)
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/IDEs" width=400>
+
 <br/>
 <br/>
 <br/>
