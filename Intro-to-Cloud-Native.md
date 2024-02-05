@@ -45,6 +45,8 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/tiles_overviews.png" width=400>
 
+<br/>
+
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cog_equation.png" width=400>
 
 Another effort to improve data sharing is the [SpatioTemporal Asset Catalog (STAC)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/SpatioTemporal-Asset-Catalogs-(STAC)). It is a [json](https://en.wikipedia.org/wiki/JSON) based metadata and API standard for geospatial data. It's goal is to make geospatial data more easily worked with, indexed, and discovered.
