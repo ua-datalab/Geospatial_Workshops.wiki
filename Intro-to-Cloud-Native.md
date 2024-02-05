@@ -122,6 +122,10 @@ The most prominent examples of geospatial cloud computing are [Google Earth Engi
 
 Housed at the University of Arizona, Cyverse is a one-of-a-kind cloud computing system for the academic and research communities. It's mission is to design, deploy and expand a national cyberinfrastructure for scientific research and to train scientists how to use it. Cyverse (originally called Iplant) has been in existence for 16 years; has spent $120M in research funds; has 135,000 registered users; and has facilitated 1,700 peer-reviewed publications across many scientific fields such as plant genetics, genomics, astronomy, geosciences, health, and agriculture. **Cyverse is completely Free for UA students, staff, and faculty.**
 
+* [Cyverse homepage](https://cyverse.org)
+
+* [Cyverse Self-Guided Course](https://cyverse-learning-materials.github.io/cyverse_mooc/)
+
 <br/>
 <br/>
 
@@ -138,6 +142,7 @@ Housed at the University of Arizona, Cyverse is a one-of-a-kind cloud computing 
 * I/O Accessible through website and command line
 * Makes your data shareable through a URL. Stream cloud native data
 * Can be public/private, shared with anyone, set permission levels
+* Data can be permanently stored in the Data Commons and receive a digital object identifyer (DOI)
 
 <br/>
 
@@ -166,12 +171,6 @@ Cyverse is a partner in [Jetstream2](https://jetstream-cloud.org/index.html), wh
 Cyverse has developed the platform Cloud Automation & Continuous Analysis Orchestration [(CACAO)](https://cyverse.org/cacao) to make it easier to deploy and provision virtual machines in a cloud environment. Known as Infrastructure-as-code, with a few clicks, a user can generate any size of virtual computing to do their scientific analysis. Cacao is cloud agnostic which means it can run in Jetstream2 but also AWS, AZURE, and Google Cloud. 
 
 <image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cacao.png" width=400>
-
-
-[Cyverse](https://cyverse.org)
-
-[Cyverse Self-Guide Course](https://cyverse-learning-materials.github.io/cyverse_mooc/)
-
 
 
 <br/>
