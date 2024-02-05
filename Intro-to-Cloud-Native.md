@@ -156,7 +156,7 @@ Cyverse is a partner in [Jetstream2](https://jetstream-cloud.org/index.html), wh
 
 ### Cacao
 
-Cyverse has developed the platform Cloud Automation & Continuous Analysis Orchestration [(CACAO)](https://cyverse.org/cacao) to make it easier to deploy and provision virtual machines in a cloud environment. 
+Cyverse has developed the platform Cloud Automation & Continuous Analysis Orchestration [(CACAO)](https://cyverse.org/cacao) to make it easier to deploy and provision virtual machines in a cloud environment. Known as Infrastructure-as-code, with a few clicks, a user can generate any size of virtual computing to do their scientific analysis. Cacao is cloud agnostic which means it can run in Jetstream2 but also AWS, AZURE, and Google Cloud. 
 
 
 
