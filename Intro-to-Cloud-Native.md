@@ -98,10 +98,13 @@ The most prominent examples of geospatial cloud computing are [Google Earth Engi
 
 ### Cloud-Based Integrated Development Environments
 
-* [Google CoLab](https://colab.google/)
-* [Github CodeSpaces](https://github.com/features/codespaces)
-* [Posit Workbench](https://posit.co/products/enterprise/workbench/)
-* [MyBinder.org](https://mybinder.org/)
+* [Google CoLab](https://colab.google/) - Google's CoLaboratory starts a Jupyter Notebook, limited in size but can be increased with subscription
+
+* [Github CodeSpaces](https://github.com/features/codespaces) - Starts a VS Code instance from a Github repository which can be variably sized (requires subscription)
+
+* [Posit Workbench](https://posit.co/products/enterprise/workbench/) - Cloud Instances of RStudio, Jupyter, and VS Code
+
+* [MyBinder.org](https://mybinder.org/) - Starts a defined environment (Rstudio, Jupyter, VS Code) from a Github repository, limited in size
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/IDEs.png" width=400>
 
