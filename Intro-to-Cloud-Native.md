@@ -1,5 +1,4 @@
-<img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/cloudy.gif" width=400>
-
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/towers_cloud.png" width=500>
 
 ## Let's Use the Cloud!
 
