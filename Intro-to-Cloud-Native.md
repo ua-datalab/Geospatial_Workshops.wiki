@@ -96,6 +96,13 @@ The most prominent examples of geospatial cloud computing are [Google Earth Engi
 <img align="" width="300" height="200" src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/GEE.png">
 <img align="" width="300" height="100" src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/MPC2.jpeg">
 
+### Cloud-Based Integrated Development Environments
+
+* [Google CoLab](https://colab.google/)
+* [Github CodeSpaces](https://github.com/features/codespaces)
+* [Posit Workbench](https://posit.co/products/enterprise/workbench/)
+* [MyBinder.org](https://mybinder.org/)
+
 <br/>
 <br/>
 <br/>
