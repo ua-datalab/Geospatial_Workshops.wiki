@@ -105,11 +105,7 @@ The most prominent examples of geospatial cloud computing are [Google Earth Engi
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_float.gif" width=400>
 
-Housed at the University of Arizona, Cyverse is a one-of-a-kind cloud computing system for the academic and research communities. It's mission is to design, deploy and expand a national cyberinfrastructure for scientific research and to train scientists how to use it.
-
-16 years, $120M spent; 135,000 registered users; 1,700 peer-reviewed publications
-
-Free for UA students, staff, and faculty
+Housed at the University of Arizona, Cyverse is a one-of-a-kind cloud computing system for the academic and research communities. It's mission is to design, deploy and expand a national cyberinfrastructure for scientific research and to train scientists how to use it. Cyverse (originally called Iplant) has been in existence for 16 years; has spent $120M in research funds; has 135,000 registered users; and has facilitated 1,700 peer-reviewed publications across many scientific fields such as plant genetics, genomics, astronomy, geosciences, health, and agriculture. **Cyverse is completely Free for UA students, staff, and faculty.**
 
 
 ### Data Store
