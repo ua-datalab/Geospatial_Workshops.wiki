@@ -98,12 +98,14 @@ The most prominent examples of geospatial cloud computing are [Google Earth Engi
 
 <br/>
 <br/>
+<br/>
+<br/>
 
 ## Cyverse
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_float.gif" width=400>
 
-To design, deploy and expand a national cyberinfrastructure for scientific research and to train scientists how to use it.
+Housed at the University of Arizona, Cyverse is a one-of-a-kind cloud computing system for the academic and research communities. It's mission is to design, deploy and expand a national cyberinfrastructure for scientific research and to train scientists how to use it.
 
 16 years, $120M spent; 135,000 registered users; 1,700 peer-reviewed publications
 
