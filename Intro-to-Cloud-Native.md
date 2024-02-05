@@ -12,6 +12,8 @@ Cloud Native Geospatial aims to shift the 'Download' model by moving many aspect
 
 <img align="center" width="300" src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cloud_native_model.png">
 
+<br/>
+<br/>
 
 ## Data Storage
 In a Cloud Native model, geospatial data should be stored in cloud object storage and be available to anyone through a public url. Commercial object storage providers include [Amazon S3](https://aws.amazon.com/s3/), [Google Cloud Storage](https://cloud.google.com/storage), and [Microsoft Azure Blob Storage](https://azure.microsoft.com/en-us/services/storage/blobs/). For the academic and research communities, storage options include [Cyverse Data Store](https://cyverse.org/data-store) and [Open Storage Network](https://www.openstoragenetwork.org/). These are often significantly cheaper than commercial providers. 
