@@ -58,7 +58,7 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 
 #### How are COGs different from XYZ and WMTS tiles?
 
-Web mapping tile services (WMTS) and XYZ tiles are primarily designed for efficient map display in web environments. Their main goal is to provide quick and seamless map visualizations over the internet by serving small, pre-defined tiles at multiple zoom levels. These tiles are ideal for web maps where users might pan and zoom around the globe, as the small tiles can be fetched and displayed rapidly.
+Web mapping tile services (WMTS) and XYZ tiles (slippy maps) are primarily designed for efficient map display in web environments. Their main goal is to provide quick and seamless map visualizations over the internet by serving small, pre-defined tiles at multiple zoom levels. These tiles are ideal for web maps where users might pan and zoom around the globe, as the small tiles can be fetched and displayed rapidly.
 
 If you want to do actual analysis, you need the full resolution of the data. COGs provide you the full resolution at customizable extents. **In summary, COGs are designed for efficient access to high-resolution raster data, while XYZ and WMTS tiles are designed for efficient map display.**
 
