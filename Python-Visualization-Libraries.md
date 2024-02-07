@@ -6,7 +6,7 @@
 
 ### Watch a Recording of the Workshop
 
-<a href="https://www.youtube.com/watch?v=LSCUuOh3-wU">
+<a href="https://www.youtube.com/watch?v=pbDO7rJskhY&list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis&index=3">
     <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_viz_screenshot.png" alt="Example Image" width="400" height="250"/>
 </a>
 
