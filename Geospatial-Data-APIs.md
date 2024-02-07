@@ -129,7 +129,7 @@ Here are the top reasons to use APIs:
 
 ## Hands-on Exercise
 
-For our hands-on exercise, we will be tapping into an API from the satellite imagery company [Planet](https://planet.com). We will be using the [python](https://www.python.org/) scripting language in a [Google Colab](https://colab.google/) [Jupyter Notebook](https://jupyter.org/) to access and visualize Planet imagery. [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/Planet_API.ipynb)
+For our hands-on exercise, we will be tapping into an API from the satellite imagery company [Planet](https://planet.com). We will be using the [python](https://www.python.org/) scripting language in a [Google Colab](https://colab.google/) [Jupyter Notebook](https://jupyter.org/) to access and visualize Planet imagery. [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/Planet_API.ipynb)
 
 <br/>
 <br/>
