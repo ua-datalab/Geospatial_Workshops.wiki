@@ -4,6 +4,12 @@
 
 ***
 
+### Watch a Recording of the Workshop
+
+<a href="https://www.youtube.com/watch?v=LSCUuOh3-wU">
+    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_viz_screenshot.png" alt="Example Image" width="400" height="250"/>
+</a>
+
 ### Introduction
 
 There are many options for doing [Data Visualization](https://en.wikipedia.org/wiki/Data_visualization) in Python. [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib) visualization library is among the most widely used plotting library and first choice for many data scientists and machine learning researchers and practitioners.
