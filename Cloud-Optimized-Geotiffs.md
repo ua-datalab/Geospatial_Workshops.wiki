@@ -1,11 +1,6 @@
 
 [Jump to hands-on lesson](#hands-on)
 
-<figure markdown>
-  ![Image title](https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/cog_logo.png){ width="200" }
-  <figcaption> </figcaption>
-</figure>
-
 <img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/cog_logo.png" width=250>
 
 
