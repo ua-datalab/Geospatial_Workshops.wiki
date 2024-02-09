@@ -33,7 +33,7 @@ Overviews are downsampled thumbnail images of the tile. A COG will have many ove
 
 <br/>
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cog_equation.png" width=400>
+
 
 ### HTTP(s) GET Range Request
 
