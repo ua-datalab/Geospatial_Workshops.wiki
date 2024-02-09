@@ -34,6 +34,12 @@ Overviews are downsampled thumbnail images of the tile. A COG will have many ove
     <figcaption>GeoTIFF pyramid by Zoom Level</figcaption>
 </figure>
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/tiles_overviews.png" width=400>
+
+<br/>
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cog_equation.png" width=400>
+
 ### HTTP(s) GET Range Request
 
 The HTTP GET Range Request, also known as [Byte Serving](https://en.wikipedia.org/wiki/Byte_serving){target=_blank}, allows a client to request specific chunks of the COG using a combination of the tiles and overviews. If you are zoomed into a specific portion of the COG, then you only request the tiles that are visible in the current view. This is the same technology that enables streaming of other media types like video and audio. 
