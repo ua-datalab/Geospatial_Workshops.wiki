@@ -1,5 +1,5 @@
 
-[Jump to :material-hand-clap: hands-on lesson :material-school: ](#hands-on)
+[Jump to hands-on lesson](#hands-on)
 
 <figure markdown>
   ![Image title](images/cog_logo.png){ width="200" }
