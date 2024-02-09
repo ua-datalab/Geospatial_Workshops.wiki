@@ -111,7 +111,7 @@ ___
 
 # Hands On
 
-## {Stream COGs into QGIS](https://www.gillanscience.com/cloud-native-geospatial/cog/#stream-cogs-into-qgis)
+## [Stream COGs into QGIS](https://www.gillanscience.com/cloud-native-geospatial/cog/#stream-cogs-into-qgis)
 
 If you are unfamiliar with QGIS, here are 3 ways to use the open-source program
 
