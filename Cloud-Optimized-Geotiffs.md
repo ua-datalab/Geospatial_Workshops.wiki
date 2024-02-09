@@ -123,46 +123,13 @@ Geospatial Data Abstration Library (GDAL) is an open source library for working 
 The lastest versions of [GDAL](https://gdal.org){target=_blank} (>v3.1) have [COG generator](https://gdal.org/drivers/raster/cog.html){target=_blank} installed by default.
 
 
-
-
 ## **Use Cyverse to Store and Share Your COG**
 
-### Graphic User Interface (GUI)
-
-* Go to https://de.cyverse.org/
-
-* Login to Cyverse and then go to the Data Store
-
-![](images/data_store.png){ width="600" align="center" }
-
-* Create a new folder
-![](images/folder.png){ width="90" align="center" }
-
-![](images/folder2.png){ width="500" align="center" }
-
-* Go into the new folder
-* Drag and drop the COG into the folder
-* Navigate one folder up
-* Click the 3dot menu to the far right of your new folder and select "Share"
-
-![](images/folder3.png){ width="600" align="center" }
-
-* Type 'anonymous' in the search bar and select the 'anonymous' user. This will make your COG publically available and able to stream out. 
-
-![](images/sharing.png){ width="300" align="center" }
-
-* Once you COG has been uploaded, please click on the 3dot menu to the far right of your COG and select "Public Link"
-
-![](images/public_link.png){ width="200" align="center" }
-
-* Copy the link and paste it into the [CogEO Viewer](https://www.cogeo.org/map/){target=_blank} to view your COG
-
-* Alternatively, you can paste the link into QGIS to stream the COG into the application
 
 ## Additional Resources
 
-[COGS in Production blog post by Sean Rennie](https://sean-rennie.medium.com/cogs-in-production-e9a42c7f54e4){target=_blank}
+[COGS in Production blog post by Sean Rennie](https://sean-rennie.medium.com/cogs-in-production-e9a42c7f54e4)
 
-[Blog on COGs](https://www.postholer.com/portfolio/index.php?example=serverless){target=_blank}
+[Blog on COGs](https://www.postholer.com/portfolio/index.php?example=serverless)
 
-[Mapscaping on COGS](https://mapscaping.com/complete-guide-to-cloud-optimized-geotiffs/){target=_blank}
+[Mapscaping on COGS](https://mapscaping.com/complete-guide-to-cloud-optimized-geotiffs/)
