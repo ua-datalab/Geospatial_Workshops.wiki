@@ -68,7 +68,7 @@ ___
 * You can stream COGs into ArcGIS Pro following this [tutorial](https://opengislab.com/blog/2021/4/25/accessing-cloud-optimized-geotiffs-in-arcgis-pro).
 
 
-* You can [import](https://developers.google.com/earth-engine/guides/image_overview){target=_blank} and [export](https://developers.google.com/earth-engine/guides/exporting_images){target=_blank} Cloud Optimized Geotiffs in GEE
+* You can [import](https://developers.google.com/earth-engine/guides/image_overview) and [export](https://developers.google.com/earth-engine/guides/exporting_images) Cloud Optimized Geotiffs in GEE
 
 ___
 
@@ -76,11 +76,11 @@ ___
 
 Creating COGs can be accomplished using:
 
-* [GDAL](https://gdal.org){target=_blank} command line tool. See [Hands On Lesson](#create-cogs-with-gdal)
+* [GDAL](https://gdal.org)command line tool. See [Hands On Lesson](#create-cogs-with-gdal)
 
-* [Cogger](https://github.com/airbusgeo/cogger){target=_blank} is a rapid COG generator from GeoTIFF
+* [Cogger](https://github.com/airbusgeo/cogger) is a rapid COG generator from GeoTIFF
 
-* In the python ecosystem [rio-cogeo](https://github.com/cogeotiff/rio-cogeo){target=_blank} is a RasterIO plugin to create and validate COGs 
+* In the python ecosystem [rio-cogeo](https://github.com/cogeotiff/rio-cogeo) is a RasterIO plugin to create and validate COGs. This is a python binding, meaning you still have to have GDAL installed on the computer where you are running the python code.  
 
 ___
 
