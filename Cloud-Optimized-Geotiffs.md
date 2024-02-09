@@ -29,11 +29,6 @@ Tiles are small, regular, and independent parts of a larger map. They are typica
 
 Overviews are downsampled thumbnail images of the tile. A COG will have many overviews matched to each [Zoom Level](https://wiki.openstreetmap.org/wiki/Zoom_levels){target=_blank}.
 
-<figure markdown>
-  <a href="https://github.com/tyson-swetnam/agic-2022/raw/main/assets/images/geotiff_pyramid.png" target="blank" rel="geotiff_pyramid">![geotiff_pyramid](https://github.com/tyson-swetnam/agic-2022/raw/main/assets/images/geotiff_pyramid.png){ width="500" } </a>
-    <figcaption>GeoTIFF pyramid by Zoom Level</figcaption>
-</figure>
-
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/tiles_overviews.png" width=400>
 
 <br/>
