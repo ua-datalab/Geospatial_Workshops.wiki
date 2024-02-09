@@ -94,10 +94,12 @@ Creating COGs can be accomplished using:
 ___
 
 <br/>
-<br/>
 
 ### Stream COGs out of Cyverse Data Store
 
+Please see [this tutorial](https://www.gillanscience.com/cloud-native-geospatial/cog/#use-cyverse-to-store-and-share-your-cog) to learn how to use the Cyverse Data Store and stream COGs from it. 
+
+<br/>
 
 ### If I have COGs, do I still need a tile server? 
 The breakthrough of COGs is that they have internal tiling which allows them to be streamed into applications without the need for an additional tile server. For most individuals and small organizations, this should be all you need. 
