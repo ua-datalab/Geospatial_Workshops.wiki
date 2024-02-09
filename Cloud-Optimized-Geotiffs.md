@@ -87,7 +87,7 @@ ___
 ### Stream COGs out of Cyverse Data Store
 
 
-## If I have COGs, do I still need a tile server? 
+### If I have COGs, do I still need a tile server? 
 The breakthrough of COGs is that they have internal tiling which allows them to be streamed into applications without the need for an additional tile server. For most individuals and small organizations, this should be all you need. 
 
 However, there are a few reasons why you might still want to use a tile server with COGs:
@@ -98,7 +98,7 @@ However, there are a few reasons why you might still want to use a tile server w
 
 * Security: Tile servers can be used to encrypt tiles, which can help to protect them from unauthorized access. If you are streaming COGs to a large number of clients or if you need to ensure that your tiles are secure, then I recommend using a tile server. However, if you are only streaming COGs to a small number of clients and you do not need to worry about security, then you can use the built-in tiles in COGs.
 
-## How are COGs different from XYZ and WMTS tiles?
+### How are COGs different from XYZ and WMTS tiles?
 
 Web mapping tile services (WMTS) and XYZ tiles are primarily designed for efficient map display in web environments. Their main goal is to provide quick and seamless map visualizations over the internet by serving small, pre-defined tiles at multiple zoom levels. These tiles are ideal for web maps where users might pan and zoom around the globe, as the small tiles can be fetched and displayed rapidly.
 
@@ -114,7 +114,7 @@ ___
 
 
 
-## Additional Resources
+### Additional Resources
 
 [COGS in Production blog post by Sean Rennie](https://sean-rennie.medium.com/cogs-in-production-e9a42c7f54e4)
 
