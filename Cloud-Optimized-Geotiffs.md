@@ -27,7 +27,7 @@ Tiles are small, regular, and independent parts of a larger map. They are typica
 
 ### Overviews 
 
-Overviews are downsampled thumbnail images of the tile. A COG will have many overviews matched to each [Zoom Level](https://wiki.openstreetmap.org/wiki/Zoom_levels){target=_blank}.
+Overviews are downsampled thumbnail images of the tile. A COG will have many overviews matched to each [Zoom Level](https://wiki.openstreetmap.org/wiki/Zoom_levels).
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/tiles_overviews.png" width=400>
 
@@ -47,14 +47,14 @@ ___
 There are numerous cloud based data stores hosting COGs, take a look through a few of these:
 
 
-* [Microsoft Planetary Computer Catalog](https://planetarycomputer.microsoft.com/catalog){target=_blank} - most of the imagery datasets in Planetary Computer are hosted as COGs. You can also view the catalog through the Planetary Computer [STAC API browser](https://radiantearth.github.io/stac-browser/#/external/planetarycomputer.microsoft.com/api/stac/v1/){target=_blank} 
+* [Microsoft Planetary Computer Catalog](https://planetarycomputer.microsoft.com/catalog) - most of the imagery datasets in Planetary Computer are hosted as COGs. You can also view the catalog through the Planetary Computer [STAC API browser](https://radiantearth.github.io/stac-browser/#/external/planetarycomputer.microsoft.com/api/stac/v1/)
 
-* [ESA Sentinel-2 COGs](https://registry.opendata.aws/sentinel-2-l2a-cogs/){target=_blank}
+* [ESA Sentinel-2 COGs](https://registry.opendata.aws/sentinel-2-l2a-cogs/)
 
 
 * [Planet](https://www.planet.com/) is streaming out their imagery as COGs. You can also do simple analysis of COGs directly within the Planet platform. 
 
-* This [example COG](https://www.cogeo.org/map/#/url/https%3A%2F%2Fdata.cyverse.org%2Fdav-anon%2Fiplant%2Fhome%2Fjgillan%2FSTAC_drone%2F22_2_ortho_cog.tif/center/-110.84602,31.78408/zoom/18){target=_blank} is a drone orthomosaic that is hosted in Cyverse Data Store. We can stream it to the [CogEO Viewer](https://www.cogeo.org/map/){target=_blank}. 
+* This [example COG](https://www.cogeo.org/map/#/url/https%3A%2F%2Fdata.cyverse.org%2Fdav-anon%2Fiplant%2Fhome%2Fjgillan%2FSTAC_drone%2F22_2_ortho_cog.tif/center/-110.84602,31.78408/zoom/18){target=_blank} is a drone orthomosaic that is hosted in Cyverse Data Store. We can stream it to the [CogEO Viewer](https://www.cogeo.org/map/). 
 
 * Here is another [example](https://www.cogeo.org/map/#/url/https%3A%2F%2Foin-hotosm.s3.us-east-1.amazonaws.com%2F64d1bd4419cb3a000147a56a%2F0%2F64d1bd4419cb3a000147a56b.tif/center/-90.68608,42.49636/zoom/17){target=_blank} of drone imagery COG from [OpenAerialMap](https://openaerialmap.org/){target=_blank}. The data is hosted on AWS and streamed to the [CogEO Viewer](https://www.cogeo.org/map/){target=_blank}. 
 ___
