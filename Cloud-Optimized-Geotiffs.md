@@ -63,7 +63,7 @@ ___
 
 **COGs are geotiffs**, so any software application that can read and work with geotiffs will be able to read and work with COGs. This includes QGIS, ArcGIS, and Google Earth Engine.
 
-* Stream COGs into QGIS see [Hands On Lesson](#hands-on)
+* Learn how to Stream COGs into QGIS with this [tutorial](https://www.gillanscience.com/cloud-native-geospatial/cog/#stream-cogs-into-qgis)
 
 * You can stream COGs into ArcGIS Pro following this [tutorial](https://opengislab.com/blog/2021/4/25/accessing-cloud-optimized-geotiffs-in-arcgis-pro).
 
@@ -76,13 +76,16 @@ ___
 
 Creating COGs can be accomplished using:
 
-* [GDAL](https://gdal.org)command line tool. See [Hands On Lesson](#create-cogs-with-gdal)
+* [GDAL](https://gdal.org)command line tool. See [this tutorial](https://www.gillanscience.com/cloud-native-geospatial/cog/#create-cogs-with-gdal) on using GDAL.
 
 * [Cogger](https://github.com/airbusgeo/cogger) is a rapid COG generator from GeoTIFF
 
 * In the python ecosystem [rio-cogeo](https://github.com/cogeotiff/rio-cogeo) is a RasterIO plugin to create and validate COGs. This is a python binding, meaning you still have to have GDAL installed on the computer where you are running the python code.  
 
 ___
+
+### Stream COGs out of Cyverse Data Store
+
 
 ## If I have COGs, do I still need a tile server? 
 The breakthrough of COGs is that they have internal tiling which allows them to be streamed into applications without the need for an additional tile server. For most individuals and small organizations, this should be all you need. 
@@ -109,21 +112,6 @@ That's where formats like Cloud Optimized GeoTIFFs (COGs) come into play. COGs a
 
 ___
 
-# Hands On
-
-## [Stream COGs into QGIS](https://www.gillanscience.com/cloud-native-geospatial/cog/#stream-cogs-into-qgis)
-
-<br/>
-
-
-## [Create COGs with GDAL](https://www.gillanscience.com/cloud-native-geospatial/cog/#create-cogs-with-gdal)
-
-Geospatial Data Abstration Library (GDAL) is an open source library for working with geospatial data. [Most GIS software](https://gdal.org/software_using_gdal.html#software-using-gdal){target=_blank} use GDAL. For regular users, GDAL is a command line tool.
-
-The lastest versions of [GDAL](https://gdal.org){target=_blank} (>v3.1) have [COG generator](https://gdal.org/drivers/raster/cog.html){target=_blank} installed by default.
-
-
-## **Use Cyverse to Store and Share Your COG**
 
 
 ## Additional Resources
