@@ -43,6 +43,9 @@ The HTTP GET Range Request, also known as [Byte Serving](https://en.wikipedia.or
 Check out the [COG Specification](https://github.com/cogeotiff/cog-spec/blob/master/spec.md)
 ___
 
+<br/>
+<br/>
+
 ### Example COGs on the internet
 There are numerous cloud based data stores hosting COGs, take a look through a few of these:
 
@@ -59,6 +62,9 @@ There are numerous cloud based data stores hosting COGs, take a look through a f
 * Here is another [example](https://www.cogeo.org/map/#/url/https%3A%2F%2Foin-hotosm.s3.us-east-1.amazonaws.com%2F64d1bd4419cb3a000147a56a%2F0%2F64d1bd4419cb3a000147a56b.tif/center/-90.68608,42.49636/zoom/17) of drone imagery COG from [OpenAerialMap](https://openaerialmap.org/). The data is hosted on AWS and streamed to the [CogEO Viewer](https://www.cogeo.org/map/). 
 ___
 
+<br/>
+<br/>
+
 ### Applications that can use COGs
 
 **COGs are geotiffs**, so any software application that can read and work with geotiffs will be able to read and work with COGs. This includes QGIS, ArcGIS, and Google Earth Engine.
@@ -72,6 +78,9 @@ ___
 
 ___
 
+<br/>
+<br/>
+
 ### Creating Your Own COGs
 
 Creating COGs can be accomplished using:
@@ -83,6 +92,9 @@ Creating COGs can be accomplished using:
 * In the python ecosystem [rio-cogeo](https://github.com/cogeotiff/rio-cogeo) is a RasterIO plugin to create and validate COGs. This is a python binding, meaning you still have to have GDAL installed on the computer where you are running the python code.  
 
 ___
+
+<br/>
+<br/>
 
 ### Stream COGs out of Cyverse Data Store
 
@@ -112,6 +124,8 @@ That's where formats like Cloud Optimized GeoTIFFs (COGs) come into play. COGs a
 
 ___
 
+<br/>
+<br/>
 
 
 ### Additional Resources
