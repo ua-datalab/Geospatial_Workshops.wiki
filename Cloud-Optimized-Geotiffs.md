@@ -6,6 +6,9 @@
   <figcaption> </figcaption>
 </figure>
 
+<img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/cog_logo.png" width=250>
+
+
 ### Background
 
 The [TIFF file format (Tagged Image File Format)](https://en.wikipedia.org/wiki/TIFF){target=_blank} is an old format dating back to 1992. TIFF are great for high-resolution verbatim [raster images](https://en.wikipedia.org/wiki/Raster_graphics){target=_blank}. TIFF are still used a bit in high-end photography, but where it has really grown a second life is in digital cartography. The variation called [GeoTIFF](https://en.wikipedia.org/wiki/GeoTIFF){target=_blank} has been widely adopted as a way to share satellite images and other satellite data.
