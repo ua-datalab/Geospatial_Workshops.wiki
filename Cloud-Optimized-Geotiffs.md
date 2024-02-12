@@ -1,6 +1,4 @@
 
-[Jump to hands-on lesson](#hands-on)
-
 <img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/cog_logo.png" width=250>
 
 
