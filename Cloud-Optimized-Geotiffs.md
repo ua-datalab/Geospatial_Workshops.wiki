@@ -60,7 +60,7 @@ ___
 <br/>
 <br/>
 
-### Example COGs on the internet
+## Example COGs on the internet
 There are numerous cloud based data stores hosting COGs, take a look through a few of these:
 
 
@@ -79,7 +79,7 @@ ___
 <br/>
 <br/>
 
-### Applications that can use COGs
+## Applications that can use COGs
 
 **COGs are geotiffs**, so any software application that can read and work with geotiffs will be able to read and work with COGs. This includes QGIS, ArcGIS, and Google Earth Engine.
 
@@ -95,7 +95,7 @@ ___
 <br/>
 <br/>
 
-### Creating Your Own COGs
+## Creating Your Own COGs
 
 Creating COGs can be accomplished using:
 
@@ -109,13 +109,20 @@ ___
 
 <br/>
 
-### Stream COGs out of Cyverse Data Store
+## Stream COGs out of Cyverse Data Store
 
 Please see [this tutorial](https://www.gillanscience.com/cloud-native-geospatial/cog/#use-cyverse-to-store-and-share-your-cog) to learn how to use the Cyverse Data Store and stream COGs from it. 
 
+___
+
 <br/>
 
-### If I have COGs, do I still need a tile server? 
+## Jupyter Notebook Example
+
+To solidify our understanding of COGs, let's do a hands-on example using a Jupyter Notebook hosted in Google Colab. The Notebook will show you how to write code to bring COGs into your python environment and do some simple analysis. [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/COGs.ipynb)
+
+
+## If I have COGs, do I still need a tile server? 
 The breakthrough of COGs is that they have internal tiling which allows them to be streamed into applications without the need for an additional tile server. For most individuals and small organizations, this should be all you need. 
 
 However, there are a few reasons why you might still want to use a tile server with COGs:
@@ -126,7 +133,7 @@ However, there are a few reasons why you might still want to use a tile server w
 
 * Security: Tile servers can be used to encrypt tiles, which can help to protect them from unauthorized access. If you are streaming COGs to a large number of clients or if you need to ensure that your tiles are secure, then I recommend using a tile server. However, if you are only streaming COGs to a small number of clients and you do not need to worry about security, then you can use the built-in tiles in COGs.
 
-### How are COGs different from XYZ and WMTS tiles?
+## How are COGs different from XYZ and WMTS tiles?
 
 Web mapping tile services (WMTS) and XYZ tiles are primarily designed for efficient map display in web environments. Their main goal is to provide quick and seamless map visualizations over the internet by serving small, pre-defined tiles at multiple zoom levels. These tiles are ideal for web maps where users might pan and zoom around the globe, as the small tiles can be fetched and displayed rapidly.
 
