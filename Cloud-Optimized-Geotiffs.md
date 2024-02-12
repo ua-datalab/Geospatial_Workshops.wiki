@@ -121,6 +121,9 @@ ___
 
 To solidify our understanding of COGs, let's do a hands-on example using a Jupyter Notebook hosted in Google Colab. The Notebook will show you how to write code to bring COGs into your python environment and do some simple analysis. [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/COGs.ipynb)
 
+___
+
+<br/>
 
 ## If I have COGs, do I still need a tile server? 
 The breakthrough of COGs is that they have internal tiling which allows them to be streamed into applications without the need for an additional tile server. For most individuals and small organizations, this should be all you need. 
