@@ -6,6 +6,7 @@
 
 ## Modes of Getting Data Through HTTP
 
+### Traditional Download
 1. The typical model of getting geospatial data is to download it to your local hard disk and analyze it using local resources. Because geospatial data can often be quite large, you may be filling up your local hard disk unnecessarily. Very often we are concerned with a small area of interest, but need to download a large file (e.g., satellite imagery scene). 
 
 2. Alternatively, many applications (QGIS, ArcGIS, python) can retrieve the data from a url and bring it into the memory of your application. They data is not 'downloaded', but temporarily loaded in your application. However, large file sizes can quickly max out your memory. 
