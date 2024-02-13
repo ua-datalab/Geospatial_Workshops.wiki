@@ -3,7 +3,7 @@
 
 ### Watch a Recording of the Workshop
 
-<a href="https://www.youtube.com/watch?v=LSCUuOh3-wU">
+<a href="https://www.youtube.com/watch?v=UfdpzyD-f3g">
     <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cloud_native_video.png" alt="Example Image" width="400" height="250"/>
 </a>
 
