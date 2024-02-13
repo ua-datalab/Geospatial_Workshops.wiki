@@ -1,5 +1,12 @@
 <image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/towers_cloud.png" width=500>
 
+
+### Watch a Recording of the Workshop
+
+<a href="https://www.youtube.com/watch?v=LSCUuOh3-wU">
+    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cloud_native_video.png" alt="Example Image" width="400" height="250"/>
+</a>
+
 ## Let's Use the Cloud!
 
 <img align="right" width="300" height="300" src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/cloud_graphic.png">
