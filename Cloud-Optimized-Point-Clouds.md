@@ -11,3 +11,5 @@
 The [Cloud Optimized Point Cloud](https://copc.io/) developed by [HOBU](https://hobu.co/) is similar in concept to the [COG](Cloud-Optimized-Geotiffs). It is an `.laz`(lasZip) format with additional point data organized in a clustered [octree](https://en.wikipedia.org/wiki/Octree). This is similar to how a COG uses overviews and tiles. The octree organization allows for http streaming of point cloud data from cloud storage (AWS S3, Google Cloud Storage, Azure Blob Storage, etc.) to a web browser or other applications. Just like a [COG](Cloud-Optimized-Geotiffs), it enables you to stream portions of point cloud and eliminates the need to download large datasets to a local machine for visualization and analysis. 
 
 COPC is based on the open source compression file format, `*.LAZ`, which was developed by Martin Isenburg and is licensed by his company [RapidLASso](https://rapidlasso.de/) 
+
+For technical information on the formats, see the [COPC Specification](https://copc.io/copc-specification-1.0.pdf) and the [LAS Standard](https://www.asprs.org/a/society/committees/standards/LAS_1_4_r13.pdf).
