@@ -18,8 +18,6 @@ For technical information on the formats, see the [COPC Specification](https://c
 
 Here is a drone-based point cloud in the COPC format. It is 686 mb and stored in Cyverse Data Store [here](https://data.cyverse.org/dav-anon/iplant/home/jgillan/USGA/imagery_products/hole17_point_cloud.copc.laz). You can view it [here](https://viewer.copc.io?state=ee15e0b9ae036865eaada9f398c2d27de94c2cde71bd92cf117156296bf46ab0) using the [COPC Viewer](https://viewer.copc.io/).
 
-<a href="https://viewer.copc.io?state=ee15e0b9ae036865eaada9f398c2d27de94c2cde71bd92cf117156296bf46ab0" style="float:center" target="blank" rel="copc">![copc](https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/copc1.png){ width="400" } </a> 
-
 <a href="https://viewer.copc.io?state=ee15e0b9ae036865eaada9f398c2d27de94c2cde71bd92cf117156296bf46ab0" target="blank" rel="copc">
   <img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/copc1.png" width="400" style="display: block; margin: auto;">
 </a>
