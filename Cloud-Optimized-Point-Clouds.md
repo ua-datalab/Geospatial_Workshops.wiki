@@ -1,7 +1,7 @@
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/lidar_tree%20(1).png" width=300>
 
-<a href="https://copc.io" style="float:center" target="blank" rel="copc">![copc](https://copc.io/COPC_IO-Logo-2color.png){ width="200" } </a> 
+<a href="https://copc.io" style="float:center" target="blank" rel="copc">![copc](https://copc.io/COPC_IO-Logo-2color.png) width="200" </a> 
 
 <br/>
 
