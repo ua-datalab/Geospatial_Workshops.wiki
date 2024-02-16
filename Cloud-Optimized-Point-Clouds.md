@@ -13,3 +13,7 @@ The [Cloud Optimized Point Cloud](https://copc.io/) developed by [HOBU](https://
 COPC is based on the open source compression file format, `*.LAZ`, which was developed by Martin Isenburg and is licensed by his company [RapidLASso](https://rapidlasso.de/) 
 
 For technical information on the formats, see the [COPC Specification](https://copc.io/copc-specification-1.0.pdf) and the [LAS Standard](https://www.asprs.org/a/society/committees/standards/LAS_1_4_r13.pdf).
+
+## Example COPCs Online
+
+Here is a drone-based point cloud in the COPC format. It is 686 mb and stored in Cyverse Data Store [here](https://data.cyverse.org/dav-anon/iplant/home/jgillan/USGA/imagery_products/hole17_point_cloud.copc.laz){target=_blank}. You can view it [here](https://viewer.copc.io?state=ee15e0b9ae036865eaada9f398c2d27de94c2cde71bd92cf117156296bf46ab0) using the [COPC Viewer](https://viewer.copc.io/).
