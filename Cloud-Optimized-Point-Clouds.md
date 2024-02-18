@@ -10,6 +10,8 @@ Point clouds are 3D representations of the world created through [photogrammetry
 <br/>
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/point_cloud_examples.png" width=600>
+
+<br/>
 <br/>
 
 <img src="https://copc.io/COPC_IO-Logo-2color.png" width=300>
