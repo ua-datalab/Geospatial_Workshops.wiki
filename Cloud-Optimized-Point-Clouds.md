@@ -2,6 +2,7 @@
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/lidar_tree%20(1).png" width=300>
 
 <br/>
+
 ## Geospatial Point Clouds
 
 Point clouds are 3D representations of the world created through [photogrammetry](https://www.youtube.com/watch?v=Blr3suSQt-Q) or [LiDAR](https://www.youtube.com/watch?v=H2-Yp30TGk4) scanning. Point clouds typically consist of thousands to millions of points arranged in a 3D coordinate system with the hope that they represent true dimensions of real world objects and landscapes. 
