@@ -56,7 +56,7 @@ HoBu was contracted by the USGS to process all of the 3DEP lidar data, these are
 
 
 
-For tips on installing QGIS click [here] (https://www.gillanscience.com/cloud-native-geospatial/copc/#stream-copcs-into-qgis)
+For tips on installing QGIS click [here](https://www.gillanscience.com/cloud-native-geospatial/copc/#stream-copcs-into-qgis)
 
 <br/>
 
