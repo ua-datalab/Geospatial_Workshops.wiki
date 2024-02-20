@@ -9,7 +9,7 @@ Point clouds are 3D representations of the world created through [photogrammetry
 
 <br/>
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/point_cloud_examples.png" width=600>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/point_cloud_examples.png" width=800>
 
 <br/>
 <br/>
@@ -88,6 +88,9 @@ The best toolset to create your own COPC point clouds is [Point Data Abstraction
     You should now have the `copc.laz` file in your directory. The new file should be larger (1.6 m) than the original `laz` file (1.0 m). This is because the `copc.laz` file has additional data that is used to organize the point cloud into an octree.
 
 4. You can upload your file `tree.copc.laz' to Cyverse Data Store for streaming into applications. Please see [this material](cog.md#use-cyverse-to-store-and-share-your-cog) for a tutorial of uploading to Cyverse Data Store. 
+
+<br/>
+<br/>
 
 ## Entwine Point Tiles
 
