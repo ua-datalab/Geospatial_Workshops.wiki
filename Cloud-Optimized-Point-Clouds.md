@@ -74,3 +74,33 @@ Now that you have access to QGIS, let's stream a COPC into the application.
     * The next example is 3DEP LiDAR data over Prescott, AZ which is also stored in the Cyverse Data Store: https://data.cyverse.org/dav-anon/iplant/home/tswetnam/agic-2022/USGS_LPC_AZ_VerdeKaibab_B2_TL_2018_LAS_2019.copc.laz
 
 5. Click "Add" and the point cloud will stream into QGIS. By default, the point cloud will be displayed in 2D. You can change to a 3D view by going to 'View' menu and selecting '3D map views' and then 'New 3D Map View'
+
+
+## Create your own COPC
+
+![blah](https://pdal.io/_images/pdal_logo.png){ width="100" align="right" }
+
+The best toolset to create your own COPC point clouds is [Point Data Abstraction Library (PDAL)](https://pdal.io), which is a command line tool for translating and manipulating point cloud data.
+
+??? Tip "Installing PDAL"
+
+    **Install to local machine to system PATH:** <br/>
+    https://pdal.io/en/2.6.0/download.html#download
+
+    **Install using conda:** <br/>
+    `conda create --yes --name pdal --channel conda-forge pdal`
+
+1. Download a small `laz` file from Cyverse Data Store [here](https://data.cyverse.org/dav-anon/iplant/home/jgillan/cog_test/tree.laz
+){target=_blank}
+
+2. Go into the directory where you downloaded the file
+
+    On the command line, you would type: <br/>
+    `cd ~/Downloads`
+
+3. Execute the PDAL command to convert the `laz` file to `copc.laz`: <br/>
+    `pdal translate tree.laz tree.copc.laz`
+
+    You should now have the `copc.laz` file in your directory. The new file should be larger (1.6 m) than the original `laz` file (1.0 m). This is because the `copc.laz` file has additional data that is used to organize the point cloud into an octree.
+
+4. You can upload your file `tree.copc.laz' to Cyverse Data Store for streaming into applications. Please see [this material](cog.md#use-cyverse-to-store-and-share-your-cog) for a tutorial of uploading to Cyverse Data Store. 
