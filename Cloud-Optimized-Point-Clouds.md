@@ -83,10 +83,8 @@ Now that you have access to QGIS, let's stream a COPC into the application.
 The best toolset to create your own COPC point clouds is [Point Data Abstraction Library (PDAL)](https://pdal.io), which is a command line tool for translating and manipulating point cloud data.
 
 Installing PDAL
-
     * Install to local machine to system PATH: <br/>
     https://pdal.io/en/2.6.0/download.html#download
-
     * Install using conda: <br/>
     `conda create --yes --name pdal --channel conda-forge pdal`
 
