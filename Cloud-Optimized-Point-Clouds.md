@@ -54,8 +54,6 @@ HoBu was contracted by the USGS to process all of the 3DEP lidar data, these are
 
 ## Stream COPCs into QGIS
 
-
-
 For tips on installing QGIS click [here](https://www.gillanscience.com/cloud-native-geospatial/copc/#stream-copcs-into-qgis)
 
 <br/>
@@ -82,9 +80,10 @@ Now that you have access to QGIS, let's stream a COPC into the application.
 
 The best toolset to create your own COPC point clouds is [Point Data Abstraction Library (PDAL)](https://pdal.io), which is a command line tool for translating and manipulating point cloud data.
 
-Installing PDAL
+* Installing PDAL
     * Install to local machine to system PATH: <br/>
     https://pdal.io/en/2.6.0/download.html#download
+
     * Install using conda: <br/>
     `conda create --yes --name pdal --channel conda-forge pdal`
 
