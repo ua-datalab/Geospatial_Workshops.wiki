@@ -104,6 +104,4 @@ HoBu was contracted by the USGS to process all of the 3DEP lidar data, these are
 
 * [Jupyter Notebooks](https://github.com/OpenTopography/OT_3DEP_Workflows) to work directly with LiDAR EPT data from USGS 3DEP program. Created by [Open Topography](https://opentopography.org/).  
 
-
-
-[![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/01_3DEP_Generate_DEM_User_AOI.ipynb)
+* Generate and visualize DEMs (DTMs and DSM) from USGS 3D Elevation Program (3DEP) lidar data for user-defined area of interest [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/01_3DEP_Generate_DEM_User_AOI.ipynb)
