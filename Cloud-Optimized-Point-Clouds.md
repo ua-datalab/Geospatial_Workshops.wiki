@@ -88,7 +88,7 @@ The best toolset to create your own COPC point clouds is [Point Data Abstraction
     `conda create --yes --name pdal --channel conda-forge pdal`
 
 1. Download a small `laz` file from Cyverse Data Store [here](https://data.cyverse.org/dav-anon/iplant/home/jgillan/cog_test/tree.laz
-){target=_blank}
+)
 
 2. Go into the directory where you downloaded the file
 
