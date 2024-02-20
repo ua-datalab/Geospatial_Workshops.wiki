@@ -65,8 +65,6 @@ Now that you have access to QGIS, let's stream a COPC into the application.
 4. Enter a valid `https://` in the `URl` field for a COPC you found online
     * Here are a few examples to try. The first is the golf course point cloud located in the Cyverse Data Store: https://data.cyverse.org/dav-anon/iplant/home/jgillan/USGA/imagery_products/hole17_point_cloud.copc.laz
 
-    * The next example is 3DEP LiDAR data over Prescott, AZ which is also stored in the Cyverse Data Store:
-
-    https://data.cyverse.org/dav-anon/iplant/home/tswetnam/agic-2022/USGS_LPC_AZ_VerdeKaibab_B2_TL_2018_LAS_2019.copc.laz
+    * The next example is 3DEP LiDAR data over Prescott, AZ which is also stored in the Cyverse Data Store: https://data.cyverse.org/dav-anon/iplant/home/tswetnam/agic-2022/USGS_LPC_AZ_VerdeKaibab_B2_TL_2018_LAS_2019.copc.laz
 
 5. Click "Add" and the point cloud will stream into QGIS. By default, the point cloud will be displayed in 2D. You can change to a 3D view by going to 'View' menu and selecting '3D map views' and then 'New 3D Map View'
