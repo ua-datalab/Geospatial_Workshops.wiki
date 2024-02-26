@@ -68,7 +68,7 @@ Xarrays have two core data structures:
 *  [Dataset](https://docs.xarray.dev/en/stable/generated/xarray.Dataset.html#xarray.Dataset), which is a multidimensional in-memory array database.
 
 
-
+<img src="https://docs.xarray.dev/en/stable/_images/dataset-diagram.png" width=480>
 
 ## Juypter Notebook Example
 
