@@ -13,6 +13,7 @@ In the geopspatial world, Zarr format is an efficient way to store and share lar
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/hyperspec_cube.png" width=400>
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/hyperspec_chunk.png" width=400>
 <br/>
 <br/>
 
