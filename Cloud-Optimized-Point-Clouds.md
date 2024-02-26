@@ -3,6 +3,15 @@
 
 <br/>
 
+### Watch a Recording of the Workshop
+
+<a href="https://www.youtube.com/watch?v=pS_gD_k4Fzs&t=78s">
+    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/point_cloud_youtube.png" alt="Example Image" width="400" height="250"/>
+</a>
+
+<br/>
+<br/>
+
 ## Geospatial Point Clouds
 
 Point clouds are 3D representations of the world created through [photogrammetry](https://www.youtube.com/watch?v=Blr3suSQt-Q) or [LiDAR](https://www.youtube.com/watch?v=H2-Yp30TGk4) scanning. Point clouds typically consist of thousands to millions of points arranged in a 3D coordinate system with the hope that they represent true dimensions of real world objects and landscapes. They are a digital twin of the physical world that allows us the measure and manipulate with software. Point clouds are typically stored in a [.las](https://en.wikipedia.org/wiki/LAS_file_format) format and can be viewed in many programs such as [CloudCompare](https://www.danielgm.net/cc/), QGIS, and ArcGIS.  
