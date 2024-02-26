@@ -7,6 +7,9 @@
 [Zarr](https://zarr.readthedocs.io/en/stable/index.html) is a file format for storing 
 multi-dimensional arrays that is optimized for large datasets in cloud computing environments. It is similar in concept to [Cloud Optimized Geotiffs](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Geotiffs) and [Cloud Optimized Point Clouds](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Point-Clouds), but for large multi-dimensional arrays. When stored in object cloud storage, portions of Zarr files (known as chunks) can be streamed into client applications like a jupyter notebook for analysis. This allows us to work with datasets without having to download them to our local computer. 
 
+In the geopspatial world, Zarr format is an efficient way to store and share large array datasets. One example could be hyperspectral imagery where the X and Y dimensions represent geographic coordinates, and the 3rd dimension represents hundreds of spectral bands. 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/hyperspec_cube.png" width=400>
+
 It is a chunked, hierarchical format that supports compression and versioning. Additionally, it is portable and can be shared among different software applications.
 
 Zarr is an open-source format that stores compressed N-dimensional arrays in chunks. It is 
@@ -28,7 +31,7 @@ Here are some of the benefits of using Zarr:
 * Versioning support
 * Portable format
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/hyperspec_cube.png" width=400>
+
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_cube.png" width=400>
 
