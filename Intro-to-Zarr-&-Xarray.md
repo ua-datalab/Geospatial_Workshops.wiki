@@ -87,42 +87,7 @@ Here is what a single variable (precipitation) looks like.
 
 
 
-## Data structures
 
-### DataArray
-
-[xarray.DataArray](https://docs.xarray.dev/en/stable/generated/xarray.DataArray.html#xarray.DataArray) is xarray’s implementation of a labeled, multi-dimensional array. It has several key properties:
-
-* **values**: a numpy.ndarray holding the array’s values
-* **dims**: dimension names for each axis (e.g., ('x', 'y', 'z'))
-* **coords**: a dict-like container of arrays (coordinates) that label each point (e.g., 1-dimensional arrays of numbers, datetime objects or strings)
-* **attrs**: dict to hold arbitrary metadata (attributes)
-
-Xarray uses dims and coords to enable its core metadata aware operations. Dimensions provide names that xarray uses instead of the axis argument found in many numpy functions. Coordinates enable fast label based indexing and alignment, building on the functionality of the index found on a pandas DataFrame or Series.
-
-<img src="https://docs.xarray.dev/en/stable/_images/dataset-diagram.png" width=480>
-
-DataArray objects also can have a name and can hold arbitrary metadata in the form of their attrs property. Names and attributes are strictly for users and user-written code: xarray makes no attempt to interpret them, and propagates them only in unambiguous cases.
-
-
-
-### Xarray installation and dependencies.
-
-**For netDCF and IO**: There is a set of optional dependencies when installing Xarray:
-* [netCDF4](https://github.com/Unidata/netcdf4-python) if reading/writing netCDF files with Xarray.
-* [scipy](https://scipy.org/), used reading/writing netCDF3.
-
-<!-- * [zarr](https://zarr.readthedocs.io/en/stable/) for chunked, compressed, N-dimensional arrays.
-*   [rasterio](https://github.com/rasterio/rasterio) for reading and writing geospatial raster datasets. -->
-
-**For accelerating Xarray**:
-* [scipy](https://scipy.org/) for enabling interpolation features for xarray objects.
-* [bottleneck](https://github.com/pydata/bottleneck) fast NumPy functions for xarray.
-
-**For parallel computing**:
-* [dask.array](https://docs.dask.org/en/stable/) for parallel computing in Python.
-
-***
 
 ## References
 
