@@ -1,8 +1,7 @@
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/zarr_ai_image.webp" width=400>
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/hyperspec_cube.png" width=400>
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_cube.png" width=400>
+
 ## Zarr
 
 [Zarr](https://zarr.readthedocs.io/en/stable/index.html) is a file format for storing 
@@ -29,6 +28,12 @@ Here are some of the benefits of using Zarr:
 * Hierarchical format
 * Versioning support
 * Portable format
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/hyperspec_cube.png" width=400>
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_cube.png" width=400>
+
+
 
 [Zarr Tutorial](https://zarr.readthedocs.io/en/stable/tutorial.html)
 
