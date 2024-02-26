@@ -5,10 +5,9 @@
 ## Zarr
 
 [Zarr](https://zarr.readthedocs.io/en/stable/index.html) is a file format for storing 
-multi-dimensional arrays that is optimized for large 
-datasets in cloud computing environments. It is a chunked, hierarchical format that supports 
-compression and versioning. Additionally, it is portable and can be shared among different 
-software applications.
+multi-dimensional arrays that is optimized for large datasets in cloud computing environments. It is similar in concept to [Cloud Optimized Geotiffs] and [Cloud Optimized Point Clouds] 
+
+It is a chunked, hierarchical format that supports compression and versioning. Additionally, it is portable and can be shared among different software applications.
 
 Zarr is an open-source format that stores compressed N-dimensional arrays in chunks. It is 
 designed for use in parallel computing and supports traditional 2D raster API or the newer 
