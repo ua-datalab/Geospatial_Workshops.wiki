@@ -53,7 +53,7 @@ Here are some of the benefits of using Zarr:
 
 [Xarray](https://docs.xarray.dev/en/stable/) is the python library you use to work with Zarr format. Xarray is an open source project in [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) that extends [Pandas](https://pandas.pydata.org/), to handle [multidimensional](https://en.wikipedia.org/wiki/Dimension) [data structures](https://en.wikipedia.org/wiki/Data_structure) that are used in the physical sciences. Xarray integrates labels in the form of dimensions, coordinates and attributes to multidimensional arrays.
 
-## Introducing the _DataArray_ and _Dataset_
+### _DataArray_ and _Dataset_
 
 Xarray expands on the capabilities on [NumPy arrays](https://numpy.org/doc/stable/reference/arrays.html), providing a lot of streamlined data manipulation. It is similar in that respect to Pandas, but whereas Pandas excels at working with  [dataframes](https://pandas.pydata.org/pandas-docs/stable/reference/frame.html), Xarray is focused on N-dimensional arrays of data (i.e. grids). Its interface is based largely on the [netCDF data model](https://docs.unidata.ucar.edu/netcdf-c/current/netcdf_data_model.html) (variables, attributes, and dimensions), but it goes beyond the traditional netCDF interfaces to provide functionality similar to [netCDF-java’s Common Data Model (CDM)](https://docs.unidata.ucar.edu/netcdf-java/current/userguide/common_data_model_overview.html).
 
