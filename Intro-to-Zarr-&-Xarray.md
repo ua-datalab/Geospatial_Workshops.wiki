@@ -43,10 +43,6 @@ Here are some of the benefits of using Zarr:
 
 
 
-
-
-
-
 [Zarr Tutorial](https://zarr.readthedocs.io/en/stable/tutorial.html)
 
 
@@ -65,6 +61,14 @@ Xarray expands on the capabilities on [NumPy arrays](https://numpy.org/doc/stabl
 Xarrays have two core data structures:
 * [DataArray](https://docs.xarray.dev/en/stable/generated/xarray.DataArray.html#xarray.DataArray), which is a N-dimensional array with labeled coordinates and dimensions. It is a N-dimenisonal generalization of a [Pandas.Series](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.Series.html#pandas.Series).
 *  [Dataset](https://docs.xarray.dev/en/stable/generated/xarray.Dataset.html#xarray.Dataset), which is a multidimensional in-memory array database.
+
+
+
+
+## Juypter Notebook Example
+
+[![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/zarr_xarray.ipynb)
+
 
 
 ## Data structures
