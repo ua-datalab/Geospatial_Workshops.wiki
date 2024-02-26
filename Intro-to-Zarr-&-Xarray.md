@@ -57,7 +57,7 @@ Here are some of the benefits of using Zarr:
 
 <p>
 
-[Xarray](https://docs.xarray.dev/en/stable/) is an open source project in [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) that extends [Pandas](https://pandas.pydata.org/), to handle [multidimensional](https://en.wikipedia.org/wiki/Dimension) [data structures](https://en.wikipedia.org/wiki/Data_structure) that are used in the physical sciences. Xarray integrates labels in the form of dimensions, coordinates and attributes to multidimensional arrays.
+[Xarray](https://docs.xarray.dev/en/stable/) is the python library you use to work with Zarr format. Xarray is an open source project in [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) that extends [Pandas](https://pandas.pydata.org/), to handle [multidimensional](https://en.wikipedia.org/wiki/Dimension) [data structures](https://en.wikipedia.org/wiki/Data_structure) that are used in the physical sciences. Xarray integrates labels in the form of dimensions, coordinates and attributes to multidimensional arrays.
 
 ## Introducing the _DataArray_ and _Dataset_
 
