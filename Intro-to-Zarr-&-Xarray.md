@@ -41,12 +41,6 @@ Here are some of the benefits of using Zarr:
 * Versioning support
 * Portable format
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/zarr_metadata.png" width=600>
-
-<br/>
-<br/>
-
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/chunked_xarray.png" width=400>
 
 [Zarr Tutorial](https://zarr.readthedocs.io/en/stable/tutorial.html)
 
@@ -69,6 +63,17 @@ Xarrays have two core data structures:
 
 
 <img src="https://docs.xarray.dev/en/stable/_images/dataset-diagram.png" width=480>
+
+<br/>
+<br/>
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/zarr_metadata.png" width=600>
+
+<br/>
+<br/>
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/chunked_xarray.png" width=400>
+
 
 ## Juypter Notebook Example
 
