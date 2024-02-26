@@ -83,6 +83,8 @@ Here is what a single variable (precipitation) looks like.
 
 ## Juypter Notebook Example
 
+The following notebook demonstrates the use of Zarr and Xarray. We will use [Daymet](https://daymet.ornl.gov/) climate data from NASA. Daymet provides gridded (1 km x 1 km) estimates of daily weather data across North America. Variables include the following parameters: minimum temperature, maximum temperature, precipitation, shortwave radiation, vapor pressure, snow water equivalent, and day length.
+
 [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/zarr_xarray.ipynb)
 
 
