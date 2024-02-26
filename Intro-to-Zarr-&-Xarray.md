@@ -22,13 +22,9 @@ Another example for Zarr is meteorological or weather data across the geographic
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_cube.png" width=400>
 
+<br/>
 
-
-It is a chunked, hierarchical format that supports compression and versioning. Additionally, it is portable and can be shared among different software applications.
-
-Zarr is an open-source format that stores compressed N-dimensional arrays in chunks. It is 
-designed for use in parallel computing and supports traditional 2D raster API or the newer 
-multidimensional API. Zarr is like NetCDF-4 in capturing and expressing metadata and data, 
+Zarr is like NetCDF-4 in capturing and expressing metadata and data, 
 but it is more flexible than Parquet because it allows for chunking along any dimension. 
 Zarr arrays function like NumPy arrays, but the data is divided into chunks and compressed. 
 It provides similar functionality to HDF5 but with additional flexibility. Zarr offers 
