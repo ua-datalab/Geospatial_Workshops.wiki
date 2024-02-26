@@ -5,7 +5,7 @@
 ## Zarr
 
 [Zarr](https://zarr.readthedocs.io/en/stable/index.html) is a file format for storing 
-multi-dimensional arrays that is optimized for large datasets in cloud computing environments. It is similar in concept to [Cloud Optimized Geotiffs](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Geotiffs) and [Cloud Optimized Point Clouds](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Point_Clouds) 
+multi-dimensional arrays that is optimized for large datasets in cloud computing environments. It is similar in concept to [Cloud Optimized Geotiffs](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Geotiffs) and [Cloud Optimized Point Clouds](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Point-Clouds) 
 
 It is a chunked, hierarchical format that supports compression and versioning. Additionally, it is portable and can be shared among different software applications.
 
