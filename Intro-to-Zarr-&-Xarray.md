@@ -67,19 +67,6 @@ Xarrays have two core data structures:
 <br/>
 <br/>
 
-## Example Xarray
-
-The following is [Daymet](https://daymet.ornl.gov/) climate data from NASA. Daymet provides gridded (1 km x 1 km) estimates of daily weather data across North America. Variables include the following parameters: minimum temperature, maximum temperature, precipitation, shortwave radiation, vapor pressure, snow water equivalent, and day length.
-
-Here is what the Daymet Zarr data looks like when queried using Xarray. 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/zarr_metadata.png" width=600>
-
-<br/>
-<br/>
-Here is what a single variable (precipitation) looks like.
-
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/chunked_xarray.png" width=400>
-
 
 ## Juypter Notebook Example
 
