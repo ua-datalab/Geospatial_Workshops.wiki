@@ -76,7 +76,7 @@ Here is what the Daymet Zarr data looks like when queried using Xarray.
 
 <br/>
 <br/>
-
+Here is what a single variable () looks like.
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/chunked_xarray.png" width=400>
 
 
