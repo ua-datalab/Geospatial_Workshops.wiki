@@ -14,6 +14,7 @@ In the geopspatial world, Zarr format is an efficient way to store and share lar
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/hyperspec_cube.png" width=400>
 
 <br/>
+<br/>
 
 Another example for Zarr is meteorological or weather data across the geographic space. The X and Y dimensions could show the variable temperature, and the 3rd dimension could be time-steps (perhaps hundreds of them).
 
