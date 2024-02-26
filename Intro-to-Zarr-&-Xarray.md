@@ -41,7 +41,12 @@ Here are some of the benefits of using Zarr:
 * Versioning support
 * Portable format
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/zarr_metadata.png" width=400>
 
+<br/>
+<br/>
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/chunked_xarray.png" width=400>
 
 [Zarr Tutorial](https://zarr.readthedocs.io/en/stable/tutorial.html)
 
