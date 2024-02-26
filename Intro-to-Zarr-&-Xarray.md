@@ -13,6 +13,16 @@ In the geopspatial world, Zarr format is an efficient way to store and share lar
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/hyperspec_cube.png" width=400>
 
+<br/>
+
+Another example for Zarr is meteorological or weather data across the geographic space. The X and Y dimensions could show the variable temperature, and the 3rd dimension could be time-steps (perhaps hundreds of them).
+
+<br/>
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_cube.png" width=400>
+
+
+
 It is a chunked, hierarchical format that supports compression and versioning. Additionally, it is portable and can be shared among different software applications.
 
 Zarr is an open-source format that stores compressed N-dimensional arrays in chunks. It is 
@@ -36,7 +46,7 @@ Here are some of the benefits of using Zarr:
 
 
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_cube.png" width=400>
+
 
 
 
