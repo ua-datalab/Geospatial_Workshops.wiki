@@ -1,6 +1,12 @@
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/zarr_ai_image.webp" width=400>
 
+<br/>
+<br/>
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/zarr_logo.png" width=200>
+
+<br/>
+<br/>
 
 ## Zarr
 
