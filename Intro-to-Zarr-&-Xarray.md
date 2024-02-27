@@ -18,6 +18,10 @@ multi-dimensional arrays that is optimized for large datasets in cloud computing
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/multi_array.png" width=200>
 
+<br/>
+
+### Zarr for Geospatial Data
+
 In the geopspatial world, Zarr format is an efficient way to store and share large array datasets. One example could be [hyperspectral imagery](https://en.wikipedia.org/wiki/Hyperspectral_imaging) where the X and Y dimensions represent geographic coordinates, and the 3rd dimension represents hundreds of spectral bands. 
 
 <br/>
