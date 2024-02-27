@@ -6,7 +6,6 @@
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/zarr_logo.png" width=200>
 
 <br/>
-<br/>
 
 ## Zarr
 
