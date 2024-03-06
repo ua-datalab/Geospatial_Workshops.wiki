@@ -13,6 +13,10 @@ Browsing through STAC catalogs to find data or imagery of interest can be done b
 
 * The [Radiant Earth STAC Browser](https://radiantearth.github.io/stac-browser/#/){target=_blank} provides a nice graphical interface to browse through content and a map to preview the data. There will typically be descriptions of the data including the data provider, the data license, and the data format. There will also be links to download or stream the actual data from it's location in cloud storage.
 
+![Image title](https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac5.png)  
+*Fig: Browsing Geospatial Data with STAC Browser*
+
+
 
 <figure markdown>
   ![Image title](https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac5.png){ width="500" }
