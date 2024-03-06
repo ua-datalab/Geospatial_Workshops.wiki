@@ -9,3 +9,14 @@ Using the STAC model, geospatial assets can be stored anywhere in cloud storage 
 
 <img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac1.png" width=500>
 
+Browsing through STAC catalogs to find data or imagery of interest can be done basically two ways:
+
+* The [Radiant Earth STAC Browser](https://radiantearth.github.io/stac-browser/#/){target=_blank} provides a nice graphical interface to browse through content and a map to preview the data. There will typically be descriptions of the data including the data provider, the data license, and the data format. There will also be links to download or stream the actual data from it's location in cloud storage.
+
+
+<figure markdown>
+  ![Image title](https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac5.png){ width="500" }
+  <figcaption>Browsing Geospatial Data with STAC Browser </figcaption>
+</figure>
+
+* You can query and interact with STAC catalogs programmatically by using python libraries such as [pystac](https://pystac.readthedocs.io/en/latest/index.html) and [pystac_client](https://pystac-client.readthedocs.io/en/stable/index.html). 
