@@ -20,9 +20,19 @@ Browsing through STAC catalogs to find data or imagery of interest can be done b
 *Fig: Browsing Geospatial Data with STAC Browser*
 
 
-<figure markdown>
-  ![Image title](https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac5.png){ width="500" }
-  <figcaption>Browsing Geospatial Data with STAC Browser </figcaption>
-</figure>
 
 * You can query and interact with STAC catalogs programmatically by using python libraries such as [pystac](https://pystac.readthedocs.io/en/latest/index.html) and [pystac_client](https://pystac-client.readthedocs.io/en/stable/index.html). 
+
+[STAC Spec on GitHub](https://github.com/radiantearth/stac-spec)
+
+
+There are four components to making a given STAC run. They can be used independently of one another, but most often they are all used together:
+
+| Component | Definition | Format |
+|-----------|------------|--------|
+| `item` | core atomic unit, representing a single spatiotemporal `asset` | `GeoJSON` |
+| `catalogs` | a file of links that provides a structure to organize and browse STAC Items | `JSON` |
+| `collections` | additional information such as the extents, license, keywords, providers, etc that describe STAC Items | `JSON` |
+| `API` | a RESTful endpoint that enables search of STAC Items, specified in [OpenAPI](https://spec.openapis.org/oas/v3.1.0), following [OGC Web Feature Service 3.0](https://svn.osgeo.org/gdal/trunk/gdal/ogr/ogrsf_frmts/wfs/drv_wfs3.html) | Web Service |
+
+
