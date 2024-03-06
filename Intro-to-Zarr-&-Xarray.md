@@ -6,9 +6,10 @@
 ### Watch a Recording of the Workshop
 
 <a href="https://www.youtube.com/watch?v=FbY3OvZp_qE">
-    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/COG_youtube.png" alt="Example Image" width="400" height="250"/>
+    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/zarr_youtube.png" alt="Example Image" width="400" height="250"/>
 </a>
 
+<br/>
 <br/>
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/zarr_logo.png" width=200>
