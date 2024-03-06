@@ -16,7 +16,7 @@ Browsing through STAC catalogs to find data or imagery of interest can be done b
 ![Image title](https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac5.png)  
 *Fig: Browsing Geospatial Data with STAC Browser*
 
-<img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac5.png" width="500" >
+<img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac5.png" width=500>
 
 *Fig: Browsing Geospatial Data with STAC Browser*
 
