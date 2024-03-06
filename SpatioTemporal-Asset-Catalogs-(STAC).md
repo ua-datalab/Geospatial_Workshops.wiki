@@ -1,4 +1,4 @@
-<a href= style="float:right" target="blank" rel="geojson">![geojson](images/stac2.png){ width="200" height="200" } </a>
+<a href= style="float:right" target="blank" rel="geojson">![geojson](https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac1.png){ width="200" height="200" } </a>
 
 ## Introduction to STAC 
 
