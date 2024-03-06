@@ -1,4 +1,4 @@
-<img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac2.png" width=400>
+<img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac2.png" width=200>
 
 
 ## Introduction to STAC 
@@ -7,5 +7,5 @@
 
 Using the STAC model, geospatial assets can be stored anywhere in cloud storage (like s3, blob, google cloud, or Cyverse). The json and geojson files that are used to describe and locate the assets can also be located anywhere, but are all indexed in a central place, the [STAC Index](https://stacindex.org/). ***By using this model we are essentially creating one giant open catalog of geospatial data.*** 
 
-<img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac1.png" width=400>
+<img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac1.png" width=500>
 
