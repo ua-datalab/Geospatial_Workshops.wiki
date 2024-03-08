@@ -11,7 +11,7 @@ Using the STAC model, geospatial assets can be stored anywhere in cloud storage 
 
 Browsing through STAC catalogs to find data or imagery of interest can be done basically two ways:
 
-* The [Radiant Earth STAC Browser](https://radiantearth.github.io/stac-browser/#/){target=_blank} provides a nice graphical interface to browse through content and a map to preview the data. There will typically be descriptions of the data including the data provider, the data license, and the data format. There will also be links to download or stream the actual data from it's location in cloud storage.
+* The [Radiant Earth STAC Browser](https://radiantearth.github.io/stac-browser/#/) provides a nice graphical interface to browse through content and a map to preview the data. There will typically be descriptions of the data including the data provider, the data license, and the data format. There will also be links to download or stream the actual data from it's location in cloud storage.
 
 
 
@@ -103,9 +103,9 @@ The STAC API
 
 Generating your own STACs can be done manually, programmatically, or using a templated editor. 
 
-[Create a Catalog with PyStac](https://pystac.readthedocs.io/en/latest/index.html){target=_blank}, a python library
+[Create a Catalog with PyStac](https://pystac.readthedocs.io/en/latest/index.html), a python library
 
-[Tutorials to read/write STAC ](https://stacspec.org/en/tutorials/intro-to-stac/){target=_blank} using the python library [Pystac](https://pystac.readthedocs.io/en/latest/index.html)
+[Tutorials to read/write STAC ](https://stacspec.org/en/tutorials/intro-to-stac/) using the python library [Pystac](https://pystac.readthedocs.io/en/latest/index.html)
 
 [Official STAC Learning Examples](https://stacindex.org/learn)
 
