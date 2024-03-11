@@ -62,7 +62,7 @@ An `item` is described by [GeoJSON](https://cogeo.org) with metadata which descr
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/item_geojson.png" width=500>
 
-
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/geojson-example.png" width=500>
 
 
 
