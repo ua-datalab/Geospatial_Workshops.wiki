@@ -10,6 +10,9 @@ Using the STAC model, geospatial assets can be stored anywhere in cloud storage 
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/stac_cloud.png" width=500>
 
+<br/>
+<br/>
+
 ## Catalog Structure
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/Catalog-layout.jpeg" width=500>
@@ -64,12 +67,15 @@ An `item` is described by [GeoJSON](https://cogeo.org) with metadata which descr
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/geojson-example.png" width=700>
 
-
+<br/>
+<br/>
 
 ## Static v. Dynamic Catalogs
 
 Static STAC catalogs consist of the 4 STAC components hosted on a web server or in cloud storage. A dynamic STAC catalog is the same thing but is implemented in a data API. The API enables programmatic spatiotemporal queries of the STAC, whereas the static catalogs do not. The STAC API is a RESTful endpoint that enables search of STAC Items, specified in [OpenAPI](https://spec.openapis.org/oas/v3.1.0), following [OGC Web Feature Service 3.0](https://svn.osgeo.org/gdal/trunk/gdal/ogr/ogrsf_frmts/wfs/drv_wfs3.html).
 
+<br/>
+<br/>
 
 ## Browsing through STAC Catalogs 
 
