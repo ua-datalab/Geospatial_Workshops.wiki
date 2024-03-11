@@ -21,7 +21,7 @@ There are four components to making a given STAC run. They can be used independe
 |-----------|------------|--------|
 | `catalogs` | a file of links that provides a structure to organize and browse STAC Items and Collections | `JSON` |
 | `collections` | additional information such as the extents, license, keywords, providers, etc that describe STAC Items | `JSON` |
-| `item` | core atomic unit, representing a single spatiotemporal `asset` | `GeoJSON` |
+| `item` | core atomic unit, representing a single spatiotemporal item | `GeoJSON` |
 | `assets` | the actual datasets presented through STAC | [Geotiffs](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Geotiffs), [Point Clouds](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Point-Clouds), [Zarr](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Intro-to-Zarr-&-Xarray), etc
 
 
