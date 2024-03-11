@@ -79,7 +79,7 @@ Static STAC catalogs consist of the 4 STAC components hosted on a web server or 
 
 ## Browsing through STAC Catalogs 
 
-* The [Radiant Earth STAC Browser](https://radiantearth.github.io/stac-browser/#/) provides a nice graphical interface to browse through content and a map to preview the data. There will typically be descriptions of the data including the data provider, the data license, and the data format. There will also be links to download or stream the actual data from it's location in cloud storage.
+The [Radiant Earth STAC Browser](https://radiantearth.github.io/stac-browser/#/) provides a nice graphical interface to browse through content and a map to preview the data. There will typically be descriptions of the data including the data provider, the data license, and the data format. There will also be links to download or stream the actual data from it's location in cloud storage.
 
 
 
