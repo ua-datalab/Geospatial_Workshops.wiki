@@ -48,6 +48,7 @@ within the `assets` block,  the `"href": "https://storage.googleapis.com/open-co
 
 When the asset file is in a cloud optimized format, it can be read dynamically without downloading the entire file.
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/Catalog-layout.jpeg" width=500>
 
 
 ### `items` 
