@@ -10,24 +10,9 @@ Using the STAC model, geospatial assets can be stored anywhere in cloud storage 
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/stac_cloud.png" width=500>
 
-## Browsing through STAC Catalogs 
+## Catalog Structure
 
-Browsing through STAC catalogs to find data or imagery of interest can be done basically two way
-
-* The [Radiant Earth STAC Browser](https://radiantearth.github.io/stac-browser/#/) provides a nice graphical interface to browse through content and a map to preview the data. There will typically be descriptions of the data including the data provider, the data license, and the data format. There will also be links to download or stream the actual data from it's location in cloud storage.
-
-
-
-<img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac_5.png" width=600>
-
-*Fig: Browsing Geospatial Data with STAC Browser*
-
-
-
-* You can query and interact with STAC catalogs programmatically by using python libraries such as [pystac](https://pystac.readthedocs.io/en/latest/index.html) and [pystac_client](https://pystac-client.readthedocs.io/en/stable/index.html). 
-
-[STAC Spec on GitHub](https://github.com/radiantearth/stac-spec)
-
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/Catalog-layout.jpeg" width=500>
 
 There are four components to making a given STAC run. They can be used independently of one another, but most often they are all used together:
 
@@ -48,7 +33,7 @@ within the `assets` block,  the `"href": "https://storage.googleapis.com/open-co
 
 When the asset file is in a cloud optimized format, it can be read dynamically without downloading the entire file.
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/Catalog-layout.jpeg" width=500>
+
 
 
 ### `items` 
@@ -95,6 +80,27 @@ A simple `collection` contains a minimum of three `JSON` items:
 | `simple-item` | | `JSON` |
 | `core-item` | | `JSON` |
 | `extended-item` | | `JSON` |
+
+## Browsing through STAC Catalogs 
+
+Browsing through STAC catalogs to find data or imagery of interest can be done basically two way
+
+* The [Radiant Earth STAC Browser](https://radiantearth.github.io/stac-browser/#/) provides a nice graphical interface to browse through content and a map to preview the data. There will typically be descriptions of the data including the data provider, the data license, and the data format. There will also be links to download or stream the actual data from it's location in cloud storage.
+
+
+
+<img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac_5.png" width=600>
+
+*Fig: Browsing Geospatial Data with STAC Browser*
+
+
+
+* You can query and interact with STAC catalogs programmatically by using python libraries such as [pystac](https://pystac.readthedocs.io/en/latest/index.html) and [pystac_client](https://pystac-client.readthedocs.io/en/stable/index.html). 
+
+[STAC Spec on GitHub](https://github.com/radiantearth/stac-spec)
+
+
+
 
 
 ### API 
