@@ -79,8 +79,6 @@ Static STAC catalogs consist of the 4 STAC components hosted on a web server or 
 
 ## Browsing through STAC Catalogs 
 
-Browsing through STAC catalogs to find data or imagery of interest can be done basically two way
-
 * The [Radiant Earth STAC Browser](https://radiantearth.github.io/stac-browser/#/) provides a nice graphical interface to browse through content and a map to preview the data. There will typically be descriptions of the data including the data provider, the data license, and the data format. There will also be links to download or stream the actual data from it's location in cloud storage.
 
 
@@ -89,21 +87,19 @@ Browsing through STAC catalogs to find data or imagery of interest can be done b
 
 *Fig: Browsing Geospatial Data with STAC Browser*
 
+<br/>
+<br/>
 
+## Programmatically Crawling STAC 
 
 * You can query and interact with STAC catalogs programmatically by using python libraries such as [pystac](https://pystac.readthedocs.io/en/latest/index.html) and [pystac_client](https://pystac-client.readthedocs.io/en/stable/index.html). 
 
-[STAC Spec on GitHub](https://github.com/radiantearth/stac-spec)
 
 
 
 
 
-### API 
 
-The STAC API 
-
-[`API` specification]()
 
 ## Creating your own STACs
 
@@ -115,7 +111,5 @@ Generating your own STACs can be done manually, programmatically, or using a tem
 
 [Official STAC Learning Examples](https://stacindex.org/learn)
 
-
-* [Microsoft Planetary Computer STACs](https://planetarycomputer.microsoft.com/catalog)
 
 * [Microsoft Planetary Computer Jupyter Notebook Examples](https://github.com/microsoft/PlanetaryComputerExamples)
