@@ -14,7 +14,7 @@ Using the STAC model, geospatial assets can be stored anywhere in cloud storage 
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/Catalog-layout.jpeg" width=500>
 
-STAC consists of nested and hierarchical json and geojson files
+STAC consists of nested and hierarchical json and geojson files that link to each other. 
 There are four components to making a given STAC run. They can be used independently of one another, but most often they are all used together:
 
 | Component | Definition | Format |
@@ -24,18 +24,10 @@ There are four components to making a given STAC run. They can be used independe
 | `item` | core atomic unit, representing a single spatiotemporal item | `GeoJSON` |
 | `assets` | the actual datasets presented through STAC | [Geotiffs](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Geotiffs), [Point Clouds](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Point-Clouds), [Zarr](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Intro-to-Zarr-&-Xarray), etc
 
+## Static v. Dynamic Catalogs
 
-| `API` | a RESTful endpoint that enables search of STAC Items, specified in [OpenAPI](https://spec.openapis.org/oas/v3.1.0), following [OGC Web Feature Service 3.0](https://svn.osgeo.org/gdal/trunk/gdal/ogr/ogrsf_frmts/wfs/drv_wfs3.html) | Web Service |
+Static STAC catalogs consist of the 4 STAC components hosted on a web server or in cloud storage. A dynamic STAC catalog is the same thing but is implemented in a data API. The API enables programmatic spatiotemporal queries of the STAC, whereas the static catalogs do not. The STAC API is a RESTful endpoint that enables search of STAC Items, specified in [OpenAPI](https://spec.openapis.org/oas/v3.1.0), following [OGC Web Feature Service 3.0](https://svn.osgeo.org/gdal/trunk/gdal/ogr/ogrsf_frmts/wfs/drv_wfs3.html) | Web Service |
 
-### `asset`
-
-The `assets` are the actual datasets presented through the STAC. 
-
-The `assets` are typically stored in cloud optimized formats like [GeoTIFF (COG)](./cog.md) (`.tif`), [point cloud (COPC)](./copc.md) (`.laz`), or [datacubes](./zarr.md) like HDF5, NetCDF, Xarray, or Zarr (`.hdf`, `.nc`, `.DataArray`, `.zarr`).
-
-within the `assets` block,  the `"href": "https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2.tif"` points directly to the physical file on the internet.
-
-When the asset file is in a cloud optimized format, it can be read dynamically without downloading the entire file.
 
 
 
