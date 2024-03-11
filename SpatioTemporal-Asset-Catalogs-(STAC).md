@@ -30,24 +30,6 @@ There are four components to making a given STAC run. They can be used independe
 A `catalog` is a simple, flexible JSON file with links that provides the structure to organize and browse STAC `items`. 
 
 [`catalog` specification](https://github.com/radiantearth/stac-spec/blob/master/catalog-spec/catalog-spec.md)
-
-
-
-
-
-### `items` 
-
-An `item` is described by [GeoJSON](https://cogeo.org) with metadata which describe an `asset` and links to the actual data hosted on the internet. 
-
-[`item` specification](https://github.com/radiantearth/stac-spec/blob/master/item-spec/item-spec.md)
-
-`items` enable the client (a STAC Browser) to scan a `catalog` and present the metadata and to preview the `asset`.
-
-
-
-
-
-
 **STAC Catalog Relation and Media Types**
 
 `Self`: Absolute URL to the JSON file
@@ -58,8 +40,7 @@ An `item` is described by [GeoJSON](https://cogeo.org) with metadata which descr
 
 `Child`: URL to a Child STAC Specification (`item`, `catalog`, or `collection`)
 
-
-
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/catalog_json.png" width=500>
 
 
 ### `collections`
@@ -68,13 +49,20 @@ An `item` is described by [GeoJSON](https://cogeo.org) with metadata which descr
 
 [`collection` specification](https://github.com/radiantearth/stac-spec/blob/master/collection-spec/collection-spec.md)
 
-A simple `collection` contains a minimum of three `JSON` items:
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/collection_json.png" width=500>
 
-| Component | Definition | Format |
-|-----------|------------|--------|
-| `simple-item` | | `JSON` |
-| `core-item` | | `JSON` |
-| `extended-item` | | `JSON` |
+
+### `items` 
+
+An `item` is described by [GeoJSON](https://cogeo.org) with metadata which describe an `asset` and links to the actual data hosted on the internet. 
+
+[`item` specification](https://github.com/radiantearth/stac-spec/blob/master/item-spec/item-spec.md)
+
+`items` enable the client (a STAC Browser) to scan a `catalog` and present the metadata and to preview the `asset`.
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/item_geojson.png" width=500>
+
+
 
 
 
