@@ -83,8 +83,6 @@ The [Radiant Earth STAC Browser](https://radiantearth.github.io/stac-browser/#/)
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/stac_browse.gif" width=700>
 
-<img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac_5.png" width=600>
-
 *Fig: Browsing Geospatial Data with STAC Browser*
 
 <br/>
