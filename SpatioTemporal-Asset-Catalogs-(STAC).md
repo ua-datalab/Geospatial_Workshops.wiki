@@ -14,13 +14,17 @@ Using the STAC model, geospatial assets can be stored anywhere in cloud storage 
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/Catalog-layout.jpeg" width=500>
 
+STAC consists of nested and hierarchical json and geojson files
 There are four components to making a given STAC run. They can be used independently of one another, but most often they are all used together:
 
 | Component | Definition | Format |
 |-----------|------------|--------|
-| `item` | core atomic unit, representing a single spatiotemporal `asset` | `GeoJSON` |
-| `catalogs` | a file of links that provides a structure to organize and browse STAC Items | `JSON` |
+| `catalogs` | a file of links that provides a structure to organize and browse STAC Items and Collections | `JSON` |
 | `collections` | additional information such as the extents, license, keywords, providers, etc that describe STAC Items | `JSON` |
+| `item` | core atomic unit, representing a single spatiotemporal `asset` | `GeoJSON` |
+| `assets` | the actual datasets presented through STAC | [Geotiffs](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Geotiffs), [Point Clouds](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Point-Clouds), [Zarr](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Intro-to-Zarr-&-Xarray), etc
+
+
 | `API` | a RESTful endpoint that enables search of STAC Items, specified in [OpenAPI](https://spec.openapis.org/oas/v3.1.0), following [OGC Web Feature Service 3.0](https://svn.osgeo.org/gdal/trunk/gdal/ogr/ogrsf_frmts/wfs/drv_wfs3.html) | Web Service |
 
 ### `asset`
