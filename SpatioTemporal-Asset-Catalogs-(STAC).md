@@ -24,9 +24,12 @@ There are four components to making a given STAC run. They can be used independe
 | `item` | core atomic unit, representing a single spatiotemporal item | `GeoJSON` |
 | `assets` | the actual datasets presented through STAC | [Geotiffs](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Geotiffs), [Point Clouds](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Point-Clouds), [Zarr](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Intro-to-Zarr-&-Xarray), etc
 
-## Static v. Dynamic Catalogs
 
-Static STAC catalogs consist of the 4 STAC components hosted on a web server or in cloud storage. A dynamic STAC catalog is the same thing but is implemented in a data API. The API enables programmatic spatiotemporal queries of the STAC, whereas the static catalogs do not. The STAC API is a RESTful endpoint that enables search of STAC Items, specified in [OpenAPI](https://spec.openapis.org/oas/v3.1.0), following [OGC Web Feature Service 3.0](https://svn.osgeo.org/gdal/trunk/gdal/ogr/ogrsf_frmts/wfs/drv_wfs3.html).
+### `catalogs` 
+
+A `catalog` is a simple, flexible JSON file with links that provides the structure to organize and browse STAC `items`. 
+
+[`catalog` specification](https://github.com/radiantearth/stac-spec/blob/master/catalog-spec/catalog-spec.md)
 
 
 
@@ -42,11 +45,7 @@ An `item` is described by [GeoJSON](https://cogeo.org) with metadata which descr
 
 
 
-### `catalogs` 
 
-A `catalog` is a simple, flexible JSON file with links that provides the structure to organize and browse STAC `items`. 
-
-[`catalog` specification](https://github.com/radiantearth/stac-spec/blob/master/catalog-spec/catalog-spec.md)
 
 
 **STAC Catalog Relation and Media Types**
@@ -76,6 +75,13 @@ A simple `collection` contains a minimum of three `JSON` items:
 | `simple-item` | | `JSON` |
 | `core-item` | | `JSON` |
 | `extended-item` | | `JSON` |
+
+
+
+## Static v. Dynamic Catalogs
+
+Static STAC catalogs consist of the 4 STAC components hosted on a web server or in cloud storage. A dynamic STAC catalog is the same thing but is implemented in a data API. The API enables programmatic spatiotemporal queries of the STAC, whereas the static catalogs do not. The STAC API is a RESTful endpoint that enables search of STAC Items, specified in [OpenAPI](https://spec.openapis.org/oas/v3.1.0), following [OGC Web Feature Service 3.0](https://svn.osgeo.org/gdal/trunk/gdal/ogr/ogrsf_frmts/wfs/drv_wfs3.html).
+
 
 ## Browsing through STAC Catalogs 
 
