@@ -92,17 +92,19 @@ Learn to access STAC using python tools with the Jupyter Notebook tutorial
 
 
 
-
+<br/>
+<br/>
 
 ## Creating your own STACs
 
 Generating your own STACs can be done manually, programmatically, or using a templated editor. 
 
-[Create a Catalog with PyStac](https://pystac.readthedocs.io/en/latest/index.html), a python library
+Create a Catalog with the python library [PyStac](https://pystac.readthedocs.io/en/latest/index.html).
 
 [Tutorials to read/write STAC ](https://stacspec.org/en/tutorials/intro-to-stac/) using the python library [Pystac](https://pystac.readthedocs.io/en/latest/index.html)
 
 [Official STAC Learning Examples](https://stacindex.org/learn)
 
+An example python script to create STAC can be found [here](https://github.com/cyverse-gis/cyverse-stac/blob/main/scripts/STAC_creation_latest.ipynb).
 
-* [Microsoft Planetary Computer Jupyter Notebook Examples](https://github.com/microsoft/PlanetaryComputerExamples)
+
