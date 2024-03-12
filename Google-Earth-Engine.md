@@ -7,7 +7,7 @@ Advantages of Cloud Computing
     * Cloud computing allows users to access their data and applications from anywhere, on any device, at any time
     * Geospatial in the cloud empowers colleagues to work directly together on the same data, models, and applications. The same way that [Google Docs](https://www.google.com/docs/about/){target=_blank} allows multiple people to work on the same document at the same time
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/gee2.png" width=500>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/gee2.png" width=250>
 
 
 
