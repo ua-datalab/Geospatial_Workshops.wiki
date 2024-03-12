@@ -46,6 +46,8 @@ A `catalog` is a simple, flexible JSON file with links that provides the structu
 
 [`collection` specification](https://github.com/radiantearth/stac-spec/blob/master/collection-spec/collection-spec.md)
 
+[Collection Json Example](https://github.com/radiantearth/stac-spec/blob/master/examples/collection.json)
+
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/collection_json.png" width=500>
 
 
