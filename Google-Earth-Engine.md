@@ -1,5 +1,13 @@
 ### Google Earth Engine
 
+Advantages of Cloud Computing
+        
+    * With cloud computing, you can avoid the upfront cost and complexity of owning and maintaining your own IT infrastructure
+    * Cloud computing allows groups or individuals to scale up (or down) their operations quickly as their computing needs change
+    * Cloud computing allows users to access their data and applications from anywhere, on any device, at any time
+    * Geospatial in the cloud empowers colleagues to work directly together on the same data, models, and applications. The same way that [Google Docs](https://www.google.com/docs/about/){target=_blank} allows multiple people to work on the same document at the same time
+
+
 <a href="https://earthengine.google.com/ style="float:left" target="blank" rel="app">![app](images/gee2.png){ width="100" } </a>
 
 Google Earth Engine is a cloud-based platform that enables users to process and analyze geospatial data. It provides access to a massive collection of satellite imagery, weather data, and other geospatial datasets. Users can use Earth Engine to visualize data, create maps, and run geospatial analysis. This [video](https://www.youtube.com/watch?v=HofrUehuEk4){target=_blank} gives a gentle introduction to GEE and is aimed at non-coders.
