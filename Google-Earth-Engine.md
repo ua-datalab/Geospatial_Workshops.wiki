@@ -38,5 +38,7 @@ https://github.com/giswqs/earthengine-py-notebooks
 
 [Jupyter Python](https://github.com/google/earthengine-jupyter)
 
+https://developers.google.com/earth-engine
+
 </br>
 ___
