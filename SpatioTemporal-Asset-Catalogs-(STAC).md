@@ -30,18 +30,12 @@ There are four components to making a given STAC run. They can be used independe
 
 ### `catalogs` 
 
-A `catalog` is a simple, flexible JSON file with links that provides the structure to organize and browse STAC `items`. 
+A `catalog` is a simple, flexible JSON file with links that provides the structure to organize and browse STAC `collections` & `items`. 
 
 [`catalog` specification](https://github.com/radiantearth/stac-spec/blob/master/catalog-spec/catalog-spec.md)
 **STAC Catalog Relation and Media Types**
 
-`Self`: Absolute URL to the JSON file
-
-`Root`: URL to root `catalog` or `collection`
-
-`Parent`: URL to a Parent STAC Specification (could be an `item`, `catalog`, or `collection`)
-
-`Child`: URL to a Child STAC Specification (`item`, `catalog`, or `collection`)
+[Catalog Json Example](https://github.com/radiantearth/stac-spec/blob/master/examples/catalog.json)
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/catalog_json.png" width=500>
 
