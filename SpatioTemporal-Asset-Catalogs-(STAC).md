@@ -15,7 +15,7 @@ Using the STAC model, geospatial assets can be stored anywhere in cloud storage 
 
 ## Catalog Structure
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/Catalog-layout.jpeg" width=500>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/catalog_structure.png" width=500>
 
 STAC consists of nested and hierarchical json and geojson files that link to each other. 
 There are four components to making a given STAC run. They can be used independently of one another, but most often they are all used together:
