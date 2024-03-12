@@ -87,9 +87,8 @@ The [Radiant Earth STAC Browser](https://radiantearth.github.io/stac-browser/#/)
 ## Programmatically Crawling STAC 
 You can query and interact with STAC catalogs programmatically by using python libraries such as [pystac](https://pystac.readthedocs.io/en/latest/index.html) and [pystac_client](https://pystac-client.readthedocs.io/en/stable/index.html). 
 
-<a href=\"https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/STAC_crawl2.ipynb\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>
 
-
+[![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/STAC_crawl2.ipynb)
 
 
 
