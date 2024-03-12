@@ -57,7 +57,7 @@ An `item` is described by [GeoJSON](https://cogeo.org) with metadata which descr
 
 [`item` specification](https://github.com/radiantearth/stac-spec/blob/master/item-spec/item-spec.md)
 
-`items` enable the client (a STAC Browser) to scan a `catalog` and present the metadata and to preview the `asset`.
+[Item Geojson Example](https://github.com/radiantearth/stac-spec/blob/master/examples/core-item.json)
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/item_geojson.png" width=500>
 
