@@ -34,7 +34,7 @@ Here are some of the key features of GEE:
 
 * [Earth Blox](https://www.earthblox.io/) is a non-coding interface for using GEE. This is commercial software, but reduced price for academic use.
 
-
+https://github.com/giswqs/earthengine-py-notebooks
 [Jupyter Python](https://github.com/google/earthengine-jupyter)
 
 </br>
