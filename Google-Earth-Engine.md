@@ -40,5 +40,13 @@ https://github.com/giswqs/earthengine-py-notebooks
 
 https://developers.google.com/earth-engine
 
+
+
+Get access to GEE https://code.earthengine.google.com/register
+Computing on GEE now requires a Google Cloud Project. UofA does not allow you to create a Google Cloud Project. So you have to use a personal Google account. 
+
+Blog on getting access to GEE with a university account https://samapriyaroy.medium.com/google-cloud-projects-and-earth-engine-integration-in-universities-a-practical-guide-fb16d8dad14a#:~:text=Earth%20Engine%20comes%20with%20several,project%20with%20your%20university%20account.
+
+
 </br>
 ___
