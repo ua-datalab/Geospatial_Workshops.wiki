@@ -47,6 +47,7 @@ Computing on GEE now requires a Google Cloud Project. UofA does not allow you to
 
 Blog on getting access to GEE with a university account https://samapriyaroy.medium.com/google-cloud-projects-and-earth-engine-integration-in-universities-a-practical-guide-fb16d8dad14a#:~:text=Earth%20Engine%20comes%20with%20several,project%20with%20your%20university%20account.
 
+App example https://bit.ly/srer-drone-2019
 
 </br>
 ___
