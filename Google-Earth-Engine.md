@@ -49,5 +49,7 @@ Blog on getting access to GEE with a university account https://samapriyaroy.med
 
 App example https://bit.ly/srer-drone-2019
 
+https://gee-community-catalog.org/projects/polaris/
+
 </br>
 ___
