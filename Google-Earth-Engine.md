@@ -35,6 +35,9 @@ https://gee-community-catalog.org/projects/polaris/
 ### Javascript Code Editor 
 * Executing commands occurs in a Javascript code editor, 
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/code_editor.png" width=400>
+<br/>
+
 ### Python API
 but you can also use the GEE Python [library](https://developers.google.com/earth-engine/guides/python_install) to interact with GEE from your IDE
 
