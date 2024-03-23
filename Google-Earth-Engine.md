@@ -35,7 +35,7 @@ https://gee-community-catalog.org/projects/polaris/
 ### Javascript Code Editor 
 * Executing commands occurs in a Javascript code editor, 
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/code_editor.png" width=400>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/code_editor.png" width=600>
 <br/>
 
 ### Python API
