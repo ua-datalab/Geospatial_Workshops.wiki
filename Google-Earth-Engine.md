@@ -5,9 +5,10 @@
 
 
 
-Google Earth Engine is a cloud-based platform that enables users to process and analyze geospatial data. It provides access to a massive collection of satellite imagery, weather data, and other geospatial datasets. Users can use Earth Engine to visualize data, create maps, and run geospatial analysis. This [video](https://www.youtube.com/watch?v=HofrUehuEk4) gives a gentle introduction to GEE and is aimed at non-coders.
+Google Earth Engine is a cloud-based platform that enables users to process and analyze geospatial data. It provides access to a massive collection of satellite imagery, weather data, and other geospatial datasets. Users can use Earth Engine to visualize data, create maps, and run geospatial analysis. Google handles all of the cyberinfrastructure allowing researchers to focus on their geospatial projects. It is a truly ground-breaking platform that allows planetary scale data analysis and facilitates collaboration. 
 
-* Cloud-based processing: Earth Engine is a cloud-based platform, so users can process data without having to worry about setting up or maintaining their own infrastructure. This makes it easy to get started with Earth Engine and to scale your analysis as needed.
+<br/>
+<br/>
 
 ## Data Catalogs
 
@@ -17,9 +18,12 @@ Another data catalog of note is the [Awesome GEE Community Data Catalog](https:/
 
 https://gee-community-catalog.org/projects/polaris/
 
+<br/>
+<br/>
+
 ## Personal Storage
 
-* 250 GB of free storage for your own data
+Users get an allocation of 250 GB of free storage to host your own data within Earth Engine. 
 
 
 
@@ -27,16 +31,18 @@ https://gee-community-catalog.org/projects/polaris/
 
 * Code can be worked on collaboratively. You can share your code with others, and you can also use Earth Engine to work on code together in real-time.
 
+<br/>
+<br/>
 
 ## User Interfaces
 
 ### Javascript Code Editor 
-* Executing commands occurs in a Javascript code editor, 
-
-https://developers.google.com/earth-engine/guides/playground
+The main interface for working in Earth Engine is the [Code Editor](https://code.earthengine.google.com/). It is a web-based integrated development environment (IDE) that executes commands using JavaScript.  
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/code_editor.png" width=600>
 <br/>
+
+Details on the Code Editor can be found [here](https://developers.google.com/earth-engine/guides/playground) in the official Earth Engine documentation. 
 
 ### Python API
 but you can also use the GEE Python [library](https://developers.google.com/earth-engine/guides/python_install) to interact with GEE from your IDE
