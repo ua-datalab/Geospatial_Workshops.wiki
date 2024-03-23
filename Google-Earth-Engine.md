@@ -35,6 +35,8 @@ https://gee-community-catalog.org/projects/polaris/
 ### Javascript Code Editor 
 * Executing commands occurs in a Javascript code editor, 
 
+https://developers.google.com/earth-engine/guides/playground
+
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/code_editor.png" width=600>
 <br/>
 
