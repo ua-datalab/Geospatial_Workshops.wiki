@@ -5,17 +5,15 @@
 
 
 
-
-
-
-
 Google Earth Engine is a cloud-based platform that enables users to process and analyze geospatial data. It provides access to a massive collection of satellite imagery, weather data, and other geospatial datasets. Users can use Earth Engine to visualize data, create maps, and run geospatial analysis. This [video](https://www.youtube.com/watch?v=HofrUehuEk4) gives a gentle introduction to GEE and is aimed at non-coders.
 
 * Cloud-based processing: Earth Engine is a cloud-based platform, so users can process data without having to worry about setting up or maintaining their own infrastructure. This makes it easy to get started with Earth Engine and to scale your analysis as needed.
 
 ## Data Catalogs
 
-* 70 pb and 800+ curated [geospatial datasets](https://developers.google.com/earth-engine/datasets), including 40 years of satellite imagery. Check out [Awesome GEE Community Data Catalog](https://gee-community-catalog.org/) for a curated list of community contributed datasets.
+The official [Earth Engine data catalog](https://developers.google.com/earth-engine/datasets) has over 70 petabytes and 800+ curated geospatial datasets, including 40 years of satellite imagery. All the datasets are public to use and can be brought into your analysis with ease. 
+
+Another data catalog of note is the [Awesome GEE Community Data Catalog](https://gee-community-catalog.org/) which is a large collection all contributed by Earth Engine users. 
 
 https://gee-community-catalog.org/projects/polaris/
 
