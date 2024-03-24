@@ -38,7 +38,7 @@ The main interface for working in Earth Engine is the [Code Editor](https://code
 
 Details on the Code Editor can be found [here](https://developers.google.com/earth-engine/guides/playground) in the official Earth Engine documentation. 
 
-### Tutorials with Code Editor
+#### Tutorials with Code Editor
 Earth Engine has curated many [community developed tutorials](https://developers.google.com/earth-engine/tutorials/community/explore) for using Code Editor to do many things. They are a great way to get started!
 
 ### Python API
