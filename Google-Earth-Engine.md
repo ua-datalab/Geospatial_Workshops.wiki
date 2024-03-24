@@ -51,11 +51,6 @@ A vast collection of Jupyter Notebooks using Earth Engine can be found in this [
 <br/>
 
 
-
-
-
-
-
 ## Getting Access to Earth Engine
 
 Earth Engine is free to use for anyone with a Google account. It is important to note that **Google accounts issued through universities are not likely to work.** This is because usage of Earth Engine is tied to setting up a Google Cloud project and many university ITs departments have disabled the ability to create Google Cloud projects from a university account. So to get access to Earth Engine, you need to use a personal Google account. They are of course free to obtain. With a valid personal Google account, you can get started with Earth Engine by going to this address https://code.earthengine.google.com/register and setting up a free Google Cloud project. 
@@ -67,7 +62,7 @@ For more detailed information on setting up an account, please check out this [b
 <br/>
 
 ## Earth Engine Web Apps
-An amazing feature of Earth Engine is the ability to create interactive websites (Apps) based on your geospatial analysis. This is a great way to show colleagues or clients a slick presentation of data, charts, and maps. You can host the website on a public url that anyone in the world can access without an Earth Engine account. Check out this [example app showcasing drone imagery](https://bit.ly/srer-drone-2019). 
+An amazing feature of Earth Engine is the ability to create [interactive web apps](https://www.earthengine.app/) based on your geospatial analysis. This is a great way to show colleagues or clients a slick presentation of data, charts, and maps. You can host the website on a public url that anyone in the world can access without an Earth Engine account. Check out this [example app showcasing drone imagery](https://bit.ly/srer-drone-2019). 
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/ee_app.png" width=800>
 
