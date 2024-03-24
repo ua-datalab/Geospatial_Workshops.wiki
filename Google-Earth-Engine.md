@@ -71,12 +71,13 @@ https://developers.google.com/earth-engine
 Earth Engine is free to use for anyone with a Google account. It is important to note that **Google accounts issued through universities are not likely to work.** This is because usage of Earth Engine is tied to setting up a Google Cloud project and many university ITs departments have disabled the ability to create Google Cloud projects from a university account. So to get access to Earth Engine, you need to use a personal Google account. They are of course free to obtain. With a valid personal Google account, you can get started with Earth Engine by going to this address https://code.earthengine.google.com/register and setting up a free Google Cloud project. 
 
 
-For my detailed information on setting up an account, please check out this [blog](https://samapriyaroy.medium.com/google-cloud-projects-and-earth-engine-integration-in-universities-a-practical-guide-fb16d8dad14a).
+For more detailed information on setting up an account, please check out this [blog](https://samapriyaroy.medium.com/google-cloud-projects-and-earth-engine-integration-in-universities-a-practical-guide-fb16d8dad14a).
 
-
+<br/>
+<br/>
 
 ## Earth Engine Web Apps
-App example https://bit.ly/srer-drone-2019
+An amazing feature of Earth Engine is the ability to create interactive websites based on your geospatial analysis. This is a great way to show colleagues or clients a slick presentation of data, charts, and maps. You can host the website on a public url that anyone in the world can access without an Earth Engine account. App example https://bit.ly/srer-drone-2019
 
 * You can create GEE 'apps' which are basically mini web sites to interact with data. Check out this [example app showcasing drone imagery](https://bit.ly/srer-drone-2019).
 
