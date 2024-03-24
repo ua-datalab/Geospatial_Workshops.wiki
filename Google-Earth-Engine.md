@@ -51,17 +51,7 @@ A vast collection of Jupyter Notebooks using Earth Engine can be found in this [
 <br/>
 
 
-## Collaboration and Version Control
 
-* Code can be worked on collaboratively. You can share your code with others, and you can also use Earth Engine to work on code together in real-time.
-
-
-
-
-
-## Documentation
-
-https://developers.google.com/earth-engine
 
 
 
@@ -77,10 +67,20 @@ For more detailed information on setting up an account, please check out this [b
 <br/>
 
 ## Earth Engine Web Apps
-An amazing feature of Earth Engine is the ability to create interactive websites based on your geospatial analysis. This is a great way to show colleagues or clients a slick presentation of data, charts, and maps. You can host the website on a public url that anyone in the world can access without an Earth Engine account. App example https://bit.ly/srer-drone-2019
+An amazing feature of Earth Engine is the ability to create interactive websites (Apps) based on your geospatial analysis. This is a great way to show colleagues or clients a slick presentation of data, charts, and maps. You can host the website on a public url that anyone in the world can access without an Earth Engine account. Check out this [example app showcasing drone imagery](https://bit.ly/srer-drone-2019). 
 
-* You can create GEE 'apps' which are basically mini web sites to interact with data. Check out this [example app showcasing drone imagery](https://bit.ly/srer-drone-2019).
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/ee_app.png" width=800>
 
+
+## Collaboration and Version Control
+
+* Code can be worked on collaboratively. You can share your code with others, and you can also use Earth Engine to work on code together in real-time.
+
+
+
+## Documentation
+
+https://developers.google.com/earth-engine
 
 ## Input/Output
 
