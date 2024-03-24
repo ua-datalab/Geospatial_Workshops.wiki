@@ -47,6 +47,8 @@ Details on the Code Editor can be found [here](https://developers.google.com/ear
 ### Python API
 If you prefer coding with Python, but you can use the GEE Python [library](https://developers.google.com/earth-engine/guides/python_install) to interact with Earth Engine from your local machine. Alternatively, you can execute Python commands using Google Colab. Go [here](https://colab.research.google.com/github/google/earthengine-community/blob/master/guides/linked/ee-api-colab-setup.ipynb) for an example of using Colab including how to authenticate your account and use the Python API. 
 
+<br/>
+<br/>
 
 ## Input/Output
 
@@ -70,12 +72,12 @@ https://developers.google.com/earth-engine
 
 
 
-## Getting a GEE Account
+## Getting Access to Earth Engine
 
-Get access to GEE https://code.earthengine.google.com/register
-Computing on GEE now requires a Google Cloud Project. UofA does not allow you to create a Google Cloud Project. So you have to use a personal Google account. 
+Earth Engine is free to use for anyone with a Google account. It is important to note that **Google accounts issued through universities are not likely to work.** This is because usage of Earth Engine is tied to setting up a Google Cloud project and many university ITs departments have disabled the ability to create Google Cloud projects from a university account. So to get access to Earth Engine, you need to use a personal Google account. They are of course free to obtain. With a valid personal Google account, you can get started with Earth Engine by going to this address https://code.earthengine.google.com/register and setting up a free Google Cloud project. 
 
-Blog on getting access to GEE with a university account https://samapriyaroy.medium.com/google-cloud-projects-and-earth-engine-integration-in-universities-a-practical-guide-fb16d8dad14a#:~:text=Earth%20Engine%20comes%20with%20several,project%20with%20your%20university%20account.
+
+For my detailed information on this topic, please check out this [blog](https://samapriyaroy.medium.com/google-cloud-projects-and-earth-engine-integration-in-universities-a-practical-guide-fb16d8dad14a#:~:text=Earth%20Engine%20comes%20with%20several,project%20with%20your%20university%20account).
 
 
 
