@@ -39,13 +39,13 @@ Users get an allocation of 250 GB of free storage to host your own data within E
 ### Javascript Code Editor 
 The main interface for working in Earth Engine is the [Code Editor](https://code.earthengine.google.com/). It is a web-based integrated development environment (IDE) that executes commands using JavaScript.  
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/code_editor.png" width=600>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/code_editor.png" width=700>
 <br/>
 
 Details on the Code Editor can be found [here](https://developers.google.com/earth-engine/guides/playground) in the official Earth Engine documentation. 
 
 ### Python API
-but you can also use the GEE Python [library](https://developers.google.com/earth-engine/guides/python_install) to interact with GEE from your IDE
+If you prefer coding with Python, but you can use the GEE Python [library](https://developers.google.com/earth-engine/guides/python_install) to interact with Earth Engine from your local machine. Alternatively, you can execute Python commands using Google Colab. Go [here](https://colab.research.google.com/github/google/earthengine-community/blob/master/guides/linked/ee-api-colab-setup.ipynb) for an example of using Colab including how to authenticate your account and use the Python API. 
 
 
 ## Input/Output
