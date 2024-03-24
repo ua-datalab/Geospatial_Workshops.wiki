@@ -25,12 +25,6 @@ https://gee-community-catalog.org/projects/polaris/
 
 Users get an allocation of 250 GB of free storage to host your own data within Earth Engine. 
 
-
-
-## Collaboration and Version Control
-
-* Code can be worked on collaboratively. You can share your code with others, and you can also use Earth Engine to work on code together in real-time.
-
 <br/>
 <br/>
 
@@ -50,12 +44,10 @@ If you prefer coding with Python, but you can use the GEE Python [library](https
 <br/>
 <br/>
 
-## Input/Output
 
-* You can [import](https://developers.google.com/earth-engine/guides/image_overview) and [export](https://developers.google.com/earth-engine/guides/exporting_images) Cloud Optimized Geotiffs in GEE
+## Collaboration and Version Control
 
-## Non-coding Software
-* [Earth Blox](https://www.earthblox.io/) is a non-coding interface for using GEE. This is commercial software, but reduced price for academic use.
+* Code can be worked on collaboratively. You can share your code with others, and you can also use Earth Engine to work on code together in real-time.
 
 
 ## Python Jupyter Notebooks
@@ -77,7 +69,7 @@ https://developers.google.com/earth-engine
 Earth Engine is free to use for anyone with a Google account. It is important to note that **Google accounts issued through universities are not likely to work.** This is because usage of Earth Engine is tied to setting up a Google Cloud project and many university ITs departments have disabled the ability to create Google Cloud projects from a university account. So to get access to Earth Engine, you need to use a personal Google account. They are of course free to obtain. With a valid personal Google account, you can get started with Earth Engine by going to this address https://code.earthengine.google.com/register and setting up a free Google Cloud project. 
 
 
-For my detailed information on this topic, please check out this [blog](https://samapriyaroy.medium.com/google-cloud-projects-and-earth-engine-integration-in-universities-a-practical-guide-fb16d8dad14a).
+For my detailed information on setting up an account, please check out this [blog](https://samapriyaroy.medium.com/google-cloud-projects-and-earth-engine-integration-in-universities-a-practical-guide-fb16d8dad14a).
 
 
 
@@ -86,6 +78,13 @@ App example https://bit.ly/srer-drone-2019
 
 * You can create GEE 'apps' which are basically mini web sites to interact with data. Check out this [example app showcasing drone imagery](https://bit.ly/srer-drone-2019).
 
+
+## Input/Output
+
+* You can [import](https://developers.google.com/earth-engine/guides/image_overview) and [export](https://developers.google.com/earth-engine/guides/exporting_images) Cloud Optimized Geotiffs in GEE
+
+## Non-coding Software
+* [Earth Blox](https://www.earthblox.io/) is a non-coding interface for using GEE. This is commercial software, but reduced price for academic use.
 
 
 </br>
