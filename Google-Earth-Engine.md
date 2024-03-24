@@ -31,18 +31,21 @@ Users get an allocation of 250 GB of free storage to host your own data within E
 ## User Interfaces
 
 ### Javascript Code Editor 
-The main interface for working in Earth Engine is the [Code Editor](https://code.earthengine.google.com/). It is a web-based integrated development environment (IDE) that executes commands using JavaScript.  
+The main interface for working in Earth Engine is the [Code Editor](https://code.earthengine.google.com/). It is a web-based integrated development environment (IDE) that executes commands using JavaScript. Details on the Code Editor can be found [here](https://developers.google.com/earth-engine/guides/playground) in the official Earth Engine documentation. 
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/code_editor.png" width=700>
 <br/>
 
-Details on the Code Editor can be found [here](https://developers.google.com/earth-engine/guides/playground) in the official Earth Engine documentation. 
-
 #### Tutorials with Code Editor
 Earth Engine has curated many [community developed tutorials](https://developers.google.com/earth-engine/tutorials/community/explore) for using Code Editor to do many things. They are a great way to get started!
 
+<br/>
+
 ### Python API
 If you prefer coding with Python, but you can use the GEE Python [library](https://developers.google.com/earth-engine/guides/python_install) to interact with Earth Engine from your local machine. Alternatively, you can execute Python commands using Google Colab. Go [here](https://colab.research.google.com/github/google/earthengine-community/blob/master/guides/linked/ee-api-colab-setup.ipynb) for an example of using Colab including how to authenticate your account and use the Python API. 
+
+#### Python Jupyter Notebooks
+A vast collection of Jupyter Notebooks using Earth Engine can be found in this [Github Repo](https://github.com/giswqs/earthengine-py-notebooks)
 
 <br/>
 <br/>
@@ -53,11 +56,7 @@ If you prefer coding with Python, but you can use the GEE Python [library](https
 * Code can be worked on collaboratively. You can share your code with others, and you can also use Earth Engine to work on code together in real-time.
 
 
-## Python Jupyter Notebooks
- 
-https://github.com/giswqs/earthengine-py-notebooks
 
-[Jupyter Python](https://github.com/google/earthengine-jupyter)
 
 
 ## Documentation
