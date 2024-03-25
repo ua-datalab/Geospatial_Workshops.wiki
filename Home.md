@@ -67,10 +67,10 @@ In addition to the live workshops, all of the lesson content will be openly avai
 |   02/27/24  |   [Intro to Zarr & Xarray](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Intro-to-Zarr-&-Xarray)| 
 |   03/05/24 |   **Spring break** | 
 |    03/12/24 |   [SpatioTemporal Asset Catalogs](https://github.com/ua-datalab/Geospatial_Workshops/wiki/SpatioTemporal-Asset-Catalogs-(STAC)) | 
-|    03/19/24 |  [Google Earth Engine](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Google-Earth-Engine)  | 
-|    03/26/24 |   [Planet Satellite Imagery](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Planet-Satellite-Imagery) | 
+|    03/19/24 |    | 
+|    03/26/24 |   [Google Earth Engine](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Google-Earth-Engine) | 
 |   04/02/24  | [Microsoft Planetary Computer](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Microsoft-Planetary-Computer) | 
-|    04/09/24 |  [OpenDroneMap](https://github.com/ua-datalab/Geospatial_Workshops/wiki/OpenDroneMap)   | 
+|    04/09/24 |     | 
 |   04/16/24  |  [Drone Imagery Analysis](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Drone-Imagery-Analysis)  | 
 |    04/23/24 |   [Containerized Pipelines](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Containerized-Pipelines) |
 <br/>
