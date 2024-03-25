@@ -18,6 +18,8 @@ The official [Earth Engine data catalog](https://developers.google.com/earth-eng
 
 Another data catalog of note is the [Awesome GEE Community Data Catalog](https://gee-community-catalog.org/) which is a large collection all contributed by Earth Engine users. 
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/gee_awesome.jpg" width=500>
+
 <br/>
 <br/>
 
