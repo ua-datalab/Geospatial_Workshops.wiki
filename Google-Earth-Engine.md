@@ -85,7 +85,7 @@ For more detailed information on setting up an account, please check out this [b
 <br/>
 <br/>
 
-## Documentation
+## Resources
 
 [Official Earth Engine Documentation](https://developers.google.com/earth-engine)
 
