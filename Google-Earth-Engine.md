@@ -68,6 +68,8 @@ An amazing feature of Earth Engine is the ability to create [interactive web app
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/ee_app.png" width=800>
 
+<br/>
+<br/>
 
 ## Collaboration 
 
@@ -75,6 +77,8 @@ Code and data assets can be worked on collaboratively in Code Editor. It just ta
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/ee_share.png" width=700>
 
+<br/>
+<br/>
 
 ## Documentation
 
@@ -82,8 +86,6 @@ https://developers.google.com/earth-engine
 
 
 
-## Non-coding Software
-* [Earth Blox](https://www.earthblox.io/) is a non-coding interface for using GEE. This is commercial software, but reduced price for academic use.
 
 
 </br>
