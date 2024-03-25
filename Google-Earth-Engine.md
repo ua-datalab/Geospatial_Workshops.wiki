@@ -14,11 +14,9 @@ Google Earth Engine is a cloud-based platform that enables users to process and 
 
 The official [Earth Engine data catalog](https://developers.google.com/earth-engine/datasets) has over 70 petabytes and 800+ curated geospatial datasets, including 40 years of satellite imagery. All the datasets are public to use and can be brought into your analysis with ease. 
 
-Another data catalog of note is the [Awesome GEE Community Data Catalog](https://gee-community-catalog.org/) which is a large collection all contributed by Earth Engine users. 
-
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/ee_catalog.png" width=700>
 
-https://gee-community-catalog.org/projects/polaris/
+Another data catalog of note is the [Awesome GEE Community Data Catalog](https://gee-community-catalog.org/) which is a large collection all contributed by Earth Engine users. 
 
 <br/>
 <br/>
