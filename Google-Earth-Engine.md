@@ -88,7 +88,7 @@ For more detailed information on setting up an account, please check out this [b
 
 [Book - Cloud-based remote sensing with Google Earth Engine](https://library.oapen.org/handle/20.500.12657/76709)
 
-
+[Course on Google Earth Engine](https://spatialthoughts.com/courses/google-earth-engine/)
 
 
 </br>
