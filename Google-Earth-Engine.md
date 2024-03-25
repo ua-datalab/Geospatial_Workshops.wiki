@@ -82,8 +82,9 @@ Code and data assets can be worked on collaboratively in Code Editor. It just ta
 
 ## Documentation
 
-https://developers.google.com/earth-engine
+[Official Earth Engine Documentation](https://developers.google.com/earth-engine)
 
+[Book - Cloud-based remote sensing with Google Earth Engine](https://library.oapen.org/handle/20.500.12657/76709)
 
 
 
