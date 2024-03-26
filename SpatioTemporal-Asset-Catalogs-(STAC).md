@@ -1,5 +1,14 @@
 <img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/stac2.png" width=200>
 
+### Watch a Recording of the Workshop
+
+<a href="https://www.youtube.com/watch?v=2usf8Qo9qf8&list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis&index=8">
+    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/stac_video.png" alt="Example Image" width="400" height="250"/>
+</a>
+
+<br/>
+<br/>
+
 
 ## Introduction to STAC 
 
