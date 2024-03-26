@@ -11,6 +11,17 @@ Google Earth Engine is a cloud-based platform that enables users to process and 
 <br/>
 <br/>
 
+
+## Getting Access to Earth Engine
+
+Earth Engine is free to use for anyone with a Google account. It is important to note that **Google accounts issued through universities are not likely to work.** This is because usage of Earth Engine is tied to setting up a Google Cloud project and many university ITs departments have disabled the ability to create Google Cloud projects from a university account. So to get access to Earth Engine, you need to use a personal Google account. They are of course free to obtain. With a valid personal Google account, you can get started with Earth Engine by going to this address https://code.earthengine.google.com/register and setting up a free Google Cloud project. 
+
+
+For more detailed information on setting up an account, please check out this [blog](https://samapriyaroy.medium.com/google-cloud-projects-and-earth-engine-integration-in-universities-a-practical-guide-fb16d8dad14a).
+
+<br/>
+<br/>
+
 ## Data Catalogs
 
 The official [Earth Engine data catalog](https://developers.google.com/earth-engine/datasets) has over 70 petabytes and 800+ curated geospatial datasets, including 40 years of satellite imagery. All the datasets are public to use and can be brought into your analysis with ease. 
@@ -71,16 +82,6 @@ An amazing feature of Earth Engine is the ability to create [interactive web app
 Code and data assets can be worked on collaboratively in Code Editor. It just takes a few clicks to share with colleagues. 
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/ee_share.png" width=700>
-
-<br/>
-<br/>
-
-## Getting Access to Earth Engine
-
-Earth Engine is free to use for anyone with a Google account. It is important to note that **Google accounts issued through universities are not likely to work.** This is because usage of Earth Engine is tied to setting up a Google Cloud project and many university ITs departments have disabled the ability to create Google Cloud projects from a university account. So to get access to Earth Engine, you need to use a personal Google account. They are of course free to obtain. With a valid personal Google account, you can get started with Earth Engine by going to this address https://code.earthengine.google.com/register and setting up a free Google Cloud project. 
-
-
-For more detailed information on setting up an account, please check out this [blog](https://samapriyaroy.medium.com/google-cloud-projects-and-earth-engine-integration-in-universities-a-practical-guide-fb16d8dad14a).
 
 <br/>
 <br/>
