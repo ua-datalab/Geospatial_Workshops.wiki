@@ -2,8 +2,11 @@
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planetary_logo.png" width=800>
 <br/>
 
+## Summary 
 
-[Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/) is a platform designed to advance environmental sustainability and Earth science through the power of cloud computing. It provides a comprehensive Data Catalog that includes petabytes of Earth systems data, hosted on Azure and made freely available to users. The platform is equipped with APIs to facilitate easy searching and accessing of the data needed across this vast catalog
+[Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/) is a platform designed to advance environmental sustainability and Earth science through the power of cloud computing. It provides a comprehensive Data Catalog that includes petabytes of Earth systems data, hosted on Azure and made freely available to users. The platform is equipped with APIs to facilitate easy searching and accessing of the data needed across this vast catalog.
+
+It is similar in concept to [Google Earth Engine](). The main differences are that Planetary Computer relies on existing tools (e.g., python, JupyterLab, R, Rstudio, STAC) whereas Earth Engine has built there own processing libraries and integrated development environment (Code Editor).  
 
 ## Data Catalog
 
