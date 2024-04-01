@@ -10,7 +10,7 @@ It is similar in concept to [Google Earth Engine](https://github.com/ua-datalab/
 
 ## Data Catalog
 
-The main [Data Catalog](https://planetarycomputer.microsoft.com/catalog) includes petabytes of environmental monitoring data, in consistent, analysis-ready formats. All of the datasets below can be accessed via Azure Blob Storage, and can be used by developers whether you're working within or outside of our Planetary Computer Hub.
+The main [Data Catalog](https://planetarycomputer.microsoft.com/catalog) includes petabytes of environmental monitoring data, in consistent, analysis-ready formats. All of the datasets below can be accessed via Azure Blob Storage, and can be used by developers whether you're working within or outside of our Planetary Computer Hub. You can use the [Explorer](https://planetarycomputer.microsoft.com/explore?c=49.5661%2C20.8990&z=1.43&v=2) to visualize and search for data in the catalog. 
 
 All Planetary Computer datasets are indexed using SpatioTemporal Asset Catalogs (STAC). This makes it easy to find and use data programmatrically with python or R scripting. 
 
