@@ -71,8 +71,8 @@ In addition to the live workshops, all of the lesson content will be openly avai
 |    03/26/24 |   [Google Earth Engine](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Google-Earth-Engine) | 
 |   04/02/24  | [Microsoft Planetary Computer](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Microsoft-Planetary-Computer) | 
 |    04/09/24 |     | 
-|   04/16/24  |  [Drone Imagery Analysis](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Drone-Imagery-Analysis)  | 
-|    04/23/24 |   [Containerized Pipelines](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Containerized-Pipelines) |
+|   04/16/24  |  [Containerized Pipelines](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Containerized-Pipelines) | 
+|    04/23/24 |   [Planet Satellite Imagery with Austin Stone] |
 <br/>
 <br/>
 
