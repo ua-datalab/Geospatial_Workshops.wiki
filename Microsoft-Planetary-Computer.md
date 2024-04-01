@@ -8,6 +8,9 @@
 
 It is similar in concept to [Google Earth Engine](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Google-Earth-Engine). The main differences are that Planetary Computer relies on existing tools (e.g., python, JupyterLab, R, Rstudio, STAC) whereas Earth Engine has built there own processing libraries and integrated development environment (Code Editor).  
 
+<br/>
+<br/>
+
 ## Data Catalog
 
 The main [Data Catalog](https://planetarycomputer.microsoft.com/catalog) includes petabytes of environmental monitoring data, in consistent, analysis-ready formats. All of the datasets below can be accessed via Azure Blob Storage, and can be used by developers whether you're working within or outside of our Planetary Computer Hub. You can use the [Explorer](https://planetarycomputer.microsoft.com/explore?c=49.5661%2C20.8990&z=1.43&v=2) to visualize and search for data in the catalog. 
@@ -18,6 +21,8 @@ The Planetary Computer STAC API address is https://planetarycomputer.microsoft.c
 
 You can browse the [Planetary Computer STAC API](https://radiantearth.github.io/stac-browser/#/external/planetarycomputer.microsoft.com/api/stac/v1/?.language=en) using the Radiant Earth Browser
 
+<br/>
+<br/>
 
 ## Accessing Cloud Computing Resources
 
@@ -27,4 +32,5 @@ https://pccompute.westeurope.cloudapp.azure.com/compute/hub/login?next=%2Fcomput
 
 Use Planetary Computer through your [Local Visual Studio Code](https://planetarycomputer.microsoft.com/docs/overview/ui-vscode/)
 
-
+<br/>
+<br/>
