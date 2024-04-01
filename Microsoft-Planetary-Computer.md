@@ -32,5 +32,7 @@ https://pccompute.westeurope.cloudapp.azure.com/compute/hub/login?next=%2Fcomput
 
 Use Planetary Computer through your [Local Visual Studio Code](https://planetarycomputer.microsoft.com/docs/overview/ui-vscode/)
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planetary_hub.png" width=700>
+
 <br/>
 <br/>
