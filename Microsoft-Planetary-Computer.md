@@ -2,17 +2,15 @@
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planetary_logo.png" width=800>
 <br/>
 
-[Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/)
+
+[Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/) is a platform designed to advance environmental sustainability and Earth science through the power of cloud computing. It provides a comprehensive Data Catalog that includes petabytes of Earth systems data, hosted on Azure and made freely available to users. The platform is equipped with APIs to facilitate easy searching and accessing of the data needed across this vast catalog
 
 ## Data Catalog
 
-https://planetarycomputer.microsoft.com/catalog
+The main [Data Catalog](https://planetarycomputer.microsoft.com/catalog) includes petabytes of environmental monitoring data, in consistent, analysis-ready formats. All of the datasets below can be accessed via Azure Blob Storage, and can be used by developers whether you're working within or outside of our Planetary Computer Hub.
 
-All Planetary Computer datasets are indexed using SpatioTemporal Asset Catalogs (STAC)
+All Planetary Computer datasets are indexed using SpatioTemporal Asset Catalogs (STAC). This makes it easy to find and use data programmatrically with python or R scripting. The Planetary Computer STAC API address is https://planetarycomputer.microsoft.com/api/stac/v1/. You can browse the [Planetary Computer STAC API](https://radiantearth.github.io/stac-browser/#/external/planetarycomputer.microsoft.com/api/stac/v1/?.language=en) using the Radiant Earth Browser
 
-Planetary Computer STAC API https://planetarycomputer.microsoft.com/api/stac/v1/
-
-[Browse the Planetary Computer STAC API](https://radiantearth.github.io/stac-browser/#/external/planetarycomputer.microsoft.com/api/stac/v1/?.language=en)
 
 ## Accessing Cloud Computing Resources
 
