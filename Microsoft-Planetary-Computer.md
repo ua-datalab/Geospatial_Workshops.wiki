@@ -12,7 +12,11 @@ It is similar in concept to [Google Earth Engine](https://github.com/ua-datalab/
 
 The main [Data Catalog](https://planetarycomputer.microsoft.com/catalog) includes petabytes of environmental monitoring data, in consistent, analysis-ready formats. All of the datasets below can be accessed via Azure Blob Storage, and can be used by developers whether you're working within or outside of our Planetary Computer Hub.
 
-All Planetary Computer datasets are indexed using SpatioTemporal Asset Catalogs (STAC). This makes it easy to find and use data programmatrically with python or R scripting. The Planetary Computer STAC API address is https://planetarycomputer.microsoft.com/api/stac/v1/. You can browse the [Planetary Computer STAC API](https://radiantearth.github.io/stac-browser/#/external/planetarycomputer.microsoft.com/api/stac/v1/?.language=en) using the Radiant Earth Browser
+All Planetary Computer datasets are indexed using SpatioTemporal Asset Catalogs (STAC). This makes it easy to find and use data programmatrically with python or R scripting. 
+
+The Planetary Computer STAC API address is https://planetarycomputer.microsoft.com/api/stac/v1/. 
+
+You can browse the [Planetary Computer STAC API](https://radiantearth.github.io/stac-browser/#/external/planetarycomputer.microsoft.com/api/stac/v1/?.language=en) using the Radiant Earth Browser
 
 
 ## Accessing Cloud Computing Resources
