@@ -30,7 +30,7 @@ There are a few different ways to access the computing resources of Planetary Co
 
 ### Planetary Computer Hub
 
-Logging into the [Hub](https://planetarycomputer.microsoft.com/compute), users are invited to start a virtual machine and have a few choices on the computing environment. You can launch a JupyterLab with geospatial python libraries pre-installed or you can launch a JuypterLab specifically with a GPU for machine learning. You also have the option to launch a cloud instance of RStudio. 
+Logging into the [Hub](https://planetarycomputer.microsoft.com/compute), users are invited to start a virtual machine and have a few choices on the computing environment. You can launch a JupyterLab with geospatial python libraries pre-installed or you can launch a JuypterLab specifically with a GPU for machine learning. You also have the option to run R code within a Jupyter Environment.  
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planetary_hub.png" width=550>
 
