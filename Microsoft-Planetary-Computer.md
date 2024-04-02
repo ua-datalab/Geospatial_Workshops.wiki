@@ -45,4 +45,4 @@ You can also access Planetary Computer through your [Local Visual Studio Code](h
 ## Code Examples
 
 Once a cloud instance of JupyterLab has been launched, please read the 'README' document. It conatains many examples and tutorials you can check out to get started with python analysis. Any tools available in the Python or R ecosystem can be used in the JupyterLab.   
-
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planetary_readme.png" width=600>
