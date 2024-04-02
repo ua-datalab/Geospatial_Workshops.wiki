@@ -26,13 +26,16 @@ You can browse the [Planetary Computer STAC API](https://radiantearth.github.io/
 
 ## Accessing Cloud Computing Resources
 
+There are a few different ways to access the computing resources of Planetary Computer
+
 ### Planetary Computer Hub
 
-https://pccompute.westeurope.cloudapp.azure.com/compute/hub/login?next=%2Fcompute%2Fhub%2F
-
-Use Planetary Computer through your [Local Visual Studio Code](https://planetarycomputer.microsoft.com/docs/overview/ui-vscode/)
+Logging into the [Hub](https://planetarycomputer.microsoft.com/compute), users are invited to start a virtual machine and have a few choices on the computing environment. You can launch a JupyterLab with geospatial python libraries pre-installed or you can launch a JuypterLab specifically with a GPU for machine learning. You also have the option to launch a cloud instance of RStudio. 
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planetary_hub.png" width=550>
+
+
+Use Planetary Computer through your [Local Visual Studio Code](https://planetarycomputer.microsoft.com/docs/overview/ui-vscode/)
 
 <br/>
 <br/>
