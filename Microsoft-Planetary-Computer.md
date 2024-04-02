@@ -34,8 +34,9 @@ Logging into the [Hub](https://planetarycomputer.microsoft.com/compute), users a
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planetary_hub.png" width=550>
 
+<br/>
 
-Use Planetary Computer through your [Local Visual Studio Code](https://planetarycomputer.microsoft.com/docs/overview/ui-vscode/)
+You can also access Planetary Computer through your [Local Visual Studio Code](https://planetarycomputer.microsoft.com/docs/overview/ui-vscode/), through [Github Codespaces](https://planetarycomputer.microsoft.com/docs/overview/ui-codespaces/), or through [QGIS](https://planetarycomputer.microsoft.com/docs/overview/qgis-plugin/).
 
 <br/>
 <br/>
