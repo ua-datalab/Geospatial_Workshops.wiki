@@ -46,3 +46,12 @@ You can also access Planetary Computer through your [Local Visual Studio Code](h
 
 Once a cloud instance of JupyterLab has been launched, please read the 'README' document. It conatains many examples and tutorials you can check out to get started with python analysis. Any tools available in the Python or R ecosystem can be used in the JupyterLab.   
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planetary_readme.png" width=600>
+
+<br/>
+<br/>
+
+## Scaling Your Analysis
+
+Within a JupyterLab hosted in Planetary Computer, users have the ability to request larger processing resources if you are working with large datasets. Instead of using just one computing node, you can request multiple nodes using a tool called [Dask](https://planetarycomputer.microsoft.com/docs/quickstarts/scale-with-dask/). It is very easy to use and there are tutorials to show you exactly how to scale you analysis. 
+
+
