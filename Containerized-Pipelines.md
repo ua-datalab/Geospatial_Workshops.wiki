@@ -17,7 +17,7 @@ A [container](https://www.docker.com/resources/what-container/) is a standard un
 
 A useful analogy is to think of software containers as shipping containers. It allows us move cargo (software) around the world in standard way. The shipping container can be offloading and executed anywhere, as long the destination has a shipping port (i.e., Docker).
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/shipping.jpeg" width=400>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/shipping.jpg" width=400>
 
 Containers are similar to virtual machines (VMs), but are smaller and easier to share. A big distinction between Containers and VMs is what is within each environment: VMs require the OS to be present within the image, whilst containers rely on the host OS and the container engine (e.g., Docker Engine). 
 
