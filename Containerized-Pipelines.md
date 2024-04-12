@@ -7,7 +7,7 @@ A 'Pipeline' is defined as a sequence of processing steps that are linked togeth
 <br/>
 
 
-## 1. Reproducible Computer Code
+## 1.Reproducible Computer Code
 
 Sharing your scientific analysis code with your colleagues is an act of collaboration that will help push your field forward. There are, however, technical challenges that may prevent your colleagues from effectively running the code on their own computer. These include:
 
