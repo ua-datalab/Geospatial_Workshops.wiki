@@ -7,7 +7,7 @@ A 'Pipeline' is defined as a sequence of processing steps that are linked togeth
 <br/>
 
 
-## Reproducible Computer Code
+## 1. Reproducible Computer Code
 
 Sharing your scientific analysis code with your colleagues is an act of collaboration that will help push your field forward. There are, however, technical challenges that may prevent your colleagues from effectively running the code on their own computer. These include:
 
@@ -20,7 +20,7 @@ How do we make it easier to share analysis code and avoid the challenges of comp
 
 <br/>
 
-## What *are* containers?
+### What *are* containers?
 
 A [container](https://www.docker.com/resources/what-container/) is a standard unit of software that packages up code and all its dependencies so the application runs quickly and reliably from one computing environment to another. Container images are a lightweight, standalone, executable package of software that includes everything needed to run an application: code, runtime, system tools, system libraries and settings. Each of these elements are specifically versioned and do not change. The user does not need to *install* the software in the traditional sense.
 
@@ -38,7 +38,7 @@ Containers are similar to virtual machines (VMs), but are smaller and easier to 
 <br/>
 <br/>
 
-## Containers for Reproducible Science
+### Containers for Reproducible Science
 Software containers, such as those managed by Docker or Singularity, are incredibly useful for reproducible science for several reasons:
 
 #### Environment Consistency: 
@@ -66,7 +66,7 @@ Containers isolate the software environment from the host system, reducing the r
 
 <br/>
 
-## Docker
+### Docker
 
 The most common container software is [Docker](https://www.docker.com/), which is a platform for developers and sysadmins to develop, deploy, and run applications with containers. [Apptainer](https://apptainer.org/docs/user/main/) (formerly, Singularity), is another popular container engine, which allows you to deploy containers on HPC clusters.
 
