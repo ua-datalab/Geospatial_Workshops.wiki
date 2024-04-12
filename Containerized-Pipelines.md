@@ -72,5 +72,13 @@ The most common container software is [Docker](https://www.docker.com/), which i
 
 [DockerHub](https://hub.docker.com/) is the world's largest respository of container images. Think of it as the 'Github' of container images. It facilitates collaboration amongst developers and allows you to share your container images with the world. Dockerhub allows users to maintain different versions of container images.
 
+<br/>
+<br/>
+
+## 2.Linking Different Software with Docker-Compose
+
+Depending on the goals of your geospatial analysis, you may need to use different software at different stages of the pipeline. For example, you may need to use Python for the first step, R for the second step, and a command line tool for the third step. Using software such as [Docker-Compose](https://docs.docker.com/compose/), we can link all of these step together into a single automation. 
+
+It took 8 minutes to process drone imagery using Codespaces (16 core VM with 64GB RAM)
 
  
