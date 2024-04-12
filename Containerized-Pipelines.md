@@ -3,7 +3,8 @@ A 'Pipeline' is defined as a sequence of processing steps that are linked togeth
 1. Making your code reproducible for your colleagues
 2. Linking different scripting languages or software together into a single pipeline 
 
-
+<br/>
+<br/>
 
 
 ## Reproducible Computer Code
