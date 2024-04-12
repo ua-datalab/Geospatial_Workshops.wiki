@@ -65,7 +65,6 @@ Containers can be easily scaled and deployed on cloud infrastructure, allowing f
 Containers isolate the software environment from the host system, reducing the risk of conflicts with other software and ensuring a clean and controlled environment.
 
 <br/>
-<br/>
 
 ## Docker
 
