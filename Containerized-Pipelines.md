@@ -1,4 +1,5 @@
-A 'Pipeline' is defined as a sequence of processing steps that are linked together and automated. This course has presented many demonstrations of using python scripting to automate geospatial data processing. However, we need to address two important considerations:
+A 'Pipeline' is defined as a sequence of processing steps that are linked together and automated. This course has presented many demonstrations of using python scripting to automate geospatial data processing. In today's lesson we are going to cover two important topics that will take your automation to the next level. 
+
 1. Making your code reproducible for your colleagues
 2. Linking different scripting languages or software together into a single pipeline 
 
