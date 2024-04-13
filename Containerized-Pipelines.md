@@ -77,7 +77,7 @@ The most common container software is [Docker](https://www.docker.com/), which i
 <br/>
 <br/>
 
-## 2.Containerized Pipelines
+## Containerized Pipelines
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/container_pipeline.png" width=600>
 
