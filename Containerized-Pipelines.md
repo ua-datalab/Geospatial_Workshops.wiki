@@ -5,17 +5,11 @@ A 'Pipeline' is defined as an automated sequence of data processing steps where 
 
 
 
-
-In today's lesson we are going to cover two important topics that will take your automation to the next level. 
-
-1. Making your code reproducible for your colleagues
-2. Linking different scripting languages or software together into a single pipeline 
-
 <br/>
 <br/>
 
 
-## 1.Reproducible Computer Code
+## Open & Reproducible Code
 
 Sharing your scientific analysis code with your colleagues is an act of collaboration that will help push your field forward. There are, however, technical challenges that may prevent your colleagues from effectively running the code on their own computer. These include:
 
