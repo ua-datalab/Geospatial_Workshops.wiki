@@ -77,7 +77,9 @@ The most common container software is [Docker](https://www.docker.com/), which i
 <br/>
 <br/>
 
-## 2.Linking Different Software with Docker-Compose
+## 2.Containerized Pipelines
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/container_pipeline.png" width=600>
 
 Depending on the goals of your geospatial analysis, you may need to use different software at different stages of the pipeline. For example, you may need to use Python for the first step, R for the second step, and a command line tool for the third step. Using software such as [Docker-Compose](https://docs.docker.com/compose/), we can link all of these step together into a single automation. 
 
