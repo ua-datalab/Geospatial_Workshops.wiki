@@ -99,6 +99,8 @@ Now that you have a basic understanding of Pipelines and Containers, let's combi
 
 The instructions for running the pipeline are found in the following Github repository: https://github.com/jeffgillan/geospatial_pipeline
 
+<br/>
+<br/>
 
 ## Learn More about Software Containers
 
