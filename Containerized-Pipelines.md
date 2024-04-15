@@ -95,9 +95,9 @@ Now that you have a basic understanding of Pipelines and Containers, let's combi
 
 * Each of these steps is an individual docker container. They are orchestrated and ran sequentially using a docker-compose yml configuration file.
 
-#### Run the Pipeline
+#### Run the Pipeline!
 
-The instructions for running the pipeline our found in the following Github repository: https://github.com/jeffgillan/geospatial_pipeline
+The instructions for running the pipeline are found in the following Github repository: https://github.com/jeffgillan/geospatial_pipeline
 
 
 
