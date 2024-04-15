@@ -6,7 +6,7 @@ A 'Pipeline' is defined as an automated sequence of data processing steps where 
 
 For the purposes of this lesson we are interested in connecting sequential processing steps between multiple types of software. For example, we may want to use a combination of command line tools, Python, Javascript, and R to go from the first to the last step of our pipeline. Fortunately, there are several options to link multiple disparate software together into a sequential pipeline. This gives us the power to automate and combine our favorite software even if they are from different ecosystems. 
 
-
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/pipeline_concept2.png" width=600>
 
 
 <br/>
