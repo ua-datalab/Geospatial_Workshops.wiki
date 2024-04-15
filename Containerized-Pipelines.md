@@ -11,6 +11,8 @@ For the purposes of this lesson we are interested in connecting sequential proce
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/pipeline_concept2.png" width=600>
 
+This lesson is going to demonstrate the a small geospatial pipeline using [Docker-Compose](https://docs.docker.com/compose/). Other pipeline or workflow management software out there include [Nextflow](https://www.nextflow.io/docs/latest/index.html), [Makeflow](https://ccl.cse.nd.edu/software/makeflow/), and [Snakemake](https://snakemake.readthedocs.io/en/stable/).
+
 
 <br/>
 <br/>
