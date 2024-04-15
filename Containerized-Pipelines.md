@@ -21,7 +21,7 @@ This lesson is going to demonstrate the a small geospatial pipeline using [Docke
 <br/>
 
 
-## Open & Reproducible Code
+## Containers & Reproducible Code
 
 Sharing your scientific analysis code with your colleagues is an act of collaboration that will help push your field forward. There are, however, technical challenges that may prevent your colleagues from effectively running the code on their own computer. These include:
 
