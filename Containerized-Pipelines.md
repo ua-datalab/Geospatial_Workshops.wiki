@@ -93,11 +93,13 @@ Now that you have a basic understanding of Pipelines and Containers, let's combi
 
 * The second container is another command-line tool called [PDAL](https://pdal.io/). It is useful for all kinds of point cloud analysis. In our pipeline, the PDAL will take the output from ODM (an unclassified point cloud), and execute a classification procedure (i.e, filtering) to identify points that represent vegetation and points that represent ground. 
 
+* Each of these steps is an individual docker container. They are orchestrated and ran sequentially using a docker-compose yml configuration file.
+
 #### Run the Pipeline
 
 The instructions for running the pipeline our found in the following Github repository: https://github.com/jeffgillan/geospatial_pipeline
 
 
-It took 8 minutes to process drone imagery using Codespaces (16 core VM with 64GB RAM)
+
 
  
