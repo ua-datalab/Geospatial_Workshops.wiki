@@ -7,14 +7,14 @@ A 'Pipeline' is defined as an automated sequence of data processing steps where 
 <br/>
 <br/>
 
-For the purposes of this lesson we are interested in connecting sequential processing steps between multiple types of software. For example, we may want to use a combination of command line tools, Python, Javascript, and R to go from the first to the last step of our pipeline. Fortunately, there are several options to link multiple disparate software together into a sequential pipeline. This gives us the power to automate and combine our favorite software even if they are from different ecosystems. 
+For the purposes of this lesson we are interested in connecting sequential processing steps between multiple types of software. For example, we may want to use a combination of command line tools, Python, Javascript, and R to go from the first to the last step of our pipeline. Fortunately, there are several software options to link multiple disparate software together into a sequential pipeline. This gives us the power to automate and combine our favorite software even if they are from different ecosystems. 
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/pipeline_concept2.png" width=600>
 
 <br/>
 <br/>
 
-This lesson is going to demonstrate the a small geospatial pipeline using [Docker-Compose](https://docs.docker.com/compose/). Other pipeline or workflow management software out there include [Nextflow](https://www.nextflow.io/docs/latest/index.html), [Makeflow](https://ccl.cse.nd.edu/software/makeflow/), and [Snakemake](https://snakemake.readthedocs.io/en/stable/).
+This lesson is going to demonstrate a small geospatial pipeline using [Docker-Compose](https://docs.docker.com/compose/). Other pipeline or workflow management software out there include [Nextflow](https://www.nextflow.io/docs/latest/index.html), [Makeflow](https://ccl.cse.nd.edu/software/makeflow/), and [Snakemake](https://snakemake.readthedocs.io/en/stable/).
 
 
 <br/>
