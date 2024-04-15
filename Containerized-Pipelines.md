@@ -83,7 +83,7 @@ The most common container software is [Docker](https://www.docker.com/), which i
 
 Now that you have a basic understanding of Pipelines and Containers, let's combine the two. We are going to do a hands-on exercise where we run a series of containerized software in a processing pipeline. 
 
-
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/drone_pipeline.png" width=700>
 
 It took 8 minutes to process drone imagery using Codespaces (16 core VM with 64GB RAM)
 
