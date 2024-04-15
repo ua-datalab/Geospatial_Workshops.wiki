@@ -66,17 +66,7 @@ Containers can be easily shared with other researchers, allowing them to replica
 
 Containers can run on different operating systems and cloud platforms, allowing for consistency across different hardware and infrastructure.
 
-#### Version Control:
 
-Containers can be versioned, making it easy to keep track of changes in the software environment over time.
-
-#### Scalability:
-
-Containers can be easily scaled and deployed on cloud infrastructure, allowing for reproducible science at scale.
-
-#### Isolation:
-
-Containers isolate the software environment from the host system, reducing the risk of conflicts with other software and ensuring a clean and controlled environment.
 
 <br/>
 
