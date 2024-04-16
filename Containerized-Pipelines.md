@@ -91,7 +91,7 @@ Now that you have a basic understanding of Pipelines and Containers, let's combi
 
 * The first software container is [OpenDroneMap](https://opendronemap.org/). ODM is a command-line open-source photogrammetry software package that takes a series of overlapping aerial images and creates imagery products such as 3D point clouds, digital elevation models, and orthomosaics. In our pipeline, the output of ODM is an unclassified point cloud. 
 
-* The second container is another command-line tool called [PDAL](https://pdal.io/). It is useful for all kinds of point cloud analysis. In our pipeline, the PDAL will take the output from ODM (an unclassified point cloud), and execute a classification procedure (i.e, filtering) to identify points that represent vegetation and points that represent ground. 
+* The second container is another command-line tool called [PDAL](https://pdal.io/). It is useful for all kinds of point cloud analysis. In our pipeline, the PDAL will take the output from ODM (an unclassified point cloud), and execute a classification procedure (i.e, filtering) to identify points that represent vegetation and points that represent ground. The specific filtering method used is called [Cloth Simulation Filtering](https://www.mdpi.com/2072-4292/8/6/501). 
 
 * Each of these steps is an individual docker container. They are orchestrated and ran sequentially using a docker-compose yml configuration file.
 
