@@ -4,6 +4,14 @@
 <br/>
 <br/>
 
+### Watch a Recording of the Workshop
+
+<a href="https://www.youtube.com/watch?v=Fl1z8S2fVSE&list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis&index=10">
+    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/gee_video.png" alt="Example Image" width="400" height="250"/>
+</a>
+
+<br/>
+<br/>
 
 
 Google Earth Engine is a cloud-based platform that enables users to process and analyze geospatial data. It provides access to a massive collection of satellite imagery, weather data, and other geospatial datasets. Users can use Earth Engine to visualize data, create maps, and run geospatial analysis. Google handles all of the cyberinfrastructure allowing researchers to focus on their geospatial projects. It is a truly ground-breaking platform that allows planetary scale data analysis and facilitates collaboration. 
