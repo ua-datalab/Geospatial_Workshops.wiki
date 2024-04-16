@@ -2,6 +2,15 @@
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planetary_logo.png" width=800>
 <br/>
 
+### Watch a Recording of the Workshop
+
+<a href="https://www.youtube.com/watch?v=B7vEPEh_xrk&list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis&index=9">
+    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planetary_computer_video.png" alt="Example Image" width="400" height="250"/>
+</a>
+
+<br/>
+<br/>
+
 ## Summary 
 
 [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/) is a platform designed to advance environmental sustainability and Earth science through the power of cloud computing. It provides a comprehensive Data Catalog that includes petabytes of Earth systems data, hosted on Azure and made freely available to users. The platform is equipped with APIs to facilitate easy searching and accessing of the data needed across this vast catalog.
