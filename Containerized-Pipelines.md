@@ -1,3 +1,12 @@
+### Watch a Recording of the Workshop
+
+<a href="https://www.youtube.com/watch?v=ByW4tm7nTDs">
+    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/pipeline_youtube.png" alt="Example Image" width="400" height="250"/>
+</a>
+
+<br/>
+<br/>
+
 ## What's a Pipeline?
 
 A 'Pipeline' is defined as an automated sequence of data processing steps where the output of the first step becomes the input of the next step, etc. Throughout this course we have presented many python scripts to automate geospatial data processing. A script with several sequential steps could be considered a 'pipeline'. 
