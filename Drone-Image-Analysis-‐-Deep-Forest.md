@@ -20,4 +20,5 @@ https://raw.githubusercontent.com/ua-datalab/Geospatial_Workshops/main/notebooks
 ## Resources
 
 [Deep Learning Youtube Playlist](https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) from 3Blue1Brown
-['But what is a convolution'](https://www.youtube.com/watch?v=KuXjwB4LzSA&t=23s) from 3Blue1Brown
+
+['But what is a convolution?'](https://www.youtube.com/watch?v=KuXjwB4LzSA&t=23s) from 3Blue1Brown
