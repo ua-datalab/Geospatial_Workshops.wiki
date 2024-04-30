@@ -18,15 +18,18 @@ DeepForest provides a pre-trained model capable of identifying many types of tre
 Labeling training data can be done on georeferenced or non-georeferenced imagery. For georeferenced imagery, we will use QGIS for the labeling.
 
 <br/>
+<br/>
 
 1. With QGIS launched, add the georeferenced image into display: _Layer_ >>> _Add Layer_ >>> _Add Raster Layer_
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/raster_layer.png" width=600>
 
 <br/>
+<br/>
 
 2. Right Click somewhere on the toolbars and turn on _Shape Digitizing Toolbar_
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/shape_toolbar.png" width=400>
 
+<br/>
 <br/>
 
 3. Create a _New Shapefile Layer_
