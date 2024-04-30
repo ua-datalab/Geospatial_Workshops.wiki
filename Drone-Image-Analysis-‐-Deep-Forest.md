@@ -103,9 +103,7 @@ Python code to predict and train imagery using DeepForest is available using [Cy
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/open_url.png" width=500>
 
-Paste the following URL 
-
-https://raw.githubusercontent.com/ua-datalab/Geospatial_Workshops/main/notebooks/deepforest_2.ipynb
+Paste the following URL: https://raw.githubusercontent.com/ua-datalab/Geospatial_Workshops/main/notebooks/deepforest_2.ipynb
 <br/>
 <br/>
 
