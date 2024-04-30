@@ -12,9 +12,7 @@ DeepForest uses a deep learning [convolutional neural network](https://github.co
 
 ## Jupyter Notebook Example
 
-Python code to predict and train imagery using DeepForest is available using [Cyverse](https://cyverse.org) 
-
-To access this jupyter notebook, users must have an account with Cyverse. Sign up [here](https://user.cyverse.org/signup)
+Python code to predict and train imagery using DeepForest is available using [Cyverse](https://cyverse.org). To access this jupyter notebook, users must have an account with Cyverse. Sign up [here](https://user.cyverse.org/signup)
 
 
 <a href="https://de.cyverse.org/apps/de/c2227314-1995-11ed-986c-008cfa5ae621/launch?saved-launch-id=f7eadb21-1b78-4da9-b587-baf0b5fc527e" target="_blank" rel="noopener noreferrer"><img src="https://de.cyverse.org/Powered-By-CyVerse-blue.svg"></a>
