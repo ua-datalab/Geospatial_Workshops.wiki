@@ -35,7 +35,8 @@ Labeling training data can be done on georeferenced or non-georeferenced imagery
 3. Create a _New Shapefile Layer_
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/new_shp.png" width=50>
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/new_shp_save.png" width=400>
+<br/>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/new_shp_save.png" width=600>
 
 <br/>
 <br/>
