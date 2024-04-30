@@ -54,7 +54,7 @@ Labeling training data can be done on georeferenced or non-georeferenced imagery
 <br/>
 
 6. On the _Shape Digitizing Toolbar_, select the tool called _Rectangle From Extent_
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/rectangle.png" width=50>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/rectangle.png" width=250>
 
 <br/>
 <br/>
