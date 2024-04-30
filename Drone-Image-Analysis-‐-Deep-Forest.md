@@ -81,11 +81,15 @@ Labeling training data can be done on georeferenced or non-georeferenced imagery
 
 Python code to predict and train imagery using DeepForest is available using [Cyverse](https://cyverse.org). To access this jupyter notebook, users must have an account with Cyverse. Sign up for an account [here](https://user.cyverse.org/signup).
 
+<br/>
+<br/>
+
 ### Instructions to Launch Jupyter Notebook using Cyverse
 
 1. Click this button 
 <a href="https://de.cyverse.org/apps/de/c2227314-1995-11ed-986c-008cfa5ae621/launch?saved-launch-id=f7eadb21-1b78-4da9-b587-baf0b5fc527e" target="_blank" rel="noopener noreferrer"><img src="https://de.cyverse.org/Powered-By-CyVerse-blue.svg"></a>
-
+<br/>
+<br/>
 2. Click through the notebook launch sequence and choose the computing resources you would like to use.
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/launch1.png" width=700>
@@ -93,14 +97,17 @@ Python code to predict and train imagery using DeepForest is available using [Cy
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/launch2.png" width=700>
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/launch3.png" width=700>
-
+<br/>
+<br/>
 3. Open the jupyter notebook file (ipynb) from a URL. The file is located in Github.
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/open_url.png" width=500>
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/open_url_2.png" width=200>
+Paste the following URL 
 
 https://raw.githubusercontent.com/ua-datalab/Geospatial_Workshops/main/notebooks/deepforest_2.ipynb
+<br/>
+<br/>
 
 ## Resources
 
