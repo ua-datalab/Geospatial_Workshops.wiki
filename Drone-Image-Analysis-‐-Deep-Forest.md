@@ -10,7 +10,26 @@ DeepForest provides a pre-trained model capable of identifying many types of tre
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course.png" width=400>
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course_trees.png" width=400>
 
+## Label Imagery for Training
+Labeling training data can be done on georeferenced or non-georeferenced imagery. For georeferenced imagery, we will use QGIS for the labeling.
 
+1. With QGIS launched, add the georeferenced image into display: _Layer_ >>> _Add Layer_ >>> _Add Raster Layer_
+
+2. Right Click somewhere on the toolbars and turn on _Shape Digitizing Toolbar_
+
+3. Create a _New Shapefile Layer_
+
+3. Toggle the _Editing_ button 
+
+4. Click _Add Polygon Feature_
+
+5. On the _Shape Digitizing Toolbar_, select the tool called _Rectangle From Extent_
+
+6. Digitize rectangles around trees 
+
+7. Save Layer Edits
+
+8. Toggle the Editing button to stop editing of the shapefile. 
 
 ## Jupyter Notebook Example
 
