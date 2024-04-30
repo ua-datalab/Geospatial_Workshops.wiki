@@ -9,9 +9,9 @@ DeepForest uses a deep learning [convolutional neural network](https://github.co
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course_trees.png" width=400>
 
 
-[Weecology DeepForest github repository](https://github.com/weecology/DeepForest)
 
-[Full DeepForest documentation](https://deepforest.readthedocs.io/en/latest/) 
+
+
 
 I currently am testing DeepForest in a jupyter notebook in Cyverse. 
 
@@ -22,6 +22,10 @@ https://raw.githubusercontent.com/ua-datalab/Geospatial_Workshops/main/notebooks
 
 
 ## Resources
+
+[Full DeepForest documentation](https://deepforest.readthedocs.io/en/latest/) 
+
+[Weecology DeepForest github repository](https://github.com/weecology/DeepForest)
 
 [Deep Learning Youtube Playlist](https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) from 3Blue1Brown
 
