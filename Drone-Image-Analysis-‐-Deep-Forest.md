@@ -17,32 +17,48 @@ DeepForest provides a pre-trained model capable of identifying many types of tre
 ## Label Imagery for Training
 Labeling training data can be done on georeferenced or non-georeferenced imagery. For georeferenced imagery, we will use QGIS for the labeling.
 
+<br/>
+
 1. With QGIS launched, add the georeferenced image into display: _Layer_ >>> _Add Layer_ >>> _Add Raster Layer_
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/raster_layer.png" width=400>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/raster_layer.png" width=600>
+
+<br/>
 
 2. Right Click somewhere on the toolbars and turn on _Shape Digitizing Toolbar_
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/shape_toolbar.png" width=400>
+
+<br/>
 
 3. Create a _New Shapefile Layer_
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/new_shp.png" width=50>
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/new_shp_save.png" width=400>
 
+<br/>
 
 4. Toggle the _Editing_ button 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/edit.png" width=50>
 
+<br/>
+
 5. Click _Add Polygon Feature_
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/polygon.png" width=50>
+
+<br/>
 
 6. On the _Shape Digitizing Toolbar_, select the tool called _Rectangle From Extent_
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/rectangle.png" width=50>
 
+<br/>
+
 7. Digitize rectangles around trees 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/tree_boxed.png" width=400>
+
+<br/>
 
 8. Save Layer Edits
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/save.png" width=50>
 
+<br/>
 
 9. Toggle the Editing button to stop editing of the shapefile. 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/edit.png" width=50>
