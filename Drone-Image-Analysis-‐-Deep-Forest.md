@@ -5,6 +5,10 @@ DeepForest is a python library (and R) built for identifying tree crowns from hi
 DeepForest uses a deep learning [convolutional neural network](https://github.com/ua-datalab/MLWorkshops/wiki/Convolutional-Neural-Networks) algorithm to identify and put bounding boxes around predicted tree crowns. The algorithm is built using [torchvision](https://pytorch.org/vision/stable/index.html). 
 
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course.png" width=400>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course_trees.png" width=400>
+
+
 [Weecology DeepForest github repository](https://github.com/weecology/DeepForest)
 
 [Full DeepForest documentation](https://deepforest.readthedocs.io/en/latest/) 
