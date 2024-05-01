@@ -96,7 +96,7 @@ Python code to predict and train imagery using DeepForest is available using [Cy
 
 <br/>
 <br/>
-3. Once Jupyter has been launched, go to _File_ >>> _Open from URL_. Paste the following URL: _https://raw.githubusercontent.com/ua-datalab/Geospatial_Workshops/main/notebooks/deepforest_2.ipynb_
+3. Once Jupyter has been launched, go to _File_ >>> _Open from URL_. Paste the following URL: https://raw.githubusercontent.com/ua-datalab/Geospatial_Workshops/main/notebooks/deepforest_2.ipynb
 
 
 <br/>
