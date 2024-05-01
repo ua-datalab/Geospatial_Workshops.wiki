@@ -92,18 +92,13 @@ Python code to predict and train imagery using DeepForest is available using [Cy
 <br/>
 2. Click through the notebook launch sequence and choose the computing resources you would like to use.
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/launch1.png" width=700>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/jupyter_launch.gif" width=700>
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/launch2.png" width=700>
-
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/launch3.png" width=700>
 <br/>
 <br/>
-3. Open the jupyter notebook file (ipynb) from a URL. The file is located in Github.
+3. Once Jupyter has been launched, go to _File_ >>> _Open from URL_. Paste the following URL: _https://raw.githubusercontent.com/ua-datalab/Geospatial_Workshops/main/notebooks/deepforest_2.ipynb_
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/open_url.png" width=500>
 
-Paste the following URL: https://raw.githubusercontent.com/ua-datalab/Geospatial_Workshops/main/notebooks/deepforest_2.ipynb
 <br/>
 <br/>
 
