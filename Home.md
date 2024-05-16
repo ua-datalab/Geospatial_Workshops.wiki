@@ -4,6 +4,20 @@
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/geospatial_desktop_AI.png" width=500>
 
 
+## Schedule Fall 2024
+
+| Date |  Topic |
+| :--: | :-- |
+|   09/03/24  | Cyverse Geospatial   | 
+| 09/10/24   | Google Earth Engine |
+|  09/17/24   | Microsoft Planetary Computer  |
+|    09/24/24 | Cloud Native Formats: COGs & COPC  | 
+|   10/01/24  |  Cloud Native Formats: Zarr & FlatGeoBuf  |
+|    10/08/24 | DeepForest & Detecto | 
+|   10/15/24  | Geospatial Pipelines | 
+|   10/22/24 | SpatioTemporal Asset Catalogs (STAC)  | 
+|    10/29/24 |  Geospatial APIs  | 
+
 |      |         |
 |  --- | ----  |
 | Dates | Jan. 16 - April 23, 2024 |
