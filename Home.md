@@ -6,12 +6,13 @@
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/geospatial_desktop_AI.png" width=700>
 
 
-|      |         |
+|    | Workshop Information       |
 |  --- | ----  |
-| Dates | Sept. 3 - Oct. 29, 2024 |
+| Dates | Sept. 3 - October 29, 2024 |
 | When | Tuesdays 2-3 pm Arizona Time | 
-| Where | Weaver Science-Engineering Library Room 212 & Zoom |
-| [Registration] |  [Zoom]   |
+| Where | Weaver Science-Engineering Library Room 212 & [Zoom] |
+
+[Worshop Registration]   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [Feeback Form]  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Youtube Playlist](https://www.youtube.com/playlist?list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis)
 
 <br/>
 <br/>
