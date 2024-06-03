@@ -22,7 +22,7 @@
 
 | Date |  Topic | Description |
 | :--: | :--: | :-- |
-|   09/03/24  | [Cyverse Geospatial](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Intro-to-Cloud-Native)   | We introduce Cyverse, a one-of-a-kind cloud computing and storage platform designed for Open Science and powerful tool for geospatial data science.  |
+|   09/03/24  | [Cyverse Geospatial](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Intro-to-Cloud-Native)   | Join us to explore Cyverse, a one-of-a-kind cloud computing and storage platform designed for Open Science and a powerful tool for geospatial data analysis. Learn how Cyverse can be leveraged to help you store, analyze, and share data for your geospatial research. Attendees will also learn how to get free access to Planet satellite imagery and free use of photogrammetry software Agisoft Metashape. 
 | 09/10/24   | [Google Earth Engine](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Google-Earth-Engine) | |
 |  09/17/24   | [Image Object Detection with DeepForest](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Drone-Image-Analysis-%E2%80%90-Deep-Forest)  | |
 |    09/24/24 | Image Object Detection with Detecto  | |
