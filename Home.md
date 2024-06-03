@@ -4,8 +4,6 @@
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/geospatial_desktop_AI.png" width=500>
 
 
-
-
 |      |         |
 |  --- | ----  |
 | Dates | Sept. 3 - Oct. 29, 2024 |
