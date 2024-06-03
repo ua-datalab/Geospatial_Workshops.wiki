@@ -1,11 +1,3 @@
-<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/towers_cloud.png" width=500>
-
-
-### Watch a Recording of the Workshop
-
-<a href="https://www.youtube.com/watch?v=UfdpzyD-f3g">
-    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cloud_native_video.png" alt="Example Image" width="400" height="250"/>
-</a>
 
 ## Let's Use the Cloud!
 
@@ -48,30 +40,8 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 
 <img align="" width="200" height="60" src="https://copc.io/COPC_IO-Logo-2color.png">
 
-<br/>
-
-<br/>
-
-<br/>
-<br/>
-
-### Cloud Optimized Geotiffs (COGs)
-
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/tiles_overviews.png" width=400>
-
-<br/>
-
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cog_equation.png" width=400>
-
-#### How are COGs different from XYZ and WMTS tiles?
-
-Web mapping tile services (WMTS) and XYZ tiles (slippy maps) are primarily designed for efficient map display in web environments. Their main goal is to provide quick and seamless map visualizations over the internet by serving small, pre-defined tiles at multiple zoom levels. These tiles are ideal for web maps where users might pan and zoom around the globe, as the small tiles can be fetched and displayed rapidly.
-
-If you want to do actual analysis, you need the full resolution of the data. COGs provide you the full resolution at customizable extents. **In summary, COGs are designed for efficient access to high-resolution raster data, while XYZ and WMTS tiles are designed for efficient map display.**
 
 
-<br/>
-<br/>
 
 ### SpatioTemporal Asset Catalogs (STAC)
 
@@ -101,14 +71,7 @@ Cloud Computing is all about moving geospatial analysis and computation from you
 
 * Geospatial in the cloud empowers colleagues to work directly together on the same data, models, and applications. The same way that [Google Docs](https://www.google.com/docs/about/) allows multiple people to work on the same document at the same time
 
-<br/>
 
-<br/>
-
-The most prominent examples of geospatial cloud computing are [Google Earth Engine](https://earthengine.google.com/) and [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/). Both of these platforms provide access to large amounts of geospatial data and have built-in tools for analysis and visualization. You have the ability to bring your own data to these platforms by storing in cloud storage and using cloud native formats. 
-
-<img align="" width="300" height="200" src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/GEE.png">
-<img align="" width="300" height="100" src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/MPC2.jpeg">
 
 ### Cloud-Based Integrated Development Environments
 
