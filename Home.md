@@ -21,7 +21,7 @@
 ## Schedule Fall 2024
 
 | Date |  Topic | Description |
-| :--: | :-- | :-- |
+| :--: | :--: | :-- |
 |   09/03/24  | [Cyverse Geospatial](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Intro-to-Cloud-Native)   | |
 | 09/10/24   | [Google Earth Engine](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Google-Earth-Engine) | |
 |  09/17/24   | [Image Object Detection with DeepForest](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Drone-Image-Analysis-%E2%80%90-Deep-Forest)  | |
