@@ -1,1 +1,0 @@
-<a href="https://de.cyverse.org/apps/de/0bb01716-5d03-11ec-b195-008cfa5ae621/launch?saved-launch-id=e6484d73-96ba-4b0f-aba4-cb1fb7c97aea" target="_blank" rel="noopener noreferrer"><img src="https://de.cyverse.org/Powered-By-CyVerse-blue.svg"></a>
