@@ -20,7 +20,7 @@
 
 ## Schedule Fall 2024
 
-| Date |  Topic |
+| Date |  Topic | Description |
 | :--: | :-- |
 |   09/03/24  | [Cyverse Geospatial](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Intro-to-Cloud-Native)   | 
 | 09/10/24   | [Google Earth Engine](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Google-Earth-Engine) |
