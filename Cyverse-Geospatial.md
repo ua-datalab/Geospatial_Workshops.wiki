@@ -1,4 +1,17 @@
 
+Outline
+
+Open Science (data sharing, reproducible science)
+large datasets, difficulty of downloading large data
+Advantages of cloud
+Intro to Cyverse
+Data Storage on Cyverse
+Sharing out data on Cyverse with cloud native formats
+Apps in the DE (Qgis, Jupyter Notebooks)
+
+
+
+
 ## Let's Use the Cloud!
 
 
