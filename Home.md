@@ -17,6 +17,22 @@
 <br/>
 <br/>
 
+## About the Workshop 
+Step out of conventional GIS frameworks and discover the latest trends in geospatial data science where open tools, cloud technologies, and the proliferation of sensor data are innovating earth observation and environmental monitoring. 
+
+Emphasizing open science and reproducible methods, this immersive hands-on workshop series will:
+
+* Show you how to harness cloud computing platforms
+* Demonstrate Deep Learning workflows for remoteley sensed imagery
+* Introduce you to cloud-native formats
+* Help you build geospatial analysis pipelines
+
+Each workshop session is designed to be a discrete lesson where students will walk away with specific knowledge on a tool and resources to explore deeper. Our goal is to cover material that is not currently being taught in credited classes at U of A. 
+
+The series is **FREE** and open to all University of Arizona personnel and is tailored for graduate students, postdocs, and early career faculty looking to expand their geospatial skills. 
+
+<br/>
+<br/>
 
 ## Schedule Fall 2024
 
@@ -32,25 +48,9 @@
 |   10/22/24 | [SpatioTemporal Asset Catalogs](https://github.com/ua-datalab/Geospatial_Workshops/wiki/SpatioTemporal-Asset-Catalogs-(STAC))  | |
 |    10/29/24 |  [Geospatial Data APIs](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Geospatial-Data-APIs)  | |
 
-<br/>
-<br/>
 
 
 
-
-## About the Workshop 
-Step out of conventional GIS frameworks and discover the latest trends in geospatial data science where open tools, cloud technologies, and the proliferation of sensor data are innovating earth observation and environmental monitoring. 
-
-Emphasizing open science and reproducible methods, this immersive hands-on workshop series will:
-
-* Show you how to harness cloud computing platforms
-* Demonstrate Deep Learning workflows for remoteley sensed imagery
-* Introduce you to cloud-native formats
-* Help you build geospatial analysis pipelines
-
-Each workshop session is designed to be a discrete lesson where students will walk away with specific knowledge on a tool and resources to explore deeper. Our goal is to cover material that is not currently being taught in credited classes at U of A. 
-
-The series is **FREE** and open to all University of Arizona personnel and is tailored for graduate students, postdocs, and early career faculty looking to expand their geospatial skills. 
 
 <br/>
 <br/>
