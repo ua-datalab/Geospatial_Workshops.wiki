@@ -21,7 +21,7 @@ Cyverse (originally called Iplant) has been in existence for 16 years; has spent
 
 # CyVerse Key Features 
 
-### Data Storage and Sharing
+## Data Storage and Sharing
 
 
 <a href="https://cyverse.org/data-store">
@@ -37,7 +37,7 @@ Large geospatial datasets requires large storage.
 * Share your data with your colleagues and world with a URL
 * Data can be public/private, shared with anyone, set permission levels
 
-## Share out Cloud Native Geospatial Formats
+## Share Your Cloud Native Geospatial Formats
 
 
 ## Permanent Archival
