@@ -19,7 +19,7 @@ Cyverse (originally called Iplant) has been in existence for 16 years; has spent
 <br/>
 <br/>
 
-## CyVerse Key Features 
+# CyVerse Key Features 
 
 ### Data Storage and Sharing
 
