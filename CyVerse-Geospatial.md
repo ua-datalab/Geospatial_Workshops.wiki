@@ -21,20 +21,22 @@ Cyverse (originally called Iplant) has been in existence for 16 years; has spent
 
 ## CyVerse Key Features 
 
-### Data Store
+### Data Storage and Sharing
 
 
 <a href="https://cyverse.org/data-store">
   <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_store.png" width="300">
 </a>
 
+Large geospatial datasets requires large storage. 
 
 
 * Object cloud storage similar to Azure Blob, or Amazon S3
+* Pro account has a 3TB limit
 * I/O Accessible through website and command line
-* Makes your data shareable through a URL. Stream cloud native data
-* Can be public/private, shared with anyone, set permission levels
-* Data can be permanently stored in the Data Commons and receive a digital object identifyer (DOI)
+* Share your data with your colleagues and world with a URL
+* Data can be public/private, shared with anyone, set permission levels
+
 
 <br/>
 
