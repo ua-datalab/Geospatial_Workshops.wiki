@@ -41,6 +41,8 @@ Utilizing existing cloud storage infrastructure eliminates the need for data pro
 
 <br/>
 <br/>
+<br/>
+
 ## Share Your Cloud Native Geospatial Formats
 
 Sharing of geospatial data from cloud storage can be greatly improved with the use of **Cloud Native Formats**. These formats are designed to be used in the cloud and are built for http streaming. This means that users can view and analyze data without downloading the entire dataset. Analagously, this is like going from the original [Napster](https://en.wikipedia.org/wiki/Napster) model of downloading music to the Spotify model of streaming music.
@@ -57,7 +59,7 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 
 <br/>
 <br/>
-
+<br/>
 
 ## Permanent Archival
 
@@ -68,6 +70,16 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 
 ## CyVerse Discovery Environment
 
+Cloud Computing is all about moving geospatial analysis and computation from your local machine to a remote machine in the cloud. This approach has several advantages over traditional desktop computing.
+
+### Advantages of Cloud Computing
+
+* With cloud computing, you can avoid the upfront cost and complexity of owning and maintaining your own IT infrastructure
+
+* Cloud computing allows groups or individuals to scale up (or down) their operations quickly as their computing needs change
+
+* Cloud computing allows users to access their data and applications from anywhere, on any device, at any time
+
 * Launch and run cloud instances of software applications like Jupyter Notebooks, QGIS, Rstudio, VSCode
 
 * Large CPU, GPU, and memory resources
@@ -77,18 +89,10 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 Open Science (data sharing, reproducible science)
 
 
-## Cloud Compute 
-Cloud Computing is all about moving geospatial analysis and computation from your local machine to a remote machine in the cloud. This approach has several advantages over traditional desktop computing.
 
-<br/>
 
-### Advantages of Cloud Computing
 
-* With cloud computing, you can avoid the upfront cost and complexity of owning and maintaining your own IT infrastructure
 
-* Cloud computing allows groups or individuals to scale up (or down) their operations quickly as their computing needs change
-
-* Cloud computing allows users to access their data and applications from anywhere, on any device, at any time
 
 
 
@@ -113,17 +117,6 @@ Cloud Computing is all about moving geospatial analysis and computation from you
 
 
 
-
-
-
-
-
-
-
-<br/>
-<br/>
-<br/>
-<br/>
 
 
 
