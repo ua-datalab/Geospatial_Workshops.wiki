@@ -9,7 +9,7 @@ Housed at the University of Arizona, CyVerse is a one-of-a-kind cloud computing 
 
 Cyverse (originally called Iplant) has been in existence for 16 years; has spent $120M in research funds; has 135,000 registered users; and has facilitated 1,700 peer-reviewed publications across many scientific fields such as plant genetics, genomics, astronomy, geosciences, health, and agriculture. 
 
-**Cyverse is completely Free for UA students, staff, and faculty.**
+**Cyverse is completely Free for University of Arizona students, staff, and faculty.**
 
 * [Cyverse homepage](https://cyverse.org)
 
@@ -19,6 +19,7 @@ Cyverse (originally called Iplant) has been in existence for 16 years; has spent
 <br/>
 <br/>
 
+## CyVerse Key Features 
 
 ### Data Store
 
