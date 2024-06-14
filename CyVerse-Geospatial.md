@@ -17,11 +17,8 @@ Cyverse (originally called Iplant) has been in existence for 16 years; has spent
 
 <br/>
 <br/>
-
-<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_overview.png" width=800>
-
 <br/>
-<br/>
+
 
 ### Data Store
 
