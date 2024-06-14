@@ -41,6 +41,17 @@ Utilizing existing cloud storage infrastructure eliminates the need for data pro
 
 ## Share Your Cloud Native Geospatial Formats
 
+Sharing of geospatial data from cloud storage can be greatly improved with the use of **Cloud Native Formats**. These formats are designed to be used in the cloud and are built for http streaming. This means that users can view and analyze data without downloading the entire dataset. Analagously, this is like going from the original [Napster](https://en.wikipedia.org/wiki/Napster) model of downloading music to the Spotify model of streaming music.
+
+There is a cloud native format to fit almost any geospatial data type. For example, [FlatGeoBuf](https://www.gillanscience.com/cloud-native-geospatial/flatgeobuf/) is a cloud native format for vector data, [Cloud Optimized GeoTIFF (COG)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Geotiffs) is a cloud native format for raster data, and [Cloud Optimized Point Cloud (COPC)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Point-Clouds) is a cloud native format for point cloud data. [Zarr](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Intro-to-Xarray-&-Zarr) is cloud native formats that can be used for multi-dimensional raster data.
+
+<img align="" width="100" height="30" src="https://brands.home-assistant.io/_/geo_json_events/logo.png">
+
+<img align="" width="100" height="60" src="https://www.cogeo.org/images/logo/Cog-02.png">
+
+<img align="" width="200" height="100" src="https://zarr.readthedocs.io/en/stable/_static/logo1.png">
+
+<img align="" width="200" height="60" src="https://copc.io/COPC_IO-Logo-2color.png">
 
 ## Permanent Archival
 
@@ -87,17 +98,7 @@ Cloud Native Geospatial aims to shift the 'Download' model by moving many aspect
 <br/>
 
 ## Data Sharing 
-Sharing of geospatial data from cloud storage can be greatly improved with the use of **Cloud Native Formats**. These formats are designed to be used in the cloud and are built for http streaming. This means that users can view and analyze data without downloading the entire dataset. Analagously, this is like going from the original [Napster](https://en.wikipedia.org/wiki/Napster) model of downloading music to the Spotify model of streaming music.
 
-There is a cloud native format to fit almost any geospatial data type. For example, [FlatGeoBuf](https://www.gillanscience.com/cloud-native-geospatial/flatgeobuf/) is a cloud native format for vector data, [Cloud Optimized GeoTIFF (COG)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Geotiffs) is a cloud native format for raster data, and [Cloud Optimized Point Cloud (COPC)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Point-Clouds) is a cloud native format for point cloud data. [Zarr](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Intro-to-Xarray-&-Zarr) is cloud native formats that can be used for multi-dimensional raster data.
-
-<img align="" width="100" height="30" src="https://brands.home-assistant.io/_/geo_json_events/logo.png">
-
-<img align="" width="100" height="60" src="https://www.cogeo.org/images/logo/Cog-02.png">
-
-<img align="" width="200" height="100" src="https://zarr.readthedocs.io/en/stable/_static/logo1.png">
-
-<img align="" width="200" height="60" src="https://copc.io/COPC_IO-Logo-2color.png">
 
 
 
