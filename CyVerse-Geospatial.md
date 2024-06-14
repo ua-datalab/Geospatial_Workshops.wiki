@@ -33,7 +33,7 @@ Your text goes here. This text will wrap around the image. Add more text to see 
 
 
 
-<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_store.png" width=300>
+
 
 * Object cloud storage similar to Azure Blob, or Amazon S3
 * I/O Accessible through website and command line
