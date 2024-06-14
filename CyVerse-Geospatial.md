@@ -32,6 +32,9 @@ Cyverse (originally called Iplant) has been in existence for 16 years; has spent
 Your text goes here. This text will wrap around the image. Add more text to see the wrapping effect. You can keep writing, and it will continue to wrap around the image that is floated to the right.
 
 
+<a href="https://cyverse.org/data-store">
+  <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_store.png" width="300">
+</a>
 
 
 
