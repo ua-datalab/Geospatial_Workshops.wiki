@@ -69,46 +69,6 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 Open Science (data sharing, reproducible science)
 
 
-
-
-
-
-
-
-GIS and Remote Sensing have become essential tools in many industries and fields of study. The amount of data being collected, analyzed, and available on the web is growing exponentially. So much so that the traditional model of downloading data to your individual desktop computers (for analysis and storage) is becoming a major limitation. 
-
-Cloud Native Geospatial aims to shift the 'Download' model by moving many aspects of data storage, sharing, and compute onto the web using cloud infrastructure. These advances hold the potential to foster collaborations, promote data-driven discovery, drive scientific innovation, increase transparency and improve reproducibility.
-
-<img align="center" width="300" src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cloud_native_model.png">
-
-<br/>
-<br/>
-<br/>
-<br/>
-
-
-
- [Abernathey et al. (2021)](https://doi.org/10.1109/MCSE.2021.3059437) provides a excellent overview of the benefits of cloud storage.
-
-<img align="center" width="300" height="300" src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/cloud_storage.png">
-
-<br/>
-<br/>
-<br/>
-<br/>
-
-## Data Sharing 
-
-
-
-
-
-
-
-<img align="" width="200" height="100" src="https://d33wubrfki0l68.cloudfront.net/22691a3c3002324451ed99f4009de8aab761e1b7/d24da/public/images-original/stac-01.png">
-
-
-
 ## Cloud Compute 
 Cloud Computing is all about moving geospatial analysis and computation from your local machine to a remote machine in the cloud. This approach has several advantages over traditional desktop computing.
 
@@ -121,6 +81,30 @@ Cloud Computing is all about moving geospatial analysis and computation from you
 * Cloud computing allows groups or individuals to scale up (or down) their operations quickly as their computing needs change
 
 * Cloud computing allows users to access their data and applications from anywhere, on any device, at any time
+
+
+
+
+
+
+
+
+
+
+ [Abernathey et al. (2021)](https://doi.org/10.1109/MCSE.2021.3059437) provides a excellent overview of the benefits of cloud storage.
+
+
+
+
+
+
+
+
+
+<img align="" width="200" height="100" src="https://d33wubrfki0l68.cloudfront.net/22691a3c3002324451ed99f4009de8aab761e1b7/d24da/public/images-original/stac-01.png">
+
+
+
 
 
 
