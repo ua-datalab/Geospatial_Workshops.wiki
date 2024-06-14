@@ -3,6 +3,10 @@
 [![Geospatial Workshops](https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_float.gif)](https://user.cyverse.org/)
 
 
+<a href="https://user.cyverse.org/">
+  <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_float.gif" width="400">
+</a>
+
 <br/>
 <br/>
 
