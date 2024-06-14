@@ -1,19 +1,49 @@
 
-Outline
+## Cyverse
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_float.gif" width=400>
+
+<br/>
+<br/>
+
+Housed at the University of Arizona, Cyverse is a one-of-a-kind cloud computing system for the academic and research communities. It's mission is to design, deploy and expand a national cyberinfrastructure for scientific research and to train scientists how to use it. Cyverse (originally called Iplant) has been in existence for 16 years; has spent $120M in research funds; has 135,000 registered users; and has facilitated 1,700 peer-reviewed publications across many scientific fields such as plant genetics, genomics, astronomy, geosciences, health, and agriculture. **Cyverse is completely Free for UA students, staff, and faculty.**
+
+* [Cyverse homepage](https://cyverse.org)
+
+* [Cyverse Self-Guided Course](https://cyverse-learning-materials.github.io/cyverse_mooc/)
+
+<br/>
+<br/>
+
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_overview.png" width=800>
+
+<br/>
+<br/>
+
+### Data Store
+
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_store.png" width=300>
+
+* Object cloud storage similar to Azure Blob, or Amazon S3
+* I/O Accessible through website and command line
+* Makes your data shareable through a URL. Stream cloud native data
+* Can be public/private, shared with anyone, set permission levels
+* Data can be permanently stored in the Data Commons and receive a digital object identifyer (DOI)
+
+<br/>
+
+### Discovery Environment
+
+* Launch and run cloud instances of software applications like Jupyter Notebooks, QGIS, Rstudio, VSCode
+
+* Large CPU, GPU, and memory resources
+
+* Ability to run your own containerized software application
 
 Open Science (data sharing, reproducible science)
 
-large datasets, difficulty of downloading large data
 
-Advantages of cloud
 
-Intro to Cyverse
-
-Data Storage on Cyverse
-
-Sharing out data on Cyverse with cloud native formats
-
-Apps in the DE (Qgis, Jupyter Notebooks)
 
 
 
@@ -79,67 +109,18 @@ Cloud Computing is all about moving geospatial analysis and computation from you
 
 * Cloud computing allows users to access their data and applications from anywhere, on any device, at any time
 
-* Geospatial in the cloud empowers colleagues to work directly together on the same data, models, and applications. The same way that [Google Docs](https://www.google.com/docs/about/) allows multiple people to work on the same document at the same time
 
 
 
-### Cloud-Based Integrated Development Environments
 
-* [Google CoLab](https://colab.google/) - Google's CoLaboratory starts a Jupyter Notebook, limited in size but can be increased with subscription
 
-* [Github CodeSpaces](https://github.com/features/codespaces) - Starts a VS Code instance from a Github repository which can be variably sized (requires subscription)
-
-* [Posit Workbench](https://posit.co/products/enterprise/workbench/) - Cloud Instances of RStudio, Jupyter, and VS Code
-
-* [MyBinder.org](https://mybinder.org/) - Starts a defined environment (Rstudio, Jupyter, VS Code) from a Github repository, limited in size
-
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/IDEs.png" width=400>
 
 <br/>
 <br/>
 <br/>
 <br/>
 
-## Cyverse
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_float.gif" width=400>
-
-<br/>
-<br/>
-
-Housed at the University of Arizona, Cyverse is a one-of-a-kind cloud computing system for the academic and research communities. It's mission is to design, deploy and expand a national cyberinfrastructure for scientific research and to train scientists how to use it. Cyverse (originally called Iplant) has been in existence for 16 years; has spent $120M in research funds; has 135,000 registered users; and has facilitated 1,700 peer-reviewed publications across many scientific fields such as plant genetics, genomics, astronomy, geosciences, health, and agriculture. **Cyverse is completely Free for UA students, staff, and faculty.**
-
-* [Cyverse homepage](https://cyverse.org)
-
-* [Cyverse Self-Guided Course](https://cyverse-learning-materials.github.io/cyverse_mooc/)
-
-<br/>
-<br/>
-
-<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_overview.png" width=800>
-
-<br/>
-<br/>
-
-### Data Store
-
-<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_store.png" width=300>
-
-* Object cloud storage similar to Azure Blob, or Amazon S3
-* I/O Accessible through website and command line
-* Makes your data shareable through a URL. Stream cloud native data
-* Can be public/private, shared with anyone, set permission levels
-* Data can be permanently stored in the Data Commons and receive a digital object identifyer (DOI)
-
-<br/>
-
-### Discovery Environment
-
-* Launch and run cloud instances of software applications like Jupyter Notebooks, QGIS, Rstudio, VSCode
-
-* Large CPU, GPU, and memory resources
-
-* Ability to run your own containerized software application
 
 ### Jetstream2
 
