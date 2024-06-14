@@ -23,6 +23,16 @@ Cyverse (originally called Iplant) has been in existence for 16 years; has spent
 
 ### Data Store
 
+<div style="float: right; margin-left: 20px;">
+  <a href="">
+    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_store.png" width="300">
+  </a>
+</div>
+
+Your text goes here. This text will wrap around the image. Add more text to see the wrapping effect. You can keep writing, and it will continue to wrap around the image that is floated to the right.
+
+
+
 <image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_store.png" width=300>
 
 * Object cloud storage similar to Azure Blob, or Amazon S3
