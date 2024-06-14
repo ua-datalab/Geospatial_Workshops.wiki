@@ -39,6 +39,8 @@ Utilizing existing cloud storage infrastructure eliminates the need for data pro
 * Share your data with your colleagues and world with a URL
 * Data can be public/private, shared with anyone, set permission levels
 
+<br/>
+<br/>
 ## Share Your Cloud Native Geospatial Formats
 
 Sharing of geospatial data from cloud storage can be greatly improved with the use of **Cloud Native Formats**. These formats are designed to be used in the cloud and are built for http streaming. This means that users can view and analyze data without downloading the entire dataset. Analagously, this is like going from the original [Napster](https://en.wikipedia.org/wiki/Napster) model of downloading music to the Spotify model of streaming music.
@@ -53,12 +55,18 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 
 <img align="" width="200" height="60" src="https://copc.io/COPC_IO-Logo-2color.png">
 
+<br/>
+<br/>
+
+
 ## Permanent Archival
 
 
 <br/>
+<br/>
+<br/>
 
-### Discovery Environment
+## CyVerse Discovery Environment
 
 * Launch and run cloud instances of software applications like Jupyter Notebooks, QGIS, Rstudio, VSCode
 
@@ -91,7 +99,7 @@ Cloud Computing is all about moving geospatial analysis and computation from you
 
 
 
- [Abernathey et al. (2021)](https://doi.org/10.1109/MCSE.2021.3059437) provides a excellent overview of the benefits of cloud storage.
+ 
 
 
 
