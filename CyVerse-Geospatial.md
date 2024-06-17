@@ -1,6 +1,7 @@
 <a href="https://user.cyverse.org/">
   <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_float.gif" width="400">
 </a>
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cyverse_desire.png" width=350>
 
 <br/>
 <br/>
