@@ -23,7 +23,7 @@ Step out of conventional GIS frameworks and discover the latest trends in geospa
 Emphasizing open science and reproducible methods, this immersive hands-on workshop series will:
 
 * Show you how to harness cloud computing platforms
-* Demonstrate Deep Learning workflows for remoteley sensed imagery
+* Demonstrate Deep Learning workflows for remotely sensed imagery
 * Introduce you to cloud-native formats
 * Help you build geospatial analysis pipelines
 
