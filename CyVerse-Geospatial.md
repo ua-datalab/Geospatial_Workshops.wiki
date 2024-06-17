@@ -114,6 +114,10 @@ The [CyVerse Discovery Environment](https://de.cyverse.org) is a place where you
 * Get access to a Linux desktop
 
 
+<a href="https://user.cyverse.org/">
+  <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/qgis.png" width="600">
+</a>
+
 <br/>
 
 
