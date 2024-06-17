@@ -162,7 +162,7 @@ The imagery company [Planet](https://www.planet.com) operates more than 200 sate
   <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/agisoft.png" width="300">
 </a>
 
-[Agisoft Metashape](https://www.agisoft.com/) is an industry leading structure-from-motion photogrammetry software application that is ideal for drone and aerial imagery mapping. It is used heavily in the fields of forestry, mining, hydrology, construction, agriculture, and many more. [Cyverse](https://cyverse.org) and the University of Arizona (ICDI)](https://datainsight.arizona.edu/) have 20 educational floating licenses for the latest version of Metashape. We are happy to provide these licenses to University of Arizona personnel for use on university computers and the HPC. More details on the licenses can be found [here]( https://github.com/jeffgillan/agisoft-metashape). Please contact Jeff Gillan (jgillan@arizona.edu) or Tyson Swetnam(tswetnam@arizona.edu) to learn how to get access the Metashape licenses. 
+[Agisoft Metashape](https://www.agisoft.com/) is an industry leading structure-from-motion photogrammetry software application that is ideal for drone and aerial imagery mapping. It is used heavily in the fields of forestry, mining, hydrology, construction, agriculture, and many more. [Cyverse](https://cyverse.org) and the University of Arizona [ICDI](https://datainsight.arizona.edu/) have 20 educational floating licenses for the latest version of Metashape. We are happy to provide these licenses to University of Arizona personnel for use on university computers and the HPC. More details on the licenses can be found [here]( https://github.com/jeffgillan/agisoft-metashape). Please contact Jeff Gillan (jgillan@arizona.edu) or Tyson Swetnam(tswetnam@arizona.edu) to learn how to get access the Metashape licenses. 
 
 <image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/drone_forest.png" width=700>
 
@@ -174,13 +174,13 @@ The imagery company [Planet](https://www.planet.com) operates more than 200 sate
 
 ### Jetstream2
 
-Cyverse is a partner in [Jetstream2](https://jetstream-cloud.org/index.html), which is a national cyberinfrastructure funded by the National Science Foundation. Housed primarily at Indiana University, Jetstream2 is cloud computing a grand scale! Any funded research in the USA could get computing allocation on Jetstream2. 
+For researchers that have larger computing needs, we can help you get access to cloud computer Jetstream2. Cyverse is a partner in [Jetstream2](https://jetstream-cloud.org/index.html), which is a national cyberinfrastructure funded by the National Science Foundation. Housed primarily at Indiana University, Jetstream2 is cloud computing a grand scale! Any funded research in the USA could get computing allocation on Jetstream2. 
 
 <image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/jetstream2_logo.png" width=400>
 
 <br/>
 
-<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/internet2.png" width=550>
+
 
 <br/>
 
