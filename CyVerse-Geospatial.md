@@ -19,9 +19,7 @@ Cyverse (originally called Iplant) has been in existence for 16 years; has spent
 <br/>
 <br/>
 
-# CyVerse Key Features 
-
-## Data Storage and Sharing
+# Data Storage and Sharing
 
 
 <a href="https://cyverse.org/data-store">
@@ -68,7 +66,7 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 <br/>
 <br/>
 
-## CyVerse Discovery Environment
+# CyVerse Discovery Environment
 
 Cloud Computing is all about moving geospatial analysis and computation from your local machine to a remote machine in the cloud. This approach has several advantages over traditional desktop computing.
 
@@ -92,9 +90,9 @@ Open Science (data sharing, reproducible science)
 
 <img align="" width="200" height="100" src="https://d33wubrfki0l68.cloudfront.net/22691a3c3002324451ed99f4009de8aab761e1b7/d24da/public/images-original/stac-01.png">
 
-## Planet Satellite Imagery
+# Planet Satellite Imagery
 
-## Agisoft Metashape Licenses
+# Agisoft Metashape Licenses
 
 
 
