@@ -88,6 +88,10 @@ Users get an allocation of 250 GB of free storage to host your own data within E
 
 ## Example Uses of Earth Engine
 
+<br/>
+<br/>
+<br/>
+
 
 ## Earth Engine Web Apps
 An amazing feature of Earth Engine is the ability to create [interactive web apps](https://www.earthengine.app/) based on your geospatial analysis. This is a great way to show colleagues or clients a slick presentation of data, charts, and maps. You can host the website on a public url that anyone in the world can access without an Earth Engine account. Check out this [example app showcasing drone imagery](https://bit.ly/srer-drone-2019). 
@@ -96,9 +100,6 @@ An amazing feature of Earth Engine is the ability to create [interactive web app
 
 <br/>
 <br/>
-
-
-
 <br/>
 <br/>
 
