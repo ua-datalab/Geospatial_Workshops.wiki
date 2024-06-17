@@ -83,9 +83,9 @@ _The above image shows an example of Cloud-optimized Point Cloud streamed from C
 
 Cyverse Data Commons is our public facing data storage interface. It enables you to share data with people outside of Cyverse. 
 
-_Community Released:_ A folder of data you want to share with colleagues, stakeholders, or the entire world. You control read/write/own permissions and make it public or private.
+_**Community Released:**_ A folder of data you want to share with colleagues, stakeholders, or the entire world. You control read/write/own permissions and make it public or private.
 
-_Curated:_ Data that is tied to a peer-reviewed publication and needs permanent archival. You can apply many types of metadata templates your data as well as receive a permanent DOI. 
+_**Curated:**_ Data that is tied to a peer-reviewed publication and needs permanent archival. You can apply many types of metadata templates your data as well as receive a permanent DOI. 
 
 <br/>
 <br/>
@@ -97,7 +97,10 @@ _Curated:_ Data that is tied to a peer-reviewed publication and needs permanent 
   <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/de_cyverse.png" width="250">
 </a>
 
-The [Cyverse Discovery Environment](https://de.cyverse.org) is a place where you can run cloud instances of the most popular and powerful data analysis programs. It is backed by robust computing resources that can help scale your analysis beyond what is possible on your laptop.  
+The [Cyverse Discovery Environment](https://de.cyverse.org) is a place where you can run cloud instances of the most popular and powerful data analysis programs. It is backed by robust computing resources that can help scale your analysis beyond what is possible on your laptop.
+
+* Launch instances of QGIS, RStudio, Jupyter Notebooks, VSCode,and more 
+  
 
 Cloud Computing is all about moving geospatial analysis and computation from your local machine to a remote machine in the cloud. This approach has several advantages over traditional desktop computing.
 
