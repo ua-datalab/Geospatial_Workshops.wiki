@@ -26,14 +26,14 @@ Cyverse (originally called Iplant) has been in existence for 16 years; has spent
   <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_store.png" width="300">
 </a>
 
-Large geospatial datasets requires large storage. 
+Cyverse Data Store is the ideal cloud storage to host your large geospatial datasets, share data with colleagues, and meet publication/grant archival requirements.  
 
-Utilizing existing cloud storage infrastructure eliminates the need for data providers to maintain their own servers (and APIs) and allows them to focus more on their mission. It empowers individuals to easily share their data on the web while eliminating costly local storage. Cloud storage is also a great solution for never losing your data due to hardware failure.
+Utilizing cloud storage infrastructure eliminates the need for researchers to maintain their own servers (and APIs) and allows them to focus more on their mission. It empowers individuals to easily share their data on the web while eliminating costly local storage. Cloud storage is also a great solution for never losing your data due to hardware failure.
 
 
-* Object cloud storage similar to Azure Blob, or Amazon S3
+* Cyverse Data Store is object cloud storage similar to Azure Blob, or Amazon S3
 * Pro account has a 3TB limit
-* I/O Accessible through website and command line
+* Data I/O is accessible through website and multiple command line tools
 * Share your data with your colleagues and world with a URL
 * Data can be public/private, shared with anyone, set permission levels
 
@@ -45,7 +45,7 @@ Utilizing existing cloud storage infrastructure eliminates the need for data pro
 
 Sharing of geospatial data from cloud storage can be greatly improved with the use of **Cloud Native Formats**. These formats are designed to be used in the cloud and are built for http streaming. This means that users can view and analyze data without downloading the entire dataset. Analagously, this is like going from the original [Napster](https://en.wikipedia.org/wiki/Napster) model of downloading music to the Spotify model of streaming music.
 
-There is a cloud native format to fit almost any geospatial data type. For example, [FlatGeoBuf](https://www.gillanscience.com/cloud-native-geospatial/flatgeobuf/) is a cloud native format for vector data, [Cloud Optimized GeoTIFF (COG)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Geotiffs) is a cloud native format for raster data, and [Cloud Optimized Point Cloud (COPC)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Point-Clouds) is a cloud native format for point cloud data. [Zarr](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Intro-to-Xarray-&-Zarr) is cloud native formats that can be used for multi-dimensional raster data.
+There is a cloud native format to fit almost any geospatial data type. For example, [FlatGeoBuf](https://www.gillanscience.com/cloud-native-geospatial/flatgeobuf/) is a cloud native format for vector data, [Cloud Optimized GeoTIFF (COG)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Geotiffs) is a cloud native format for raster data, and [Cloud Optimized Point Cloud (COPC)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Point-Clouds) is a cloud native format for point cloud data. [Zarr](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Intro-to-Xarray-&-Zarr) is cloud native format that can be used for multi-dimensional raster data. 
 
 <img align="" width="100" height="30" src="https://brands.home-assistant.io/_/geo_json_events/logo.png">
 
