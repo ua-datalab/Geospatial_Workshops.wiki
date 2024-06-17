@@ -101,13 +101,9 @@ The [CyVerse Discovery Environment](https://de.cyverse.org) is a place where you
 
 * Launch instances of QGIS, RStudio, Jupyter Notebooks, VSCode,and more 
   
-<a href="https://user.cyverse.org/">
-  <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/qgis.png" width="600">
-</a>
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/qgis.png" width=550>
 
-<a href="https://user.cyverse.org/">
-  <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/favorite_things.png" width="750">
-</a>
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/favorite_things.png" width=750>
 
 * Launch existing applications or create and launch your own analysis (containerized software)
 
@@ -135,7 +131,7 @@ The [CyVerse Discovery Environment](https://de.cyverse.org) is a place where you
 
 # Planet Satellite Imagery
 
-<a href="https://user.cyverse.org/">
+<a href="https://www.planet.com">
   <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet_volcano.png" width="650">
 </a>
 
@@ -143,6 +139,9 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 
 
 The imagery company [Planet](https://www.planet.com) operates more than 200 satellites which covers most of the Earth landmass every single day. Their flagship imagery product called Planetscope consists of 4 bands (blue, green, red, near-infrared) and has 3 meter spatial resolution. 
+
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet_specs.png" width=550>
+
 
 # Agisoft Metashape Licenses
 
