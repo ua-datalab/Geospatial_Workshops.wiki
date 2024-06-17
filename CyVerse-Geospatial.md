@@ -155,6 +155,9 @@ The imagery company [Planet](https://www.planet.com) operates more than 200 sate
 
 # Agisoft Metashape Licenses
 
+<a href="https://www.agisoft.com/">
+  <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/agisoft.png" width="350">
+</a>
 
 
 
