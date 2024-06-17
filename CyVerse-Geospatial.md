@@ -69,14 +69,6 @@ _The above image shows an example of Cloud-optimized Point Cloud streamed from C
 
 <br/>
 <br/>
-
-## SpatioTemporal Asset Catalogs
-
-<img align="" width="200" height="100" src="https://d33wubrfki0l68.cloudfront.net/22691a3c3002324451ed99f4009de8aab761e1b7/d24da/public/images-original/stac-01.png">
-
-
-<br/>
-<br/>
 <br/>
 <br/>
 <br/>
