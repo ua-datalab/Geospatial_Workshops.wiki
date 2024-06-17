@@ -102,6 +102,10 @@ The [CyVerse Discovery Environment](https://de.cyverse.org) is a place where you
 * Launch instances of QGIS, RStudio, Jupyter Notebooks, VSCode,and more 
   
 <a href="https://user.cyverse.org/">
+  <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/qgis.png" width="600">
+</a>
+
+<a href="https://user.cyverse.org/">
   <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/favorite_things.png" width="750">
 </a>
 
@@ -114,9 +118,7 @@ The [CyVerse Discovery Environment](https://de.cyverse.org) is a place where you
 * Get access to a Linux desktop
 
 
-<a href="https://user.cyverse.org/">
-  <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/qgis.png" width="600">
-</a>
+
 
 <br/>
 
