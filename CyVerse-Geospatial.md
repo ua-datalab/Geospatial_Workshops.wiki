@@ -97,7 +97,7 @@ _**Curated:**_ Data that is tied to a peer-reviewed publication and needs perman
   <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/de_cyverse.png" width="250">
 </a>
 
-The [Cyverse Discovery Environment](https://de.cyverse.org) is a place where you can run cloud instances of the most popular and powerful data analysis programs. It is backed by robust computing resources that can help scale your analysis beyond what is possible on your laptop.
+The [CyVerse Discovery Environment](https://de.cyverse.org) is a place where you can run cloud instances of the most popular and powerful data analysis programs. It is backed by robust computing resources that can help scale your analysis beyond what is possible on your laptop.
 
 * Launch instances of QGIS, RStudio, Jupyter Notebooks, VSCode,and more 
   
@@ -105,29 +105,28 @@ The [Cyverse Discovery Environment](https://de.cyverse.org) is a place where you
   <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/favorite_things.png" width="750">
 </a>
 
-* Launch existing applications or create and launch your own analysis
-
-* Get access to a Linux desktop
+* Launch existing applications or create and launch your own analysis (containerized software)
 
 * GPU Resources for machine learning and other high-computation data processing
 
-Cloud Computing is all about moving geospatial analysis and computation from your local machine to a remote machine in the cloud. This approach has several advantages over traditional desktop computing.
+* Easily access you data in the CyVerse Data Store
+
+* Get access to a Linux desktop
+
+
+<br/>
+
 
 ### Advantages of Cloud Computing
 
-* With cloud computing, you can avoid the upfront cost and complexity of owning and maintaining your own IT infrastructure
+* Avoid the upfront cost and complexity of owning and maintaining your own IT infrastructure
 
-* Cloud computing allows groups or individuals to scale up (or down) their operations quickly as their computing needs change
+* Allows groups or individuals to scale up (or down) their operations quickly as their computing needs change
 
-* Cloud computing allows users to access their data and applications from anywhere, on any device, at any time
+* Allows users to access their data and applications from anywhere, on any device, at any time
 
-* Launch and run cloud instances of software applications like Jupyter Notebooks, QGIS, Rstudio, VSCode
 
-* Large CPU, GPU, and memory resources
 
-* Ability to run your own containerized software application
-
-Open Science (data sharing, reproducible science)
 
 ## SpatioTemporal Asset Catalogs
 
