@@ -172,16 +172,13 @@ The imagery company [Planet](https://www.planet.com) operates more than 200 sate
 <br/>
 <br/>
 
-### Jetstream2
+# Jetstream2
 
 For researchers that have larger computing needs, we can help you get access to cloud computer Jetstream2. Cyverse is a partner in [Jetstream2](https://jetstream-cloud.org/index.html), which is a national cyberinfrastructure funded by the National Science Foundation. Housed primarily at Indiana University, Jetstream2 is cloud computing a grand scale! Any funded research in the USA could get computing allocation on Jetstream2. 
 
 <image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/jetstream2_logo.png" width=400>
 
 <br/>
-
-
-
 <br/>
 
 ### Cacao
