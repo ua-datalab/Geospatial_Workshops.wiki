@@ -140,7 +140,7 @@ The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datain
 
 The imagery company [Planet](https://www.planet.com) operates more than 200 satellites which covers most of the Earth landmass every single day. Their flagship imagery product called Planetscope consists of 4 bands (blue, green, red, near-infrared) and has 3 meter spatial resolution. 
 
-<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet_specs.png" width=550>
+<image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet_specs.png" width=750>
 
 
 # Agisoft Metashape Licenses
