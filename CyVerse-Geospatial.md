@@ -131,7 +131,8 @@ The [CyVerse Discovery Environment](https://de.cyverse.org) is a place where you
 
 * Allows users to access their data and applications from anywhere, on any device, at any time
 
-
+<br/>
+<br/>
 <br/>
 <br/>
 <br/>
@@ -152,6 +153,8 @@ The imagery company [Planet](https://www.planet.com) operates more than 200 sate
 <br/>
 <br/>
 <br/>
+<br/>
+<br/>
 
 # Agisoft Metashape Licenses
 
@@ -166,7 +169,8 @@ The imagery company [Planet](https://www.planet.com) operates more than 200 sate
 <br/>
 <br/>
 <br/>
-
+<br/>
+<br/>
 
 ### Jetstream2
 
