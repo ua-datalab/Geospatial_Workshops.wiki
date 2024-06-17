@@ -135,9 +135,14 @@ The [CyVerse Discovery Environment](https://de.cyverse.org) is a place where you
 
 # Planet Satellite Imagery
 
+<a href="https://user.cyverse.org/">
+  <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet_volcano.png" width="650">
+</a>
+
+The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datainsight.arizona.edu/) has purchased a campus-wide license so all  UofA students, staff, and faculty can access tons of satellite data products for free! Please click [here](https://datainsight.arizona.edu/resources/planet-labs-data) to learn how to get your account and starting getting imagery.
 
 
-
+The imagery company [Planet](https://www.planet.com) operates more than 200 satellites which covers most of the Earth landmass every single day. Their flagship imagery product called Planetscope consists of 4 bands (blue, green, red, near-infrared) and has 3 meter spatial resolution. 
 
 # Agisoft Metashape Licenses
 
