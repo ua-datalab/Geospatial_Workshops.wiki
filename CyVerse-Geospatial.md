@@ -93,6 +93,10 @@ _Curated:_ Data that is tied to a peer-reviewed publication and needs permanent 
 
 # CyVerse Discovery Environment
 
+<a href="https://user.cyverse.org/">
+  <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/de_cyverse.png" width="300">
+</a>
+
 Cloud Computing is all about moving geospatial analysis and computation from your local machine to a remote machine in the cloud. This approach has several advantages over traditional desktop computing.
 
 ### Advantages of Cloud Computing
