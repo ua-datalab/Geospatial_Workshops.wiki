@@ -102,9 +102,14 @@ The [Cyverse Discovery Environment](https://de.cyverse.org) is a place where you
 * Launch instances of QGIS, RStudio, Jupyter Notebooks, VSCode,and more 
   
 <a href="https://user.cyverse.org/">
-  <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/favorite_things.png" width="550">
+  <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/favorite_things.png" width="750">
 </a>
 
+* Launch existing applications or create and launch your own analysis
+
+* Get access to a Linux desktop
+
+* GPU Resources for machine learning and other high-computation data processing
 
 Cloud Computing is all about moving geospatial analysis and computation from your local machine to a remote machine in the cloud. This approach has several advantages over traditional desktop computing.
 
