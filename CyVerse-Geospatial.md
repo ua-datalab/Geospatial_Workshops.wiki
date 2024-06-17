@@ -56,7 +56,7 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 <br/>
 <br/>
 
-<figure style="text-align: center;">
+<figure style="text-align: left;">
   <a href="https://viewer.copc.io?state=ee15e0b9ae036865eaada9f398c2d27de94c2cde71bd92cf117156296bf46ab0" target="blank" rel="copc">
     <img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/copc1.png" width="400" style="display: block; margin: auto;">
   </a>
