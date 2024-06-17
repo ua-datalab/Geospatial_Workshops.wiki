@@ -47,13 +47,18 @@ Sharing of geospatial data from cloud storage can be greatly improved with the u
 
 There is a cloud native format to fit almost any geospatial data type. For example, [FlatGeoBuf](https://www.gillanscience.com/cloud-native-geospatial/flatgeobuf/) is a cloud native format for vector data, [Cloud Optimized GeoTIFF (COG)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Geotiffs) is a cloud native format for raster data, and [Cloud Optimized Point Cloud (COPC)](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Cloud-Optimized-Point-Clouds) is a cloud native format for point cloud data. [Zarr](https://github.com/ua-datalab/Geospatial_Workshops/wiki/Intro-to-Xarray-&-Zarr) is cloud native format that can be used for multi-dimensional raster data. 
 
-<img align="" width="100" height="30" src="https://brands.home-assistant.io/_/geo_json_events/logo.png">
-
 <img align="" width="100" height="60" src="https://www.cogeo.org/images/logo/Cog-02.png">
 
 <img align="" width="200" height="100" src="https://zarr.readthedocs.io/en/stable/_static/logo1.png">
 
 <img align="" width="200" height="60" src="https://copc.io/COPC_IO-Logo-2color.png">
+
+<br/>
+<br/>
+
+<a href="https://viewer.copc.io?state=ee15e0b9ae036865eaada9f398c2d27de94c2cde71bd92cf117156296bf46ab0" target="blank" rel="copc">
+  <img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/copc1.png" width="400" style="display: block; margin: auto;">
+</a>
 
 <br/>
 <br/>
