@@ -66,7 +66,7 @@ There is a cloud native format to fit almost any geospatial data type. For examp
   <figcaption style="margin-top: 8px; display: block;"></figcaption>
 </figure>
 
-_The above image shows an example of Cloud-optimized Point Cloud streamed from Cyverse Data Store into a web application._
+_Click on the above image to see an example of a Cloud-optimized Point Cloud streamed from Cyverse Data Store into a web application._
 
 <br/>
 <br/>
