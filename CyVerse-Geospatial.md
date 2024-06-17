@@ -67,6 +67,13 @@ There is a cloud native format to fit almost any geospatial data type. For examp
 
 _The above image shows an example of Cloud-optimized Point Cloud streamed from Cyverse Data Store into a web application._
 
+<br/>
+<br/>
+
+## SpatioTemporal Asset Catalogs
+
+<img align="" width="200" height="100" src="https://d33wubrfki0l68.cloudfront.net/22691a3c3002324451ed99f4009de8aab761e1b7/d24da/public/images-original/stac-01.png">
+
 
 <br/>
 <br/>
@@ -142,13 +149,14 @@ The imagery company [Planet](https://www.planet.com) operates more than 200 sate
 
 <image src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/planet_specs.png" width=750>
 
+<br/>
+<br/>
+<br/>
 
 # Agisoft Metashape Licenses
 
 
-## SpatioTemporal Asset Catalogs
 
-<img align="" width="200" height="100" src="https://d33wubrfki0l68.cloudfront.net/22691a3c3002324451ed99f4009de8aab761e1b7/d24da/public/images-original/stac-01.png">
 
 
 
