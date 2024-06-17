@@ -77,9 +77,15 @@ _The above image shows an example of Cloud-optimized Point Cloud streamed from C
 
 
 ## Permanent Archival
-<a href="https://user.cyverse.org/">
+<a href="https://datacommons.cyverse.org/">
   <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/data_commons.png" width="300">
 </a>
+
+Cyverse Data Commons is our public facing data storage interface. It enables you to share data with people outside of Cyverse. 
+
+_Community Released:_ A folder of data you want to share with colleagues, stakeholders, or the entire world. You control read/write/own permissions and make it public or private.
+
+_Curated:_ Data that is tied to a peer-reviewed publication and needs permanent archival. You can apply many types of metadata templates your data as well as receive a permanent DOI. 
 
 <br/>
 <br/>
