@@ -1,15 +1,12 @@
 ### Watch a Recording of the Workshop
 
-<a href="https://www.youtube.com/watch?v=kkmVp4AzuPo&list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis&index=13">
-    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/deepforest_youtube.png" alt="Example Image" width="400" height="250"/>
-</a>
 
 <br/>
 <br/>
 
 ## DeepForest Summary
 
-[DeepForest](https://deepforest.readthedocs.io/en/latest/index.html) is a python library built for identifying tree crowns from high-resolution imagery. It works well with drone imagery and high resolution airplane imagery. 
+[DeepForest](https://deepforest.readthedocs.io/en/latest/index.html) is a python library built for identifying tree crowns (and birds) from high-resolution imagery. It works well with drone imagery and high resolution airplane imagery. 
 
 DeepForest uses a deep learning [convolutional neural network](https://github.com/ua-datalab/MLWorkshops/wiki/Convolutional-Neural-Networks) algorithm to identify and put bounding boxes around predicted tree crowns. The algorithm is built using [torchvision](https://pytorch.org/vision/stable/index.html), which is part of PyTorch. 
 
