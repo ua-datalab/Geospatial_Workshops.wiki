@@ -61,7 +61,10 @@ The series is expert-led by educators at the [University of Arizona Data Science
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/gillan_headshot_2023.jpg" width=300>
 
-[Jeffrey Gillan Ph.D](https://www.gillanscience.com), is a research data scientist with Cyverse and has 15 years of experience in geospatial science. He has expertise in drone-based photogrammetry, LiDAR, and hyperspectral image analysis. 
+[Jeffrey Gillan Ph.D](https://datascience.arizona.edu/person/jeffrey-gillan), is a research data scientist with Cyverse and has 15 years of experience in geospatial science. His remote sensing expertise includes drone-based photogrammetry, LiDAR, and hyperspectral image analysis. 
+
+Dr. Gillan is available for consultations and collaborations if you are looking to incorporate geospatial data science in your research or grant proposal. 
+ 
 <br/>
 <br/>
 
