@@ -3,7 +3,7 @@
 
 <br/>
 <br/>
-Workshops sessions are recorded and posted to the [Datalab Youtube](https://www.youtube.com/playlist?list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis) channel about 1 week after the live session. 
+Workshops sessions are recorded and posted to the [Datalab Youtube Channel](https://www.youtube.com/playlist?list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis)channel about 1 week after the live session. 
 
 
 
