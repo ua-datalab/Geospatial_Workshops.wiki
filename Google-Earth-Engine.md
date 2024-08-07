@@ -1,6 +1,6 @@
 [<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/gee2.png" width="200">](https://earthengine.google.com/)
 
-Workshops sessions are recorded and posted to the [blah](https://www.youtube.com/playlist?list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis) about 1 week after the live session. 
+Workshops sessions are recorded and posted to the [UA Datalab Youtube Channel](https://www.youtube.com/playlist?list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis) about 1 week after the live session. 
 
 <br/>
 <br/>
@@ -105,6 +105,6 @@ An amazing feature of Earth Engine is the ability to create [interactive web app
 
 [Course on Google Earth Engine](https://spatialthoughts.com/courses/google-earth-engine/)
 
-Workshops sessions are recorded and posted to the [UA Datalab Youtube Channel](https://www.youtube.com/playlist?list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis) about 1 week after the live session. 
+
 </br>
 ___
