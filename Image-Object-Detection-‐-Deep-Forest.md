@@ -1,5 +1,3 @@
-### Watch a Recording of the Workshop
-
 
 <br/>
 <br/>
