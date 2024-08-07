@@ -173,3 +173,5 @@ ___
 [Blog on COGs](https://www.postholer.com/portfolio/index.php?example=serverless)
 
 [Mapscaping on COGS](https://mapscaping.com/complete-guide-to-cloud-optimized-geotiffs/)
+
+Workshops sessions are recorded and posted to the [blah](https://www.youtube.com/playlist?list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis) about 1 week after the live session. 
