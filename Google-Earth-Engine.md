@@ -3,12 +3,9 @@
 
 <br/>
 <br/>
+Workshops sessions are recorded and posted to the [Datalab Youtube](https://www.youtube.com/playlist?list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis) channel about 1 week after the live session. 
 
-### Watch a Recording of the Workshop
 
-<a href="https://www.youtube.com/watch?v=Fl1z8S2fVSE&list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis&index=10">
-    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/gee_video.png" alt="Example Image" width="400" height="250"/>
-</a>
 
 <br/>
 <br/>
