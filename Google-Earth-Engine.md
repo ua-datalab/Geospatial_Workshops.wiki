@@ -42,6 +42,9 @@ Code and data assets can be worked on collaboratively in Code Editor. It just ta
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/ee_share.png" width=700>
 
+<br/>
+<br/>
+
 ## Data Catalogs
 
 ### Official Catalog
