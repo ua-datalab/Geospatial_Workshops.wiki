@@ -35,6 +35,14 @@ The main interface for working in Earth Engine is the [Code Editor](https://code
 Earth Engine has curated many [community developed tutorials](https://developers.google.com/earth-engine/tutorials/community/explore) for using Code Editor to do many things. They are a great way to get started!
 
 <br/>
+<br/>
+
+## Personal Storage
+
+Users get an allocation of 250 GB of free storage to host your own data within Earth Engine. 
+
+<br/>
+<br/>
 
 ### Collaboration 
 
@@ -74,19 +82,6 @@ A vast collection of Jupyter Notebooks using Earth Engine can be found in this [
 <br/>
 
 
-
-
-
-
-<br/>
-<br/>
-
-## Personal Storage
-
-Users get an allocation of 250 GB of free storage to host your own data within Earth Engine. 
-
-<br/>
-<br/>
 
 ## Machine Learning (ML) in Earth Engine
 
