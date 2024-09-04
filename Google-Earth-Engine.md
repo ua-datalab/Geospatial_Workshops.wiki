@@ -60,14 +60,14 @@ The official [Earth Engine data catalog](https://developers.google.com/earth-eng
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/ee_catalog.png" width=700>
 
-* Show how to browse through data catalog and bring data in code editor
+
 
 ### Awesome Catalog
 Another data catalog of note is the [Awesome GEE Community Data Catalog](https://gee-community-catalog.org/) which is a large collection all contributed by Earth Engine users. 
 
 [<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/gee_awesome.jpg" width="700">](https://gee-community-catalog.org/)
 
-* Show how to browse through data catalog and bring data in code editor
+
 
 
 <br/>
