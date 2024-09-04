@@ -26,7 +26,7 @@ For more detailed information on setting up an account, please check out this [b
 <br/>
 
 ## Javascript Code Editor 
-The main interface for working in Earth Engine is the [Code Editor](https://code.earthengine.google.com/). It is a web-based integrated development environment (IDE) that executes commands using JavaScript. Details on the Code Editor can be found [here](https://developers.google.com/earth-engine/guides/playground) in the official Earth Engine documentation. 
+The main interface for working in Earth Engine is the [Code Editor](https://code.earthengine.google.com/). It is a web-based integrated development environment (IDE) that executes commands using JavaScript. Details on the Code Editor can be found [here](https://developers.google.com/earth-engine/guides/playground) in the official Earth Engine documentation. A tutorial on basic usage of the Code Editor can be found [here](https://developers.google.com/earth-engine/tutorials/tutorial_js_01)
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/code_editor.png" width=700>
 <br/>
