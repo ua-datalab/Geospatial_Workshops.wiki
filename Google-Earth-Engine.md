@@ -34,6 +34,8 @@ The main interface for working in Earth Engine is the [Code Editor](https://code
 ### Tutorials with Code Editor
 Earth Engine has curated many [community developed tutorials](https://developers.google.com/earth-engine/tutorials/community/explore) for using Code Editor to do many things. They are a great way to get started!
 
+[Dynamic World (Part 1)](https://developers.google.com/earth-engine/tutorials/community/introduction-to-dynamic-world-pt-1)
+
 <br/>
 <br/>
 
@@ -72,7 +74,7 @@ Another data catalog of note is the [Awesome GEE Community Data Catalog](https:/
 
 
 
-### Python API
+## Python API
 If you prefer coding with Python, but you can use the GEE Python [library](https://developers.google.com/earth-engine/guides/python_install) to interact with Earth Engine from your local machine. Alternatively, you can execute Python commands using Google Colab. Go [here](https://colab.research.google.com/github/google/earthengine-community/blob/master/guides/linked/ee-api-colab-setup.ipynb) for an example of using Colab including how to authenticate your account and use the Python API. 
 
 #### Python Jupyter Notebooks
