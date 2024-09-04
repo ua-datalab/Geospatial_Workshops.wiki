@@ -31,13 +31,13 @@ The main interface for working in Earth Engine is the [Code Editor](https://code
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/code_editor.png" width=700>
 <br/>
 
-#### Tutorials with Code Editor
+### Tutorials with Code Editor
 Earth Engine has curated many [community developed tutorials](https://developers.google.com/earth-engine/tutorials/community/explore) for using Code Editor to do many things. They are a great way to get started!
 
 <br/>
 <br/>
 
-## Personal Storage
+### Personal Storage
 
 Users get an allocation of 250 GB of free storage to host your own data within Earth Engine. 
 
