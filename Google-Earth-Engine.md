@@ -88,7 +88,12 @@ Users get an allocation of 250 GB of free storage to host your own data within E
 <br/>
 <br/>
 
-## Example Uses of Earth Engine
+## Machine Learning (ML) in Earth Engine
+
+Within Earth Engine, [supervised classification](https://developers.google.com/earth-engine/guides/classification) methods such as CART, RandomForest, NaiveBayes and Support Vector Machine are supported in the Code Editor and Python API. 
+
+Deep learning and neural network machine learning are generally not supported within Earth Engine. There are, however, a few narrow use cases that are possible. For example, it is possible to use data within Earth Engine to train neural network models within the framework TensorFlow. It is also possible to do prediction with GEE from an outside model. Please see the [documentation on ML](https://developers.google.com/earth-engine/guides/machine-learning) for more information.
+
 
 <br/>
 <br/>
