@@ -38,6 +38,23 @@ Earth Engine has curated many [community developed tutorials](https://developers
 
 <br/>
 
+## Data Catalogs
+
+### Official Catalog
+The official [Earth Engine data catalog](https://developers.google.com/earth-engine/datasets) has over 70 petabytes and 800+ curated geospatial datasets, including 40 years of satellite imagery. All the datasets are public to use and can be brought into your analysis with ease. 
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/ee_catalog.png" width=700>
+
+
+
+### Awesome Catalog
+Another data catalog of note is the [Awesome GEE Community Data Catalog](https://gee-community-catalog.org/) which is a large collection all contributed by Earth Engine users. 
+
+[<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/gee_awesome.jpg" width="700">](https://gee-community-catalog.org/)
+
+<br/>
+<br/>
+
 ### Collaboration 
 
 Code and data assets can be worked on collaboratively in Code Editor. It just takes a few clicks to share with colleagues. 
@@ -53,19 +70,7 @@ A vast collection of Jupyter Notebooks using Earth Engine can be found in this [
 <br/>
 <br/>
 
-## Data Catalogs
 
-### Official Catalog
-The official [Earth Engine data catalog](https://developers.google.com/earth-engine/datasets) has over 70 petabytes and 800+ curated geospatial datasets, including 40 years of satellite imagery. All the datasets are public to use and can be brought into your analysis with ease. 
-
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/ee_catalog.png" width=700>
-
-
-
-### Awesome Catalog
-Another data catalog of note is the [Awesome GEE Community Data Catalog](https://gee-community-catalog.org/) which is a large collection all contributed by Earth Engine users. 
-
-[<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/gee_awesome.jpg" width="700">](https://gee-community-catalog.org/)
 
 
 
