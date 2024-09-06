@@ -35,6 +35,8 @@ The main interface for working in Earth Engine is the [Code Editor](https://code
 Earth Engine has curated many [community developed tutorials](https://developers.google.com/earth-engine/tutorials/community/explore) for using Code Editor to do many things. They are a great way to get started!
 
 [Dynamic World (Part 1)](https://developers.google.com/earth-engine/tutorials/community/introduction-to-dynamic-world-pt-1)
+[Land Surface Temperature in Uganda](https://developers.google.com/earth-engine/tutorials/community/ph-ug-temp)
+[MODIS NDVI Time Series Animation](https://developers.google.com/earth-engine/tutorials/community/modis-ndvi-time-series-animation)
 
 <br/>
 <br/>
