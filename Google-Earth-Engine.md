@@ -54,6 +54,7 @@ Code and data assets can be worked on collaboratively in Code Editor. It just ta
 
 <br/>
 <br/>
+<br/>
 
 ## Data Catalogs
 
