@@ -76,7 +76,7 @@ Another data catalog of note is the [Awesome GEE Community Data Catalog](https:/
 
 
 ## Python API
-If you prefer coding with Python, but you can use the GEE Python [library](https://developers.google.com/earth-engine/guides/python_install) to interact with Earth Engine from your local machine. Through this modality, you are still using Google Cloud to access the datasets and perform heavy computational tasks such as image processing. 
+If you prefer coding with Python, you can use the GEE Python [library](https://developers.google.com/earth-engine/guides/python_install) to interact with Earth Engine from your local machine. Through this modality, you are still using Google Cloud to access the datasets and perform heavy computational tasks such as image processing. 
 
 Alternatively, you can execute Python commands using Google Colab. Go [here](https://colab.research.google.com/github/google/earthengine-community/blob/master/guides/linked/ee-api-colab-setup.ipynb) for an example of using Colab including how to authenticate your account and use the Python API. 
 
