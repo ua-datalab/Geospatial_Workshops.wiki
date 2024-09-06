@@ -119,6 +119,6 @@ An amazing feature of Earth Engine is the ability to create [interactive web app
 
 [Course on Google Earth Engine](https://spatialthoughts.com/courses/google-earth-engine/)
 
-
+[Get help writing Javascript Code with Gemini](https://gemini.google.com)
 </br>
 ___
