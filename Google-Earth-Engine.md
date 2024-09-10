@@ -112,6 +112,10 @@ An amazing feature of Earth Engine is the ability to create [interactive web app
 
 [Global Forest Change](https://earthenginepartners.appspot.com/science-2013-global-forest)
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/forest_change.png" width=800>
+
+<br/>
+<br/>
 <br/>
 
 ## Resources
