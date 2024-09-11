@@ -174,8 +174,10 @@ Tmap
 
 ### Geospatial data analysis using Python
 
+
 * [A course on Geographic Data Science](https://darribas.org/gds_course/content/home.html). University of Liverpool. Dani Arribas-Bel.
 * [An Introduction to Earth and Environmental Data Science](https://earth-env-data-science.github.io/intro.html). Ryan Abernathey.
+* [Cloud-Based Remote Sensing with Google Earth Engine: Fundamentals and Applications](https://www.eefabook.org/). Rebecca Moore, Google Earth & Earth Engine.
 * [Earth Lab](https://www.earthdatascience.org). Resources developed by [Earth Lab at University of Colorado](https://earthlab.colorado.edu), Boulder. The website contains, course lessons and blog posts related to earth data science.
 *  [Geographic Data Science with Python](https://geographicdata.science/book/intro.html). Sergio J. Rey, Dani Arribas-Bel, Levi J. Wolf.
 *  [Geospatial Data Science](https://github.com/mszell/geospatialdatascience). Michael Szell. University of Copenhagen.
@@ -239,7 +241,7 @@ Below you will find a collection of available online resources:
 
 ***
 Created: 08/18/2022;
-Updated: 06/14/2024
+Updated: 09/10/2024
 
 Carlos Lizárraga.
 
