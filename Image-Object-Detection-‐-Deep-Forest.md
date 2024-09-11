@@ -6,6 +6,9 @@ Workshops sessions are recorded and posted to the [UA Datalab Youtube Channel](h
 
 [DeepForest](https://deepforest.readthedocs.io/en/latest/index.html) is a python library built for identifying tree crowns (and birds) from high-resolution imagery. It works well with drone imagery and high resolution airplane imagery. 
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/pondo_pine.png" width=400>
+
+
 DeepForest uses a deep learning [convolutional neural network](https://github.com/ua-datalab/MLWorkshops/wiki/Convolutional-Neural-Networks) algorithm to identify and put bounding boxes around predicted tree crowns. The algorithm is built using [torchvision](https://pytorch.org/vision/stable/index.html), which is part of PyTorch. 
 
 DeepForest uses RetinaNet, which is one stage object detection model. RetinaNet consists of two major components, 1. a pre-trained convolutional neural network called ResNet50 and 2. a feature pyramid network (FPN). For a deeper look at the model architecture, please see [this article](https://towardsdatascience.com/review-retinanet-focal-loss-object-detection-38fba6afabe4). 
