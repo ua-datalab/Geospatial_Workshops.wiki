@@ -8,6 +8,7 @@ Workshops sessions are recorded and posted to the [UA Datalab Youtube Channel](h
 
 DeepForest provides a pre-trained model capable of identifying many types of trees. However, it may not work perfectly in your area of interest. It may produce false positives (ie, objects that are not actually trees) and false negatives (ie, fail to identify all trees in an image). To improve the pre-trained model, users can incorporate their own training data to fine-tune the model to identify your specific trees of interest. 
 
+DeepForest uses RetinaNet, which is one stage object detection model. RetinaNet consists of two major components, 1. a pre-trained convolutional neural network called ResNet50 and 2. a feature pyramid network (FPN). For a deeper look at the model architecture, please see [this article](https://towardsdatascience.com/review-retinanet-focal-loss-object-detection-38fba6afabe4). 
 <br/>
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course.png" width=400>
@@ -28,14 +29,18 @@ DeepForest uses a deep learning [convolutional neural network](https://github.co
 
 A convolutional neural network can be trained to identify objects in an image analogously to how humans can identify objects. For example, look at the aerial images of tree species above. The human brain can easily tell that these are probably 3 distinct tree species (from left to right: ponderosa pine, mesquite, willow). 
 
-However, traditional image analysis approaches such as looking at color values of individual pixels or grouping adjacent pixels based on similar values, will both fail at the task of identifying trees in high-resolution images. 
+Traditional image analysis approaches such as looking at color values of individual pixels or grouping adjacent pixels based on similar values, will both fail at the task of identifying trees in high-resolution images. 
 
-A convolutional neural network approach first tries to identify all of the small features that make up the visual appearance of a tree. It could be the shape of the leaves, how the branches spread out, or how the crown 
+Please watch these VERY useful videos to understand how Convolutional Neural Networks operate:
 
+* [What are Convolutional Neural Networks (CNNs)?](https://www.youtube.com/watch?v=QzY57FaENXg) from IBM Technology
 
-https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
+* [But what is a neural network?](https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) from 3Blue1Brown
 
-DeepForest uses RetinaNet, which is one stage object detection model. RetinaNet consists of two major components, 1. a pre-trained convolutional neural network called ResNet50 and 2. a feature pyramid network (FPN). For a deeper look at the model architecture, please see [this article](https://towardsdatascience.com/review-retinanet-focal-loss-object-detection-38fba6afabe4). 
+* [How Convolutional Neural Networks Work](https://www.youtube.com/watch?v=FmpDIaiMIeA) from Brandon Rohrer
+
+* 
+
 
 
 
