@@ -15,6 +15,9 @@ DeepForest provides a pre-trained model capable of identifying many types of tre
 
 _The images above show a drone image of a golf course and the DeepForest pre-trained model applied to detect trees._ 
 
+<br/>
+<br/>
+
 ## How DeepForest Works
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/pondo_pine.png" width=250>
