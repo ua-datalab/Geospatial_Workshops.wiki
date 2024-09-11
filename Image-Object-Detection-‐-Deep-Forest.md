@@ -9,6 +9,12 @@ Workshops sessions are recorded and posted to the [UA Datalab Youtube Channel](h
 <br/>
 <br/>
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course.png" width=400>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course_trees.png" width=400>
+
+_The images above show a drone image of a golf course and the DeepForest pre-trained model applied to detect trees._ 
+
+
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/pondo_pine.png" width=250>
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/mesquite.png" width=250>
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/willow.png" width=250>
@@ -20,10 +26,6 @@ DeepForest uses RetinaNet, which is one stage object detection model. RetinaNet 
 DeepForest provides a pre-trained model capable of identifying many types of trees. However, it may not work perfectly in your area of interest. It may produce false positives (ie, objects that are not actually trees) and false negatives (ie, fail to identify all trees in an image). To improve the pre-trained model, users can incorporate their own training data to fine-tune the model to fit specific areas of interest. 
 
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course.png" width=400>
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course_trees.png" width=400>
-
-_The images above show a drone image of a golf course and the DeepForest pre-trained model applied to detect trees._ 
 
 <br/>
 <br/>
