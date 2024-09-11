@@ -114,6 +114,9 @@ Labeling training data can be done on georeferenced or non-georeferenced imagery
 
 ## Jupyter Notebook Example
 
+[![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/deepforest_colab.ipynb)
+
+
 Python code to predict and train imagery using DeepForest is available using [Cyverse](https://cyverse.org). To access this jupyter notebook, users must have an account with Cyverse. Sign up for an account [here](https://user.cyverse.org/signup).
 
 <br/>
@@ -144,6 +147,3 @@ Python code to predict and train imagery using DeepForest is available using [Cy
 
 [Weecology DeepForest github repository](https://github.com/weecology/DeepForest)
 
-[Deep Learning Youtube Playlist](https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) from 3Blue1Brown
-
-['But what is a convolution?'](https://www.youtube.com/watch?v=KuXjwB4LzSA&t=23s) from 3Blue1Brown
