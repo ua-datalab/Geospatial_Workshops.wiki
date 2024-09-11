@@ -39,7 +39,7 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 
 * [How Convolutional Neural Networks Work](https://www.youtube.com/watch?v=FmpDIaiMIeA) from Brandon Rohrer
 
-* 
+* [Convolutional Neural Networks Explained (CNN Visualized)](https://www.youtube.com/watch?v=pj9-rr1wDhM) from Futurology 
 
 
 
