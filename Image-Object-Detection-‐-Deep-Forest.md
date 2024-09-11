@@ -6,7 +6,8 @@ Workshops sessions are recorded and posted to the [UA Datalab Youtube Channel](h
 
 [DeepForest](https://deepforest.readthedocs.io/en/latest/index.html) is a python library built for identifying tree crowns (and birds) from high-resolution imagery. It works well with drone imagery and high resolution airplane imagery. 
 
-<br/>
+DeepForest provides a pre-trained model capable of identifying many types of trees. However, it may not work perfectly in your area of interest. It may produce false positives (ie, objects that are not actually trees) and false negatives (ie, fail to identify all trees in an image). To improve the pre-trained model, users can incorporate their own training data to fine-tune the model to fit specific areas of interest. 
+
 <br/>
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/golf_course.png" width=400>
@@ -14,6 +15,7 @@ Workshops sessions are recorded and posted to the [UA Datalab Youtube Channel](h
 
 _The images above show a drone image of a golf course and the DeepForest pre-trained model applied to detect trees._ 
 
+## How DeepForest Works
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/pondo_pine.png" width=250>
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/mesquite.png" width=250>
@@ -23,7 +25,7 @@ DeepForest uses a deep learning [convolutional neural network](https://github.co
 
 DeepForest uses RetinaNet, which is one stage object detection model. RetinaNet consists of two major components, 1. a pre-trained convolutional neural network called ResNet50 and 2. a feature pyramid network (FPN). For a deeper look at the model architecture, please see [this article](https://towardsdatascience.com/review-retinanet-focal-loss-object-detection-38fba6afabe4). 
 
-DeepForest provides a pre-trained model capable of identifying many types of trees. However, it may not work perfectly in your area of interest. It may produce false positives (ie, objects that are not actually trees) and false negatives (ie, fail to identify all trees in an image). To improve the pre-trained model, users can incorporate their own training data to fine-tune the model to fit specific areas of interest. 
+
 
 
 
