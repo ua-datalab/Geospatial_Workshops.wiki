@@ -26,7 +26,12 @@ _The images above show a drone image of a golf course and the DeepForest pre-tra
 
 DeepForest uses a deep learning [convolutional neural network](https://github.com/ua-datalab/MLWorkshops/wiki/Convolutional-Neural-Networks) algorithm to identify and put bounding boxes around predicted tree crowns. The algorithm is built using [torchvision](https://pytorch.org/vision/stable/index.html), which is part of the python library PyTorch. 
 
-A convolutional neural network can be trained to identify objects in an image analogously to how humans can identify objects. For example, look at the aerial images of tree species above. The human brain can easily tell that these are probably 3 distinct tree species (from left to right: ponderosa pine, mesquite, willow). Traditional image analysis approach such as looking at color values or individual pixels or grouping adjacent pixels based on similar values, both will struggle to identify a tree. 
+A convolutional neural network can be trained to identify objects in an image analogously to how humans can identify objects. For example, look at the aerial images of tree species above. The human brain can easily tell that these are probably 3 distinct tree species (from left to right: ponderosa pine, mesquite, willow). 
+
+However, traditional image analysis approaches such as looking at color values of individual pixels or grouping adjacent pixels based on similar values, will both fail at the task of identifying trees in high-resolution images. 
+
+A convolutional neural network approach first tries to identify all of the small features that make up the visual appearance of a tree. It could be the shape of the leaves, how the branches spread out, or how the crown 
+
 
 https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
 
