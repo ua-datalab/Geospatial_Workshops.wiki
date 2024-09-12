@@ -55,6 +55,18 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 
 ## Jupyter Notebook Example
 
+I have pre-written python code in Jupyter Notebook that will you show:
+
+1. How to apply the pre-trained DeepForest model on imagery to identify trees
+
+2. How to bring in training data from which to fine-tune the model to better fit the trees you are trying to identify
+
+3. How to start a training run using GPU computing resources
+
+4. How to output and assess the quality of the prediction model 
+
+5. How to share your machine learning models using HuggingFace 
+
 [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/deepforest_colab.ipynb)
 
 
