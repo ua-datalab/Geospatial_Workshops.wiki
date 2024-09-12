@@ -55,7 +55,7 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 
 ## Jupyter Notebook Example
 
-I have pre-written python code in Jupyter Notebook that will you show:
+I have pre-written python code in a Jupyter Notebook that will you show:
 
 1. How to apply the pre-trained DeepForest model on imagery to identify trees
 
@@ -70,8 +70,9 @@ I have pre-written python code in Jupyter Notebook that will you show:
 ### Run the Jupyter Notebook in Google Colab
 One option to run the notebook is in Google Colab. This is probably the easiest option to get started. Google provides you with a virtual machine with optional (but limited) GPU resources. [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/deepforest_colab.ipynb)
 
+### Run the Jupyter Notebook in Cyverse
 
-Python code to predict and train imagery using DeepForest is available using [Cyverse](https://cyverse.org). To access this jupyter notebook, users must have an account with Cyverse. Sign up for an account [here](https://user.cyverse.org/signup).
+[Cyverse](https://cyverse.org) is an excellent place for scientific analysis and data storage and is meant to be a resource for University of Arizona personnel. To run DeepForest on a Cyverse hosted jupyter notebook, users must have an [account](https://user.cyverse.org/signup) with Cyverse.
 
 <br/>
 <br/>
