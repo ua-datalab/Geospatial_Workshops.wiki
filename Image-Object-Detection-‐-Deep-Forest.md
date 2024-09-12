@@ -65,7 +65,6 @@ I have pre-written python code in a Jupyter Notebook that will you show:
 
 4. How to output and assess the quality of the prediction model 
 
-5. How to share your machine learning models using HuggingFace 
 
 <br/>
 
@@ -84,15 +83,20 @@ One option to run the notebook is in Google Colab. This is probably the easiest 
 1. Click this button 
 <a href="https://de.cyverse.org/apps/de/c2227314-1995-11ed-986c-008cfa5ae621/launch?saved-launch-id=f7eadb21-1b78-4da9-b587-baf0b5fc527e" target="_blank" rel="noopener noreferrer"><img src="https://de.cyverse.org/Powered-By-CyVerse-blue.svg"></a>
 <br/>
-<br/>
+
 2. Click through the notebook launch sequence and choose the computing resources you would like to use.
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/jupyter_launch.gif" width=700>
 
 <br/>
-<br/>
 
 3. Once Jupyter has been launched, go to _File_ >>> _Open from URL_. Paste the following URL: _https://raw.githubusercontent.com/ua-datalab/Geospatial_Workshops/main/notebooks/deepforest_cyverse.ipynb_
+
+
+<br/>
+<br/>
+
+## Storing and Sharing ML Models on HuggingFace
 
 
 <br/>
