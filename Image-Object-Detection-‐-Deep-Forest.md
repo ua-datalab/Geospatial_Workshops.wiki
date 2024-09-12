@@ -67,7 +67,9 @@ I have pre-written python code in Jupyter Notebook that will you show:
 
 5. How to share your machine learning models using HuggingFace 
 
-[![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/deepforest_colab.ipynb)
+### Run the Jupyter Notebook in Google Colab
+One option to run the notebook is in Google Colab. This is probably the easiest option to get started. Google provides you with a virtual machine with optional (but limited) GPU resources. 
+Push this button [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/deepforest_colab.ipynb)
 
 
 Python code to predict and train imagery using DeepForest is available using [Cyverse](https://cyverse.org). To access this jupyter notebook, users must have an account with Cyverse. Sign up for an account [here](https://user.cyverse.org/signup).
