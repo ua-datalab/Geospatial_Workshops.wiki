@@ -72,6 +72,8 @@ I have pre-written python code in a Jupyter Notebook that will you show:
 ### Run the Jupyter Notebook in Google Colab
 One option to run the notebook is in Google Colab. This is probably the easiest option to get started. Google provides you with a virtual machine with optional (but limited) GPU resources. [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/deepforest_colab.ipynb)
 
+<br/>
+
 ### Run the Jupyter Notebook in Cyverse
 
 [Cyverse](https://cyverse.org) is an excellent place for scientific analysis and data storage and is meant to be a resource for University of Arizona personnel. To run DeepForest on a Cyverse hosted jupyter notebook, users must have an [account](https://user.cyverse.org/signup) with Cyverse.
