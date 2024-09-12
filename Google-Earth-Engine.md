@@ -1,4 +1,4 @@
-Workshops sessions are recorded and posted to the [UA Datalab Youtube Channel](https://www.youtube.com/playlist?list=PLohiBOvMMwCsICfZRYmnAIW3xNb1Gvpis) about 1 week after the live session. 
+Workshops sessions are recorded and posted to the [UA Datalab Youtube Channel](https://www.youtube.com/playlist?list=PLohiBOvMMwCt1UL1xFPOsvTzsdoRnTzIB) about 1 week after the live session. 
 <br/>
 
 [<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/gee2.png" width="200">](https://earthengine.google.com/)
