@@ -67,6 +67,8 @@ I have pre-written python code in a Jupyter Notebook that will you show:
 
 5. How to share your machine learning models using HuggingFace 
 
+<br/>
+
 ### Run the Jupyter Notebook in Google Colab
 One option to run the notebook is in Google Colab. This is probably the easiest option to get started. Google provides you with a virtual machine with optional (but limited) GPU resources. [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/deepforest_colab.ipynb)
 
@@ -75,9 +77,7 @@ One option to run the notebook is in Google Colab. This is probably the easiest 
 [Cyverse](https://cyverse.org) is an excellent place for scientific analysis and data storage and is meant to be a resource for University of Arizona personnel. To run DeepForest on a Cyverse hosted jupyter notebook, users must have an [account](https://user.cyverse.org/signup) with Cyverse.
 
 <br/>
-<br/>
 
-### Instructions to Launch Jupyter Notebook using Cyverse
 
 1. Click this button 
 <a href="https://de.cyverse.org/apps/de/c2227314-1995-11ed-986c-008cfa5ae621/launch?saved-launch-id=f7eadb21-1b78-4da9-b587-baf0b5fc527e" target="_blank" rel="noopener noreferrer"><img src="https://de.cyverse.org/Powered-By-CyVerse-blue.svg"></a>
@@ -90,7 +90,7 @@ One option to run the notebook is in Google Colab. This is probably the easiest 
 <br/>
 <br/>
 
-3. Once Jupyter has been launched, go to _File_ >>> _Open from URL_. Paste the following URL: _https://raw.githubusercontent.com/ua-datalab/Geospatial_Workshops/main/notebooks/deepforest_2.ipynb_
+3. Once Jupyter has been launched, go to _File_ >>> _Open from URL_. Paste the following URL: _https://raw.githubusercontent.com/ua-datalab/Geospatial_Workshops/main/notebooks/deepforest_cyverse.ipynb_
 
 
 <br/>
