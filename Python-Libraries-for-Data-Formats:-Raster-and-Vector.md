@@ -82,7 +82,7 @@ There is a collection of available Python Libraries to work with spatially distr
 * [**stackstac**](https://pypi.org/project/stackstac/). Load a _STAC_ collection into xarray with dask.
 * [**xarray**](https://docs.xarray.dev/en/stable/index.html). _Xarray_ is an open source project and Python package that introduces labels in the form of dimensions, coordinates, and attributes on top of raw NumPy-like arrays, which allows for more intuitive, more concise, and less error-prone user experience.
 * [**xarray-spatial**](https://xarray-spatial.org). _Xarray-Spatial_ implements common raster analysis functions using Numba and provides an easy-to-install, easy-to-extend codebase for raster analysis.
-* [**xCDAT](https://xcdat.readthedocs.io/en/latest/index.html). _xCDAT_ (Xarray Climate Data Analysis Tools) is an extension of [xarray](https://github.com/pydata/xarray) for climate data analysis on structured grids.
+* [**xCDAT**](https://xcdat.readthedocs.io/en/latest/index.html). _xCDAT_ (Xarray Climate Data Analysis Tools) is an extension of [xarray](https://github.com/pydata/xarray) for climate data analysis on structured grids.
 * [**zarr**](https://zarr.readthedocs.io/en/stable/). _Zarr_ is a format for the storage of chunked, compressed, N-dimensional arrays.
 
 ### Essential Geospatial Python libraries For Raster Data
@@ -124,6 +124,7 @@ There is a collection of available Python Libraries to work with spatially distr
 * [**hvPlot**](https://hvplot.holoviz.org/). API for data exploration and visualization.
 * [**ipyleaflet**](https://ipyleaflet.readthedocs.io/en/latest/)._Ipyleaflet_ is a [Jupyter widget](https://ipywidgets.readthedocs.io/) for [Leaflet.js](https://leafletjs.com/) , enabling interactive maps in the Jupyter notebook.  
 * [**kepler.gl**](https://kepler.gl/). _Kepler.gl_ is a geospatial analysis tool for large-scale data sets.
+* [**samgeo**](https://samgeo.gishub.org). A Python package for segmenting geospatial data with the Segment Anything Model (SAM).
 
 ***
 
