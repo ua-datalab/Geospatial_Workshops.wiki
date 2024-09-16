@@ -65,6 +65,8 @@ I have pre-written python code in a Jupyter Notebook that will you show:
 
 4. How to output and assess the quality of the prediction model 
 
+5. How to upload your fine-tuned model to [Hugging Face](https://huggingface.co/)
+
 
 <br/>
 
