@@ -96,10 +96,6 @@ One option to run the notebook is in Google Colab. This is probably the easiest 
 
 
 <br/>
-<br/>
-
-## Storing and Sharing ML Models on HuggingFace
-
 
 <br/>
 <br/>
