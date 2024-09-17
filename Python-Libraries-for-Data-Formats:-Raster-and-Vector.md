@@ -80,12 +80,13 @@ There is a collection of available Python Libraries to work with spatially distr
 * [**pooch**](https://www.fatiando.org/pooch/latest/). _Pooch_ is a data file downloader.  
 * [**pystac**](https://pystac.readthedocs.io/en/stable/). _PySTAC_ is a library for working with [SpatioTemporal Asset Catalogs (_STAC_)](https://stacspec.org/en).
 * [**stackstac**](https://pypi.org/project/stackstac/). Load a _STAC_ collection into xarray with dask.
-* [**xarray**](https://docs.xarray.dev/en/stable/index.html). _Xarray_ is an open source project and Python package that introduces labels in the form of dimensions, coordinates, and attributes on top of raw NumPy-like arrays, which allows for more intuitive, more concise, and less error-prone user experience.
+* [**torchgeo**](https://torchgeo.readthedocs.io/en/stable/tutorials/getting_started.html). _Torchgeo_ is a geospatial machine learning library.
+* [**xarray**](https://docs.xarray.dev/en/stable/index.html). _Xarray_ is an open-source project and Python package that introduces labels in the form of dimensions, coordinates, and attributes on top of raw NumPy-like arrays, which allows for a more intuitive, more concise, and less error-prone user experience.
 * [**xarray-spatial**](https://xarray-spatial.org). _Xarray-Spatial_ implements common raster analysis functions using Numba and provides an easy-to-install, easy-to-extend codebase for raster analysis.
 * [**xCDAT**](https://xcdat.readthedocs.io/en/latest/index.html). _xCDAT_ (Xarray Climate Data Analysis Tools) is an extension of [xarray](https://github.com/pydata/xarray) for climate data analysis on structured grids.
 * [**zarr**](https://zarr.readthedocs.io/en/stable/). _Zarr_ is a format for the storage of chunked, compressed, N-dimensional arrays.
 
-### Essential Geospatial Python libraries For Raster Data
+### Essential Geospatial Python Libraries for Raster Data
 
 * [**GDAL**](https://gdal.org/). _GDAL_ is a translator library for [_raster_](https://en.wikipedia.org/wiki/Raster_graphics) and [_vector_](https://en.wikipedia.org/wiki/Vector_graphics) geospatial data formats that is released under an MIT style Open Source License by the [_Open Source Geospatial Foundation_](https://www.osgeo.org/).
 * [**RasterFrames**](https://rasterframes.io/). _RasterFrames_ brings together Earth-observation (EO) data access, cloud computing, and DataFrame-based data science. The recent explosion of EO data from public and private satellite operators presents both a huge opportunity and a huge challenge to the data analysis community.
