@@ -49,7 +49,7 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 * [Convolutional Neural Networks Explained (CNN Visualized)](https://www.youtube.com/watch?v=pj9-rr1wDhM) from Futurology 
 
 <br/>
-CNN models can take a few different approaches to image classification. Deepforest specifically carries out object identification. 
+CNN models can take a few different approaches to image classification. Deepforest specifically carries out object detection. 
 <br/>
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
