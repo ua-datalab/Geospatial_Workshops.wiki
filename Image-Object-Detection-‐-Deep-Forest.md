@@ -50,6 +50,7 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 
 <br/>
 CNN models can take a few different approaches to image classification. Deepforest specifically carries out object identification. 
+<br/>
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
 
