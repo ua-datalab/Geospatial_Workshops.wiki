@@ -25,6 +25,9 @@ DeepForest uses a deep learning [convolutional neural network](https://github.co
 
 DeepForest uses RetinaNet, which is one stage object detection model. RetinaNet consists of two major components, 1. a pre-trained convolutional neural network called ResNet50 and 2. a feature pyramid network (FPN). For a deeper look at the model architecture, please see [this article](https://towardsdatascience.com/review-retinanet-focal-loss-object-detection-38fba6afabe4). 
 
+<br/>
+<br/>
+
 ## The Power of CNNs
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/pondo_pine.png" width=250>
@@ -45,6 +48,8 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 
 * [Convolutional Neural Networks Explained (CNN Visualized)](https://www.youtube.com/watch?v=pj9-rr1wDhM) from Futurology 
 
+<br/>
+CNN models can take a few different approaches to image classification. Deepforest specifically carries out object identification. 
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
 
