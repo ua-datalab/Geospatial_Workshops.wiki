@@ -10,8 +10,8 @@ By default, Detecto uses the convolutional neural network architecture [Faster R
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels2.png" width=450>
 
 
-
-
+<br/>
+<br/>
 
 ## The Power of CNNs
 
@@ -34,19 +34,26 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 * [Convolutional Neural Networks Explained (CNN Visualized)](https://www.youtube.com/watch?v=pj9-rr1wDhM) from Futurology 
 
 <br/>
+<br/>
 CNN models can take a few different approaches to image classification. Deepforest specifically carries out object detection. 
 <br/>
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
-Object labels need to be in an xml file using the PASCAL VOC format. Try [Label Studio](https://labelstudio.io) tool to create labels. 
+<br/>
 
 ### Geospatial Training Dataset
 The NWPU VHR-10 dataset (
 [Cheng et al., 2014a](https://www.sciencedirect.com/science/article/pii/S0924271616300144#b0215)
 ) is a very high resolution (VHR) aerial imagery dataset that consists of 800 total images. The dataset has has ten classes of labeled objects: 1. airplane(757), 2. ship(302), 3. storage tank(655), 4. baseball diamond(390), 5. tennis court(524), 6. basketball court(159), 7. ground track field(163), 8. harbor(224), 9. bridges(124), and 10. vehicle(477). Labels were manually annotated with axis-aligned bounding boxes. 715 color images were acquired from Google Earth with the spatial resolution ranging from 0.5-m to 2-m, and 85 pansharpened color infrared (CIR) images were acquired from Vaihingen data with a spatial resolution of 0.08-m.
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/vhr_train1.png" width=250>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/vhr_train2.png" width=250>
+
+<br/>
+<br/>
 https://huggingface.co/datasets/satellite-image-deep-learning/SODA-A
 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
+Object labels need to be in an xml file using the PASCAL VOC format. Try [Label Studio](https://labelstudio.io) tool to create labels. 
 
 ### Run the Jupyter Notebook in Google Colab
 One option to run the notebook is in Google Colab. This is probably the easiest option to get started. Google provides you with a virtual machine with optional (but limited) GPU resources. [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/detecto_geospatial.ipynb)
