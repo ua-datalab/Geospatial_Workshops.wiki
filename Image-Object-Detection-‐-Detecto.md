@@ -47,8 +47,8 @@ The NWPU VHR-10 dataset (
 [Cheng et al., 2014a](https://www.sciencedirect.com/science/article/pii/S0924271616300144#b0215)
 ) is a very high resolution (VHR) aerial imagery dataset that consists of 800 total images. The dataset has has ten classes of labeled objects: 1. airplane(757), 2. ship(302), 3. storage tank(655), 4. baseball diamond(390), 5. tennis court(524), 6. basketball court(159), 7. ground track field(163), 8. harbor(224), 9. bridges(124), and 10. vehicle(477). Labels were manually annotated with axis-aligned bounding boxes. 715 color images were acquired from Google Earth with the spatial resolution ranging from 0.5-m to 2-m, and 85 pansharpened color infrared (CIR) images were acquired from Vaihingen data with a spatial resolution of 0.08-m.
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/vhr_train1.png" width=250>
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/vhr_train2.png" width=250>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/vhr_train1.png" width=450>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/vhr_train2.png" width=550>
 
 <br/>
 <br/>
