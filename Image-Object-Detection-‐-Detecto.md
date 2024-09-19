@@ -11,10 +11,7 @@ By default, Detecto uses the convolutional neural network architecture [Faster R
 
 
 
-<figure markdown="span">
-  ![coco](https://www.github.com/ua-datalab/Geospatial_Workshops/blob/main/images/coco_labels2.png){width="450"}
-  <figcaption markdown="span"> Training image examples from the COCO dataset. </figcaption>
-</figure>
+
 
 ## The Power of CNNs
 
