@@ -36,6 +36,8 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 <br/>
 <br/>
 CNN models can take a few different approaches to image classification. Deepforest specifically carries out object detection. 
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
+
 <br/>
 
 <br/>
@@ -50,9 +52,10 @@ The NWPU VHR-10 dataset (
 
 <br/>
 <br/>
+
 https://huggingface.co/datasets/satellite-image-deep-learning/SODA-A
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
+
 Object labels need to be in an xml file using the PASCAL VOC format. Try [Label Studio](https://labelstudio.io) tool to create labels. 
 
 ### Run the Jupyter Notebook in Google Colab
