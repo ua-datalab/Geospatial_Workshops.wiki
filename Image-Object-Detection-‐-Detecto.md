@@ -40,7 +40,7 @@ CNN models can take a few different approaches to image classification. Deepfore
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
 Object labels need to be in an xml file using the PASCAL VOC format. Try [Label Studio](https://labelstudio.io) tool to create labels. 
 
-
+### Geospatial Training Dataset
 NWPU VHR-10 dataset (
 [Cheng et al., 2014a](https://www.sciencedirect.com/science/article/pii/S0924271616300144#b0215)
 ).
