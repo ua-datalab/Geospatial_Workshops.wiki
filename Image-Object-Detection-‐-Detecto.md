@@ -1,6 +1,7 @@
 Workshops sessions are recorded and posted to the [UA Datalab Youtube Channel](https://www.youtube.com/playlist?list=PLohiBOvMMwCt1UL1xFPOsvTzsdoRnTzIB) about 1 week after the live session.
 
 <br>
+
 ## Detecto Summary
 
 [Detecto](https://detecto.readthedocs.io/en/latest/) is a light weight python library built on top of deep learning framework Pytorch. 
