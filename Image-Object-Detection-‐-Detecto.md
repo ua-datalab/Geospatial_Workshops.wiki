@@ -57,5 +57,20 @@ https://huggingface.co/datasets/satellite-image-deep-learning/SODA-A
 
 Object labels need to be in an xml file using the PASCAL VOC format. Try [Label Studio](https://labelstudio.io) tool to create labels. 
 
+## Jupyter Notebook Example
+
+I have pre-written python code in a Jupyter Notebook that will you show:
+
+1. How to fine-tune the Detecto Model 
+
+2. How to bring in training data from which to fine-tune the model to better fit the trees you are trying to identify
+
+3. How to start a training run using GPU computing resources
+
+4. How to output and assess the quality of the prediction model 
+
+5. How to upload your fine-tuned model to [Hugging Face](https://huggingface.co/)
+
+
 ### Run the Jupyter Notebook in Google Colab
 One option to run the notebook is in Google Colab. This is probably the easiest option to get started. Google provides you with a virtual machine with optional (but limited) GPU resources. [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/detecto_geospatial.ipynb)
