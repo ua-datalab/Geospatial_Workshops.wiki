@@ -15,11 +15,8 @@ By default, Detecto uses the convolutional neural network architecture [Faster R
 <br/>
 <br/>
 
-## The Power of CNNs
+## Convolutional Neural Networks
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/pondo_pine.png" width=250>
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/mesquite.png" width=250>
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/willow.png" width=250>
 
 A convolutional neural network can be trained to identify objects in an image analogously to how humans can identify objects. For example, look at the aerial images of tree species above. The human brain can easily tell that these are probably 3 distinct tree species (from left to right: ponderosa pine, mesquite, willow). We can look at features such as crown shape and leaf architecture to help us identify a tree. For a computer, however, this is very challenging. 
 
