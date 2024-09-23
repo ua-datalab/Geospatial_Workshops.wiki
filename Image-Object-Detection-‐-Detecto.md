@@ -59,13 +59,9 @@ The NWPU VHR-10 dataset (
 
 I have pre-written python code in a Jupyter Notebook that will you show:
 
-1. How to fine-tune the Detecto Model 
+1. How to use an existing training dataset to fine-tune the Detecto model in order to detect objects from aerial imagery. 
 
-2. How to bring in training data from which to fine-tune the model to better fit the trees you are trying to identify
-
-3. How to start a training run using GPU computing resources
-
-4. How to output and assess the quality of the prediction model 
+2. How to output and assess the quality of the prediction model 
 
 5. How to upload your fine-tuned model to [Hugging Face](https://huggingface.co/)
 
