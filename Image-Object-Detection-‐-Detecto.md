@@ -76,6 +76,15 @@ One option to run the notebook is in Google Colab. This is probably the easiest 
 <br>
 <br>
 
+## Object Detection Accuracy
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/iou1.png" width=450>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/iou2.png" width=550>
+
+<br>
+<br>
+<br>
+
 ## Label Training Data Using Label Studio
 Object labels need to be in an xml file using the PASCAL VOC format. Try [Label Studio](https://labelstudio.io) tool to create labels.
 
