@@ -77,6 +77,7 @@ One option to run the notebook is in Google Colab. This is probably the easiest 
 <br>
 
 ## Object Detection Accuracy
+Intersection over Union (IoU) is a measure that shows how well the prediction bounding box aligns with the ground truth box. It's one of the main metrics for evaluating the accuracy of object detection algorithms and helps distinguish between "correct detection" and "incorrect detection".
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/iou1.png" width=450>
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/iou2.png" width=550>
