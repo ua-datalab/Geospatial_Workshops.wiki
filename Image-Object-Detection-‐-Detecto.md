@@ -68,6 +68,7 @@ I have pre-written python code in a Jupyter Notebook that will you show:
 5. How to upload your fine-tuned model to [Hugging Face](https://huggingface.co/)
 
 <br>
+
 ### Run the Jupyter Notebook in Google Colab
 One option to run the notebook is in Google Colab. This is probably the easiest option to get started. Google provides you with a virtual machine with optional (but limited) GPU resources. [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/detecto_geospatial.ipynb)
 
