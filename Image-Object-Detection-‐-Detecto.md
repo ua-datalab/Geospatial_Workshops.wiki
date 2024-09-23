@@ -34,7 +34,7 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 
 <br/>
 <br/>
-CNN models can take a few different approaches to image classification. Deepforest specifically carries out object detection. 
+CNN models can take a few different approaches to image classification. Detecto specifically carries out object detection. 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
 
 <br/>
