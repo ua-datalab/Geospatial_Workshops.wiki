@@ -34,12 +34,14 @@ Please watch these VERY useful videos to understand how Convolutional Neural Net
 
 <br/>
 <br/>
+
 CNN models can take a few different approaches to image classification. Detecto specifically carries out object detection. 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/class_approaches.png" width=600>
 
 <br/>
 
 <br/>
+<br>
 
 ### Geospatial Training Dataset
 The NWPU VHR-10 dataset (
@@ -51,7 +53,7 @@ The NWPU VHR-10 dataset (
 
 <br/>
 <br/>
-
+<br>
 
  
 
@@ -65,12 +67,19 @@ I have pre-written python code in a Jupyter Notebook that will you show:
 
 5. How to upload your fine-tuned model to [Hugging Face](https://huggingface.co/)
 
-
+<br>
 ### Run the Jupyter Notebook in Google Colab
 One option to run the notebook is in Google Colab. This is probably the easiest option to get started. Google provides you with a virtual machine with optional (but limited) GPU resources. [![Open Colab Notebook](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ua-datalab/Geospatial_Workshops/blob/main/notebooks/detecto_geospatial.ipynb)
 
+<br>
+<br>
+<br>
+
 ## Label Training Data Using Label Studio
 Object labels need to be in an xml file using the PASCAL VOC format. Try [Label Studio](https://labelstudio.io) tool to create labels.
+
+<br>
+<br>
 
 ### Additional Datasets for Training
 https://huggingface.co/datasets/satellite-image-deep-learning/SODA-A
