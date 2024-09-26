@@ -17,7 +17,7 @@
 2. Alternatively, many applications (QGIS, ArcGIS, python) can retrieve data from a url in cloud storage and bring it into the memory of your application. They data is not 'downloaded', but temporarily loaded in your application. However, large file sizes can quickly max out your memory. 
 
 ### Stream File Portions
-3. To counteract the limitations of large file downloads and memory usage, we can stream subsets of geospatial data from cloud storage directly into an application for analysis. 
+3. To counteract the limitations of large file downloads and memory usage, we can stream subsets of geospatial data from cloud storage directly into an application for analysis. A useful analogy is how much of society consumes audio and video media nowadays. We have moved from downloading songs and movies to streaming them. We can do the same thing with geographic data! 
 
 <br/>
 <br/>
