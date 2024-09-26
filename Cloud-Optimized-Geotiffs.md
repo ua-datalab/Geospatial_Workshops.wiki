@@ -1,5 +1,5 @@
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cog_santa_cruz.png" width=400>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/cog_santa_cruz.png" width=550>
 <br/>
 
 <img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/cog_logo.png" width=250>
