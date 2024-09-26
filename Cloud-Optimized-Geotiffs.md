@@ -45,13 +45,13 @@ COGs have three major features that are baked into the file:
 
 Tiles are small, regular, and independent parts of a larger map. They are typically 256x256 pixels in size. COGs have tiles explicitly specified in their format structure, whereas regular GeoTIFFs may not. Tiling is a way to speed up map display because only the tiles that are visible in the current view need to be loaded.
 
-<img src="https://github.com/jeffgillan/cloud-native-geospatial/blob/main/docs/images/tiles.png" width=400>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/tree/main/images/tiles.png" width=400>
 
 ### Overviews 
 
 Overviews are downsampled thumbnail images of the tile. A COG will have many overviews matched to each [Zoom Level](https://wiki.openstreetmap.org/wiki/Zoom_levels).
 
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/tiles_overview.png" width=400>
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/tiles_overviews.png" width=400>
 
 <br/>
 
