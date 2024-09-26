@@ -6,14 +6,6 @@
 
 <br/>
 <br/>
-
-### Watch a Recording of the Workshop
-
-<a href="https://www.youtube.com/watch?v=r6ewfcs6Z5c">
-    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/COG_youtube.png" alt="Example Image" width="400" height="250"/>
-</a>
-
-<br/>
 <br/>
 
 ## Modes of Getting Data Through HTTP
