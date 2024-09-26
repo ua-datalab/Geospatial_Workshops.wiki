@@ -81,7 +81,7 @@ There are numerous cloud based data stores hosting COGs, take a look through a f
 
 * This [example COG](https://ps2.d2s.org/sharemap?file_id=c5779119-63a4-4b84-9435-6c37414105e6&symbology=eyJyZWQiOnsiaWR4IjoxLCJtYXgiOjI1NSwibWluIjowLCJ1c2VyTWF4IjoyNTUsInVzZXJNaW4iOjB9LCJibHVlIjp7ImlkeCI6MywibWF4IjoyNTUsIm1pbiI6MCwidXNlck1heCI6MjU1LCJ1c2VyTWluIjowfSwibW9kZSI6Im1pbk1heCIsImdyZWVuIjp7ImlkeCI6MiwibWF4IjoyNTUsIm1pbiI6MCwidXNlck1heCI6MjU1LCJ1c2VyTWluIjowfSwibWVhblN0ZERldiI6Miwib3BhY2l0eSI6MTAwfQ==) is a drone orthomosaic that is hosted in [Data-to-Science](https://ps2.d2s.org) platform. 
 
-* Here is another [example COG]() showing a drone imagery classification in Data-to-Science](https://ps2.d2s.org) platform. 
+* Here is another [example COG]() showing a drone imagery classification in [Data-to-Science](https://ps2.d2s.org) platform. 
 ___
 
 <br/>
