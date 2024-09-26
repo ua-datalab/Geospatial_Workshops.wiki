@@ -19,7 +19,8 @@
 ### Stream File Portions
 3. To counteract the limitations of large file downloads and memory usage, we can stream subsets of geospatial data from cloud storage directly into an application for analysis. 
 
-
+<br/>
+<br/>
 
 ## TIFF
 
@@ -27,6 +28,8 @@ The [TIFF file format (Tagged Image File Format)](https://en.wikipedia.org/wiki/
 
 While the GeoTIFF file format has long been thought of as only suitable for raw data: if you wanted to display it on a map, you’d convert it into tiles. If you wanted a static image, you’d render it into a PNG or JPEG. But ***Cloud-Optimized GeoTIFF*** means that GeoTIFFs can be a bit more accessible than they used to be. 
 
+<br/>
+<br/>
 
 ## Cloud Optimized GeoTIFF (COG)
 A [Cloud Optimized GeoTIFF (COG)](https://www.cogeo.org/) is a regular [GeoTIFF file](https://www.ogc.org/standards/geotiff), aimed at being hosted on a HTTP file server, with an internal organization that enables more efficient workflows on the cloud. We can stream portions of a GeoTIFF file from a server into a client application without having to download the full file.
