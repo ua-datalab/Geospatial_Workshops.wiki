@@ -1,8 +1,4 @@
-### Watch a Recording of the Workshop
 
-<a href="https://www.youtube.com/watch?v=ByW4tm7nTDs">
-    <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/pipeline_youtube.png" alt="Example Image" width="400" height="250"/>
-</a>
 
 <br/>
 <br/>
