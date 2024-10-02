@@ -65,6 +65,8 @@ Now that you have access to QGIS, let's stream a COPC into the application.
 
 5. Click "Add" and the point cloud will stream into QGIS. By default, the point cloud will be displayed in 2D. You can change to a 3D view by going to 'View' menu and selecting '3D map views' and then 'New 3D Map View'
 
+<br/>
+<br/>
 
 ## Create your own COPC
 
@@ -103,7 +105,7 @@ The best toolset to create your own COPC point clouds is [Point Data Abstraction
 
 [Entwine](https://entwine.io)(EPT) is another cloud-optimized format with similar function to COPC. This format is a few years older than COPC. While COPC is a single compressed file, the EPT consists of many small files (binary and .json) that are organized in a directory structure. 
 
-HoBu was contracted by the USGS to process all of the 3DEP lidar data, these are now hosted on commercial cloud in both reqestor pays buckets and FOR FREE as Entwine Point Tiles: [https://usgs.entwine.io/](https://usgs.entwine.io/)
+HoBu was contracted by the USGS to process all of the 3DEP lidar data, these are now hosted on commercial cloud in both requestor pays buckets and FOR FREE as Entwine Point Tiles: [https://usgs.entwine.io/](https://usgs.entwine.io/)
 
 * More information about these datasets can be found at https://registry.opendata.aws/usgs-lidar/ and at its GitHub page at https://github.com/hobu/usgs-lidar/
 
