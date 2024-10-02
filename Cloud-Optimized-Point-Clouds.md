@@ -72,7 +72,7 @@ Now that you have access to QGIS, let's stream a COPC into the application.
 
 ## Create your own COPC
 
-![blah](https://pdal.io/_images/pdal_logo.png)
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/pdal_logo.webp" width=300>
 
 The best toolset to create your own COPC point clouds is [Point Data Abstraction Library (PDAL)](https://pdal.io), which is a command line tool for translating and manipulating point cloud data.
 
