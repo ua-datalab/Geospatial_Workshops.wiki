@@ -107,11 +107,7 @@ The instructions for running the pipeline are found in the following Github repo
 <br/>
 <br/>
 
-## Learn More about Software Containers
 
-https://foss.cyverse.org/07_reproducibility_ii/
-
-https://foss.cyverse.org/08_reproducibility_III/
 
 
 
