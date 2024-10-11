@@ -92,7 +92,7 @@ Now that you have a basic understanding of Pipelines and Containers, let's combi
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/drone_pipeline.png" width=800>
 
-* Input data are 41 jpeg images collected from a drone flying at ~60 m above the ground. The images are overlapping and include nadir and oblique angles. The camera was a 20 megapixels RGB sensor from a DJI Phantom 4 RTK drone. 
+* Input data are 32 jpeg images collected from a drone flying at ~60 m above the ground. The images are overlapping and include nadir and oblique angles. The camera was a 20 megapixels RGB sensor from a DJI Phantom 4 RTK drone. 
 
 * The first software container is [OpenDroneMap](https://opendronemap.org/). ODM is a command-line open-source photogrammetry software package that takes a series of overlapping aerial images and creates imagery products such as 3D point clouds, digital elevation models, and orthomosaics. In our pipeline, the output of ODM is an unclassified point cloud. 
 
