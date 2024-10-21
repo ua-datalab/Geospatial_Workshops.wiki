@@ -163,43 +163,6 @@ For our hands-on exercise, we will be tapping into an API from the satellite ima
 [Earth Search public datasets on AWS](https://radiantearth.github.io/stac-browser/#/external/earth-search.aws.element84.com/v1/)
 
 
-## Geospatial Data Sources
-
-[Awesome list of Free GIS Data](https://freegisdata.rtwilson.com/#home)
-
-NOAA
-
-NEON
-
-Nasa Earth Data
-
-Earth Explorer
-
-National Map
-
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/national_map.jpg" width=150>
-
-US Census Data
-
-Data.gov
-
-3DEP
-
-National Hydrography
-
-Open Topo
-
-Geonadir
-
-Open Aerial
-
-AZGEO Data Hub
-
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/azgeo_data_hub.png" width=150>
-
-Pima County Geospatial Data Portal
-
-https://opensourcegisdata.com/state/arizona.html
 
 ## Vocab
 
