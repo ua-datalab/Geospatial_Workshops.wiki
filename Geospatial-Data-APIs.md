@@ -25,7 +25,7 @@ This session in the _NextGen Geospatial Data Science_ workshop series will cover
 
 
 ## Planet Satellite Imagery
-The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datainsight.arizona.edu/) has purchased a campus-wide license so all  UofA students, staff, and faculty can access [Planet](https://planet.com)satellite data products for free! Please click [here](https://datainsight.arizona.edu/resources/planet-labs-data) to learn how to get your account and starting getting imagery.  
+The UA [Institute for Computation and Data-Enabled Insight(ICDI)](https://datainsight.arizona.edu/) has purchased a campus-wide license so all  UofA students, staff, and faculty can access [Planet](https://planet.com) satellite data products for free! Please click [here](https://datainsight.arizona.edu/resources/planet-labs-data) to learn how to get your account and starting getting imagery.  
 
 #### Finding You API Key 
 
