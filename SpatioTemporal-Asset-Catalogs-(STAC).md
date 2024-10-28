@@ -20,6 +20,18 @@ Using the STAC model, geospatial assets can be stored anywhere in cloud storage 
 <br/>
 <br/>
 
+## Browsing through STAC Catalogs 
+
+The [Radiant Earth STAC Browser](https://radiantearth.github.io/stac-browser/#/) provides a nice graphical interface to browse through content and a map to preview the data. There will typically be descriptions of the data including the data provider, the data license, and the data format. There will also be links to download or stream the actual data from it's location in cloud storage.
+
+<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/stac_browse.gif" width=850>
+
+*Fig: Browsing Geospatial Data with STAC Browser*
+
+<br/>
+<br/>
+
+
 ## Catalog Structure
 
 <img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/catalog_structure.png" width=600>
@@ -80,13 +92,7 @@ Static STAC catalogs consist of the 4 STAC components hosted on a web server or 
 <br/>
 <br/>
 
-## Browsing through STAC Catalogs 
 
-The [Radiant Earth STAC Browser](https://radiantearth.github.io/stac-browser/#/) provides a nice graphical interface to browse through content and a map to preview the data. There will typically be descriptions of the data including the data provider, the data license, and the data format. There will also be links to download or stream the actual data from it's location in cloud storage.
-
-<img src="https://github.com/ua-datalab/Geospatial_Workshops/blob/main/images/stac_browse.gif" width=850>
-
-*Fig: Browsing Geospatial Data with STAC Browser*
 
 <br/>
 <br/>
