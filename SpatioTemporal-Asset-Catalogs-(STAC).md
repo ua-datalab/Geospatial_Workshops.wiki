@@ -19,6 +19,8 @@ Using the STAC model, geospatial assets can be stored anywhere in cloud storage 
 
 <br/>
 <br/>
+<br/>
+<br/>
 
 ## Browsing through STAC Catalogs 
 
