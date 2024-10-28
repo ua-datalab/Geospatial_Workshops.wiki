@@ -8,7 +8,7 @@
 
 ## Introduction to STAC 
 
-[SpatioTemporal Asset Catalogs (STAC)](https://stacspec.org/en) are [json](https://en.wikipedia.org/wiki/JSON) and [geojson](https://en.wikipedia.org/wiki/GeoJSON) files that describe (i.e., metadata) and catalog geospatial assets for ease of discovery and sharing across the web. The geospatial assets can be any type of geospatial data, including imagery, point clouds, datacubes, and vector data. 
+[SpatioTemporal Asset Catalog (STAC)](https://stacspec.org/en) specification was designed to establish a standard, unified language to talk about geospatial data, with the purpose of making data easier to discover and share across the web. STAC uses [json](https://en.wikipedia.org/wiki/JSON) and [geojson](https://en.wikipedia.org/wiki/GeoJSON) files to describe (i.e., metadata) geospatial assets of nearly any type, including imagery, point clouds, datacubes, and vector data. 
 
 Developing STAC has been an open collaborative effort across the geospatial community with the goal of standardizing the way geospatial assets are described and shared across the web. Groups like NASA, European Space Agency, USGS, Google Earth Engine, Open Topography, Maxar, Planet, Radiant Earth, and Microsoft Planetary Computer are describing their geospatial data using the STAC protocol. 
 
